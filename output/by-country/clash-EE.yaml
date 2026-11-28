@@ -24,6 +24,26 @@ proxies:
   skip-cert-verify: true
   flow: xtls-rprx-vision
   servername: usr-6b09ce88-api-v3.alcors.net
+- name: 🇪🇪 EE 03 - mqgg5630-cyber
+  type: vless
+  server: 196.198.111.166
+  port: 8443
+  uuid: f121ffc8-f6dc-4728-a871-a05e3f9cf8c5
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  flow: xtls-rprx-vision
+  servername: usr-6b09ce88-api-v3.alcors.net
+- name: 🇪🇪 EE 04 - mqgg5630-cyber
+  type: vless
+  server: 196.198.111.166
+  port: 8443
+  uuid: f121ffc8-f6dc-4728-a871-a05e3f9cf8c5
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  flow: xtls-rprx-vision
+  servername: usr-6b09ce88-api-v3.alcors.net
 proxy-groups:
 - name: PROXIES
   type: select
@@ -31,6 +51,8 @@ proxy-groups:
   - AUTO
   - 🇪🇪 EE 01 - mqgg5630-cyber
   - 🇪🇪 EE 02 - mqgg5630-cyber
+  - 🇪🇪 EE 03 - mqgg5630-cyber
+  - 🇪🇪 EE 04 - mqgg5630-cyber
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -38,5 +60,7 @@ proxy-groups:
   proxies:
   - 🇪🇪 EE 01 - mqgg5630-cyber
   - 🇪🇪 EE 02 - mqgg5630-cyber
+  - 🇪🇪 EE 03 - mqgg5630-cyber
+  - 🇪🇪 EE 04 - mqgg5630-cyber
 rules:
 - MATCH,PROXIES
