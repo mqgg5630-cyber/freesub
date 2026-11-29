@@ -6,16 +6,6 @@ log-level: info
 proxies:
 - name: 🇫🇮 FI 01 - mqgg5630-cyber
   type: vless
-  server: mail1.besttotaldns.com
-  port: 443
-  uuid: da14e323-6af7-406f-a5c2-1eb7975ada8b
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  flow: xtls-rprx-vision
-  servername: mail1.besttotaldns.com
-- name: 🇫🇮 FI 02 - mqgg5630-cyber
-  type: vless
   server: 83.143.112.79
   port: 443
   uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
@@ -28,7 +18,7 @@ proxies:
     short-id: c9899c71959d69e4
   servername: lesson10.schoolpizorbz.xyz
   client-fingerprint: firefox
-- name: 🇫🇮 FI 03 - mqgg5630-cyber
+- name: 🇫🇮 FI 02 - mqgg5630-cyber
   type: vless
   server: 48.102.138.175
   port: 8443
@@ -42,26 +32,6 @@ proxies:
     short-id: 6aee1e2cdc4d33dd
   servername: www.google.com
   client-fingerprint: chrome
-- name: 🇫🇮 FI 04 - mqgg5630-cyber
-  type: vless
-  server: 65.109.171.194
-  port: 443
-  uuid: da14e323-6af7-406f-a5c2-1eb7975ada8b
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  flow: xtls-rprx-vision
-  servername: mail1.besttotaldns.com
-- name: 🇫🇮 FI 05 - mqgg5630-cyber
-  type: vless
-  server: 65.109.171.194
-  port: 443
-  uuid: da14e323-6af7-406f-a5c2-1eb7975ada8b
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  flow: xtls-rprx-vision
-  servername: mail1.besttotaldns.com
 proxy-groups:
 - name: PROXIES
   type: select
@@ -69,9 +39,6 @@ proxy-groups:
   - AUTO
   - 🇫🇮 FI 01 - mqgg5630-cyber
   - 🇫🇮 FI 02 - mqgg5630-cyber
-  - 🇫🇮 FI 03 - mqgg5630-cyber
-  - 🇫🇮 FI 04 - mqgg5630-cyber
-  - 🇫🇮 FI 05 - mqgg5630-cyber
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -79,8 +46,5 @@ proxy-groups:
   proxies:
   - 🇫🇮 FI 01 - mqgg5630-cyber
   - 🇫🇮 FI 02 - mqgg5630-cyber
-  - 🇫🇮 FI 03 - mqgg5630-cyber
-  - 🇫🇮 FI 04 - mqgg5630-cyber
-  - 🇫🇮 FI 05 - mqgg5630-cyber
 rules:
 - MATCH,PROXIES
