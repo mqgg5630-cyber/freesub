@@ -14,17 +14,29 @@ proxies:
   skip-cert-verify: true
   flow: xtls-rprx-vision
   servername: 31tawwo0.virtual-network.lol
+- name: 🇵🇱 PL 02 - mqgg5630-cyber
+  type: vless
+  server: 45.194.66.177
+  port: 443
+  uuid: 352a250d-080b-47b5-b7db-f9f8fa31c551
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  flow: xtls-rprx-vision
+  servername: 31tawwo0.virtual-network.lol
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇵🇱 PL 01 - mqgg5630-cyber
+  - 🇵🇱 PL 02 - mqgg5630-cyber
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
   - 🇵🇱 PL 01 - mqgg5630-cyber
+  - 🇵🇱 PL 02 - mqgg5630-cyber
 rules:
 - MATCH,PROXIES
