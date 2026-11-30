@@ -29,6 +29,16 @@ proxies:
   client-fingerprint: chrome
 - name: 🇪🇪 EE 03 - mqgg5630-cyber
   type: vless
+  server: 196.198.111.166
+  port: 8443
+  uuid: f121ffc8-f6dc-4728-a871-a05e3f9cf8c5
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  flow: xtls-rprx-vision
+  servername: usr-6b09ce88-api-v3.alcors.net
+- name: 🇪🇪 EE 04 - mqgg5630-cyber
+  type: vless
   server: 82.202.182.32
   port: 5269
   uuid: 0d4807a7-260b-4d66-a71e-5e793c46c66e
@@ -40,27 +50,7 @@ proxies:
     short-id: 4b198dc3bfffb7af
   servername: max.ru
   client-fingerprint: qq
-- name: 🇪🇪 EE 04 - mqgg5630-cyber
-  type: vless
-  server: 196.198.111.166
-  port: 8443
-  uuid: f121ffc8-f6dc-4728-a871-a05e3f9cf8c5
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  flow: xtls-rprx-vision
-  servername: usr-6b09ce88-api-v3.alcors.net
 - name: 🇪🇪 EE 05 - mqgg5630-cyber
-  type: vless
-  server: 196.198.111.166
-  port: 8443
-  uuid: f121ffc8-f6dc-4728-a871-a05e3f9cf8c5
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  flow: xtls-rprx-vision
-  servername: usr-6b09ce88-api-v3.alcors.net
-- name: 🇪🇪 EE 06 - mqgg5630-cyber
   type: vless
   server: 196.198.111.166
   port: 8443
@@ -80,7 +70,6 @@ proxy-groups:
   - 🇪🇪 EE 03 - mqgg5630-cyber
   - 🇪🇪 EE 04 - mqgg5630-cyber
   - 🇪🇪 EE 05 - mqgg5630-cyber
-  - 🇪🇪 EE 06 - mqgg5630-cyber
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -91,6 +80,5 @@ proxy-groups:
   - 🇪🇪 EE 03 - mqgg5630-cyber
   - 🇪🇪 EE 04 - mqgg5630-cyber
   - 🇪🇪 EE 05 - mqgg5630-cyber
-  - 🇪🇪 EE 06 - mqgg5630-cyber
 rules:
 - MATCH,PROXIES

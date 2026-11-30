@@ -10,7 +10,9 @@
         "auto",
         "🇭🇰 中国香港 (Hong Kong) 01 - mqgg5630-cyber",
         "🇭🇰 中国香港 (Hong Kong) 02 - mqgg5630-cyber",
-        "🇭🇰 中国香港 (Hong Kong) 03 - mqgg5630-cyber"
+        "🇭🇰 中国香港 (Hong Kong) 03 - mqgg5630-cyber",
+        "🇭🇰 中国香港 (Hong Kong) 04 - mqgg5630-cyber",
+        "🇭🇰 中国香港 (Hong Kong) 05 - mqgg5630-cyber"
       ]
     },
     {
@@ -19,18 +21,28 @@
       "outbounds": [
         "🇭🇰 中国香港 (Hong Kong) 01 - mqgg5630-cyber",
         "🇭🇰 中国香港 (Hong Kong) 02 - mqgg5630-cyber",
-        "🇭🇰 中国香港 (Hong Kong) 03 - mqgg5630-cyber"
+        "🇭🇰 中国香港 (Hong Kong) 03 - mqgg5630-cyber",
+        "🇭🇰 中国香港 (Hong Kong) 04 - mqgg5630-cyber",
+        "🇭🇰 中国香港 (Hong Kong) 05 - mqgg5630-cyber"
       ],
       "url": "https://www.google.com/generate_204",
       "interval": "5m"
     },
     {
-      "type": "shadowsocks",
+      "type": "vmess",
       "tag": "🇭🇰 中国香港 (Hong Kong) 01 - mqgg5630-cyber",
-      "server": "27.124.5.86",
-      "server_port": 8388,
-      "method": "2022-blake3-aes-256-gcm",
-      "password": "j4DddfVh3zON1s3Wfbmdn2WWhLCWAaOJyKqdeKvxh4A="
+      "server": "47.244.120.197",
+      "server_port": 44867,
+      "uuid": "845e6b08-2919-4290-ade0-5dc7dcea59ca",
+      "security": "auto",
+      "alter_id": 0,
+      "transport": {
+        "type": "ws",
+        "path": "/arki",
+        "headers": {
+          "Host": "47.244.120.197"
+        }
+      }
     },
     {
       "type": "shadowsocks",
@@ -41,14 +53,39 @@
       "password": "DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY="
     },
     {
-      "type": "vless",
+      "type": "shadowsocks",
       "tag": "🇭🇰 中国香港 (Hong Kong) 03 - mqgg5630-cyber",
-      "server": "210.0.244.192",
-      "server_port": 443,
-      "uuid": "bce79198-02ad-498a-82a1-cbf913a70bf3",
+      "server": "27.124.5.86",
+      "server_port": 8388,
+      "method": "2022-blake3-aes-256-gcm",
+      "password": "j4DddfVh3zON1s3Wfbmdn2WWhLCWAaOJyKqdeKvxh4A="
+    },
+    {
+      "type": "vmess",
+      "tag": "🇭🇰 中国香港 (Hong Kong) 04 - mqgg5630-cyber",
+      "server": "156.245.232.239",
+      "server_port": 35043,
+      "uuid": "b15e481d-17e4-41a8-84c2-23d4f0514d9a",
+      "security": "auto",
+      "alter_id": 0,
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": ""
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇭🇰 中国香港 (Hong Kong) 05 - mqgg5630-cyber",
+      "server": "8.217.1.203",
+      "server_port": 8443,
+      "uuid": "8b17beac-b143-447d-aa68-14cbb121a602",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "cloudflare.com",
+        "server_name": "www.apple.com",
         "insecure": true,
         "utls": {
           "enabled": true,
@@ -56,8 +93,8 @@
         },
         "reality": {
           "enabled": true,
-          "public_key": "GJKLu2oIjaK0pWBB5Xlfu3lKUj8uZktESogwQlLVJTw",
-          "short_id": "d9f3337cac6cfb"
+          "public_key": "74P0QFvaK6B13rHsxR_t0lqRlg4YLuORD4VaHr5Jd38",
+          "short_id": "0bf55f64"
         }
       }
     },
