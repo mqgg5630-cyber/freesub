@@ -6,20 +6,6 @@ log-level: info
 proxies:
 - name: 🇮🇪 IE 01 - mqgg5630-cyber
   type: vless
-  server: 83.141.74.58
-  port: 443
-  uuid: 5c9c01b2-91dd-44d9-90de-318e9c94308d
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: OPqpiPHg4PwPwe4au_D_CtON_mhEbih5ccYcAjY-Zz4
-    short-id: c4e18b88
-  servername: addons.mozilla.org
-  client-fingerprint: edge
-- name: 🇮🇪 IE 02 - mqgg5630-cyber
-  type: vless
   server: 83.141.91.113
   port: 443
   uuid: 5c9c01b2-91dd-44d9-90de-318e9c94308d
@@ -32,6 +18,20 @@ proxies:
     short-id: 388b930d
   servername: addons.mozilla.org
   client-fingerprint: edge
+- name: 🇮🇪 IE 02 - mqgg5630-cyber
+  type: vless
+  server: 83.141.91.114
+  port: 443
+  uuid: 5c9c01b2-91dd-44d9-90de-318e9c94308d
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: PaQb6LRErhK7aFR5SCK205gr5fxCtYRUJSBGCXOs51o
+    short-id: 1ef51449
+  servername: addons.mozilla.org
+  client-fingerprint: random
 - name: 🇮🇪 IE 03 - mqgg5630-cyber
   type: vless
   server: 83.141.91.114
@@ -46,6 +46,34 @@ proxies:
     short-id: 1ef51449
   servername: addons.mozilla.org
   client-fingerprint: edge
+- name: 🇮🇪 IE 04 - mqgg5630-cyber
+  type: vless
+  server: 83.141.74.58
+  port: 443
+  uuid: 5c9c01b2-91dd-44d9-90de-318e9c94308d
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: OPqpiPHg4PwPwe4au_D_CtON_mhEbih5ccYcAjY-Zz4
+    short-id: c4e18b88
+  servername: addons.mozilla.org
+  client-fingerprint: edge
+- name: 🇮🇪 IE 05 - mqgg5630-cyber
+  type: vless
+  server: 83.141.91.114
+  port: 443
+  uuid: 5c9c01b2-91dd-44d9-90de-318e9c94308d
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: PaQb6LRErhK7aFR5SCK205gr5fxCtYRUJSBGCXOs51o
+    short-id: 1ef51449
+  servername: addons.mozilla.org
+  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
@@ -54,6 +82,8 @@ proxy-groups:
   - 🇮🇪 IE 01 - mqgg5630-cyber
   - 🇮🇪 IE 02 - mqgg5630-cyber
   - 🇮🇪 IE 03 - mqgg5630-cyber
+  - 🇮🇪 IE 04 - mqgg5630-cyber
+  - 🇮🇪 IE 05 - mqgg5630-cyber
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -62,5 +92,7 @@ proxy-groups:
   - 🇮🇪 IE 01 - mqgg5630-cyber
   - 🇮🇪 IE 02 - mqgg5630-cyber
   - 🇮🇪 IE 03 - mqgg5630-cyber
+  - 🇮🇪 IE 04 - mqgg5630-cyber
+  - 🇮🇪 IE 05 - mqgg5630-cyber
 rules:
 - MATCH,PROXIES

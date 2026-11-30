@@ -5,6 +5,34 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇭🇰 中国香港 (Hong Kong) 01 - mqgg5630-cyber
+  type: vless
+  server: 116.213.43.43
+  port: 11106
+  uuid: 2e7bd251-52be-4ffa-b79e-108e1fe07185
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: -13uTSuqk44pCU0x6yvldaskzyRIlO2ihmDvM0FsBns
+    short-id: da12e31124830d42
+  servername: www.apple.com
+  client-fingerprint: random
+- name: 🇭🇰 中国香港 (Hong Kong) 02 - mqgg5630-cyber
+  type: vless
+  server: 116.213.43.43
+  port: 11106
+  uuid: 2e7bd251-52be-4ffa-b79e-108e1fe07185
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: -13uTSuqk44pCU0x6yvldaskzyRIlO2ihmDvM0FsBns
+    short-id: da12e31124830d42
+  servername: www.apple.com
+  client-fingerprint: chrome
+- name: 🇭🇰 中国香港 (Hong Kong) 03 - mqgg5630-cyber
   type: vmess
   server: 47.244.120.197
   port: 44867
@@ -19,21 +47,125 @@ proxies:
     path: /arki
     headers:
       Host: 47.244.120.197
-- name: 🇭🇰 中国香港 (Hong Kong) 02 - mqgg5630-cyber
-  type: ss
-  server: 213.176.92.148
-  port: 40647
-  cipher: aes-256-gcm
-  password: DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY=
+- name: 🇭🇰 中国香港 (Hong Kong) 04 - mqgg5630-cyber
+  type: vless
+  server: 116.213.43.43
+  port: 11106
+  uuid: 2e7bd251-52be-4ffa-b79e-108e1fe07185
   udp: true
-- name: 🇭🇰 中国香港 (Hong Kong) 03 - mqgg5630-cyber
+  tls: true
+  skip-cert-verify: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: -13uTSuqk44pCU0x6yvldaskzyRIlO2ihmDvM0FsBns
+    short-id: da12e31124830d42
+  servername: www.apple.com
+  client-fingerprint: firefox
+- name: 🇭🇰 中国香港 (Hong Kong) 05 - mqgg5630-cyber
+  type: vless
+  server: 91.199.84.134
+  port: 443
+  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: kuruish.org
+- name: 🇭🇰 中国香港 (Hong Kong) 06 - mqgg5630-cyber
+  type: vmess
+  server: 47.86.90.31
+  port: 443
+  uuid: 234a8041-2b4d-44a3-a8d8-523cbfd58dc4
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: bywxdhirqkjj8xaz.v.3dns.vip
+  network: ws
+  ws-opts:
+    path: /ws-vmess
+    headers:
+      Host: bywxdhirqkjj8xaz.v.3dns.vip
+- name: 🇭🇰 中国香港 (Hong Kong) 07 - mqgg5630-cyber
+  type: vless
+  server: 116.213.43.43
+  port: 11102
+  uuid: 530d31fc-2690-49e4-bfc9-3f991e145008
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: oW6HMjniDmBJdjGKwhBAIS2zMS1VvHORubh9vdazqQ0
+    short-id: ed571d022f7bc3bf
+  servername: www.apple.com
+  client-fingerprint: chrome
+- name: 🇭🇰 中国香港 (Hong Kong) 08 - mqgg5630-cyber
+  type: vless
+  server: 8.210.92.38
+  port: 443
+  uuid: 4fc9dc3d-0d57-49e7-9bc0-e323165241bf
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: vhu6gifBQ8-hRzW1gqKFkEXDlQbf6Ex8kKj1FcxhmzA
+    short-id: d78318845237d9a9
+  servername: www.ebay.com
+  client-fingerprint: chrome
+- name: 🇭🇰 中国香港 (Hong Kong) 09 - mqgg5630-cyber
   type: ss
   server: 27.124.5.86
   port: 8388
   cipher: 2022-blake3-aes-256-gcm
   password: j4DddfVh3zON1s3Wfbmdn2WWhLCWAaOJyKqdeKvxh4A=
   udp: true
-- name: 🇭🇰 中国香港 (Hong Kong) 04 - mqgg5630-cyber
+- name: 🇭🇰 中国香港 (Hong Kong) 10 - mqgg5630-cyber
+  type: ss
+  server: 27.124.5.86
+  port: 8388
+  cipher: 2022-blake3-aes-256-gcm
+  password: j4DddfVh3zON1s3Wfbmdn2WWhLCWAaOJyKqdeKvxh4A=
+  udp: true
+- name: 🇭🇰 中国香港 (Hong Kong) 11 - mqgg5630-cyber
+  type: vless
+  server: 8.217.1.203
+  port: 8443
+  uuid: 8b17beac-b143-447d-aa68-14cbb121a602
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: 74P0QFvaK6B13rHsxR_t0lqRlg4YLuORD4VaHr5Jd38
+    short-id: 0bf55f64
+  servername: www.apple.com
+  client-fingerprint: random
+- name: 🇭🇰 中国香港 (Hong Kong) 12 - mqgg5630-cyber
+  type: vless
+  server: 91.199.84.134
+  port: 443
+  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: kuruish.org
+- name: 🇭🇰 中国香港 (Hong Kong) 13 - mqgg5630-cyber
+  type: vless
+  server: 116.213.43.43
+  port: 11103
+  uuid: bb836d81-d0c5-4f01-a584-806cdf65e36a
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: 5NNdXPMTBLP-xeDKFwcG-j6u-c4DhXIfnlHMqMJZ4n4
+    short-id: 9564e1a7a1cf8b3a
+  servername: www.apple.com
+  client-fingerprint: chrome
+- name: 🇭🇰 中国香港 (Hong Kong) 14 - mqgg5630-cyber
   type: vmess
   server: 156.245.232.239
   port: 35043
@@ -45,10 +177,10 @@ proxies:
   skip-cert-verify: true
   network: ws
   ws-opts:
-    path: /
+    path: ''
     headers:
       Host: ''
-- name: 🇭🇰 中国香港 (Hong Kong) 05 - mqgg5630-cyber
+- name: 🇭🇰 中国香港 (Hong Kong) 15 - mqgg5630-cyber
   type: vless
   server: 8.217.1.203
   port: 8443
@@ -62,6 +194,55 @@ proxies:
     short-id: 0bf55f64
   servername: www.apple.com
   client-fingerprint: chrome
+- name: 🇭🇰 中国香港 (Hong Kong) 16 - mqgg5630-cyber
+  type: vless
+  server: 116.213.43.43
+  port: 11106
+  uuid: 2e7bd251-52be-4ffa-b79e-108e1fe07185
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: -13uTSuqk44pCU0x6yvldaskzyRIlO2ihmDvM0FsBns
+    short-id: da12e31124830d42
+  servername: www.apple.com
+  client-fingerprint: chrome
+- name: 🇭🇰 中国香港 (Hong Kong) 17 - mqgg5630-cyber
+  type: vless
+  server: free.fugui.lol
+  port: 54075
+  uuid: 1a5f9e1c-8dd1-48e1-8df0-a652d4b590c9
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ
+    short-id: fa514b83
+  servername: swdist.apple.com
+  client-fingerprint: chrome
+- name: 🇭🇰 中国香港 (Hong Kong) 18 - mqgg5630-cyber
+  type: vless
+  server: 116.213.43.43
+  port: 11106
+  uuid: 2e7bd251-52be-4ffa-b79e-108e1fe07185
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: -13uTSuqk44pCU0x6yvldaskzyRIlO2ihmDvM0FsBns
+    short-id: da12e31124830d42
+  servername: www.apple.com
+  client-fingerprint: random
+- name: 🇭🇰 中国香港 (Hong Kong) 19 - mqgg5630-cyber
+  type: ss
+  server: 213.176.92.148
+  port: 40647
+  cipher: aes-256-gcm
+  password: DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY=
+  udp: true
 proxy-groups:
 - name: PROXIES
   type: select
@@ -72,6 +253,20 @@ proxy-groups:
   - 🇭🇰 中国香港 (Hong Kong) 03 - mqgg5630-cyber
   - 🇭🇰 中国香港 (Hong Kong) 04 - mqgg5630-cyber
   - 🇭🇰 中国香港 (Hong Kong) 05 - mqgg5630-cyber
+  - 🇭🇰 中国香港 (Hong Kong) 06 - mqgg5630-cyber
+  - 🇭🇰 中国香港 (Hong Kong) 07 - mqgg5630-cyber
+  - 🇭🇰 中国香港 (Hong Kong) 08 - mqgg5630-cyber
+  - 🇭🇰 中国香港 (Hong Kong) 09 - mqgg5630-cyber
+  - 🇭🇰 中国香港 (Hong Kong) 10 - mqgg5630-cyber
+  - 🇭🇰 中国香港 (Hong Kong) 11 - mqgg5630-cyber
+  - 🇭🇰 中国香港 (Hong Kong) 12 - mqgg5630-cyber
+  - 🇭🇰 中国香港 (Hong Kong) 13 - mqgg5630-cyber
+  - 🇭🇰 中国香港 (Hong Kong) 14 - mqgg5630-cyber
+  - 🇭🇰 中国香港 (Hong Kong) 15 - mqgg5630-cyber
+  - 🇭🇰 中国香港 (Hong Kong) 16 - mqgg5630-cyber
+  - 🇭🇰 中国香港 (Hong Kong) 17 - mqgg5630-cyber
+  - 🇭🇰 中国香港 (Hong Kong) 18 - mqgg5630-cyber
+  - 🇭🇰 中国香港 (Hong Kong) 19 - mqgg5630-cyber
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -82,5 +277,19 @@ proxy-groups:
   - 🇭🇰 中国香港 (Hong Kong) 03 - mqgg5630-cyber
   - 🇭🇰 中国香港 (Hong Kong) 04 - mqgg5630-cyber
   - 🇭🇰 中国香港 (Hong Kong) 05 - mqgg5630-cyber
+  - 🇭🇰 中国香港 (Hong Kong) 06 - mqgg5630-cyber
+  - 🇭🇰 中国香港 (Hong Kong) 07 - mqgg5630-cyber
+  - 🇭🇰 中国香港 (Hong Kong) 08 - mqgg5630-cyber
+  - 🇭🇰 中国香港 (Hong Kong) 09 - mqgg5630-cyber
+  - 🇭🇰 中国香港 (Hong Kong) 10 - mqgg5630-cyber
+  - 🇭🇰 中国香港 (Hong Kong) 11 - mqgg5630-cyber
+  - 🇭🇰 中国香港 (Hong Kong) 12 - mqgg5630-cyber
+  - 🇭🇰 中国香港 (Hong Kong) 13 - mqgg5630-cyber
+  - 🇭🇰 中国香港 (Hong Kong) 14 - mqgg5630-cyber
+  - 🇭🇰 中国香港 (Hong Kong) 15 - mqgg5630-cyber
+  - 🇭🇰 中国香港 (Hong Kong) 16 - mqgg5630-cyber
+  - 🇭🇰 中国香港 (Hong Kong) 17 - mqgg5630-cyber
+  - 🇭🇰 中国香港 (Hong Kong) 18 - mqgg5630-cyber
+  - 🇭🇰 中国香港 (Hong Kong) 19 - mqgg5630-cyber
 rules:
 - MATCH,PROXIES

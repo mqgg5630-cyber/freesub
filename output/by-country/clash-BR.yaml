@@ -1,0 +1,172 @@
+port: 7890
+socks-port: 7891
+allow-lan: true
+mode: rule
+log-level: info
+proxies:
+- name: 🇧🇷 BR 01 - mqgg5630-cyber
+  type: vless
+  server: 172.233.27.145
+  port: 64552
+  uuid: 504b7143-71e0-4cf0-909b-5ff271bd03d6
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: U7t4RFE9MSMtC-o1DoJ8pYzKMfgVpTg6ZhTTknBrVkU
+    short-id: 1f2519bb96e5589c
+  servername: www.cloudflare.com
+  client-fingerprint: random
+- name: 🇧🇷 BR 02 - mqgg5630-cyber
+  type: vmess
+  server: 103.14.27.207
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇧🇷 BR 03 - mqgg5630-cyber
+  type: vmess
+  server: 103.88.232.55
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇧🇷 BR 04 - mqgg5630-cyber
+  type: vmess
+  server: 103.88.232.55
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇧🇷 BR 05 - mqgg5630-cyber
+  type: vless
+  server: 172.233.27.145
+  port: 64552
+  uuid: 504b7143-71e0-4cf0-909b-5ff271bd03d6
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: U7t4RFE9MSMtC-o1DoJ8pYzKMfgVpTg6ZhTTknBrVkU
+    short-id: 1f2519bb96e5589c
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
+- name: 🇧🇷 BR 06 - mqgg5630-cyber
+  type: vless
+  server: platform109.golnamakcert.top
+  port: 80
+  uuid: e13cf851-b4fd-413b-8d49-146e6eb8e5d4
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /platform109
+    headers:
+      Host: platform109.halalkhor.info
+- name: 🇧🇷 BR 07 - mqgg5630-cyber
+  type: vless
+  server: 172.233.27.145
+  port: 64552
+  uuid: 504b7143-71e0-4cf0-909b-5ff271bd03d6
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: U7t4RFE9MSMtC-o1DoJ8pYzKMfgVpTg6ZhTTknBrVkU
+    short-id: 1f2519bb96e5589c
+  servername: www.cloudflare.com
+  client-fingerprint: firefox
+- name: 🇧🇷 BR 08 - mqgg5630-cyber
+  type: vmess
+  server: 103.88.232.55
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇧🇷 BR 09 - mqgg5630-cyber
+  type: vmess
+  server: 103.88.232.55
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇧🇷 BR 10 - mqgg5630-cyber
+  type: vmess
+  server: 103.14.27.207
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇧🇷 BR 11 - mqgg5630-cyber
+  type: vmess
+  server: 103.88.232.55
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+proxy-groups:
+- name: PROXIES
+  type: select
+  proxies:
+  - AUTO
+  - 🇧🇷 BR 01 - mqgg5630-cyber
+  - 🇧🇷 BR 02 - mqgg5630-cyber
+  - 🇧🇷 BR 03 - mqgg5630-cyber
+  - 🇧🇷 BR 04 - mqgg5630-cyber
+  - 🇧🇷 BR 05 - mqgg5630-cyber
+  - 🇧🇷 BR 06 - mqgg5630-cyber
+  - 🇧🇷 BR 07 - mqgg5630-cyber
+  - 🇧🇷 BR 08 - mqgg5630-cyber
+  - 🇧🇷 BR 09 - mqgg5630-cyber
+  - 🇧🇷 BR 10 - mqgg5630-cyber
+  - 🇧🇷 BR 11 - mqgg5630-cyber
+- name: AUTO
+  type: url-test
+  url: https://www.google.com/generate_204
+  interval: 300
+  proxies:
+  - 🇧🇷 BR 01 - mqgg5630-cyber
+  - 🇧🇷 BR 02 - mqgg5630-cyber
+  - 🇧🇷 BR 03 - mqgg5630-cyber
+  - 🇧🇷 BR 04 - mqgg5630-cyber
+  - 🇧🇷 BR 05 - mqgg5630-cyber
+  - 🇧🇷 BR 06 - mqgg5630-cyber
+  - 🇧🇷 BR 07 - mqgg5630-cyber
+  - 🇧🇷 BR 08 - mqgg5630-cyber
+  - 🇧🇷 BR 09 - mqgg5630-cyber
+  - 🇧🇷 BR 10 - mqgg5630-cyber
+  - 🇧🇷 BR 11 - mqgg5630-cyber
+rules:
+- MATCH,PROXIES
