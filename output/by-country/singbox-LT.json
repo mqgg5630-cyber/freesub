@@ -1,0 +1,72 @@
+{
+  "log": {
+    "level": "info"
+  },
+  "outbounds": [
+    {
+      "type": "selector",
+      "tag": "select",
+      "outbounds": [
+        "auto",
+        "🇱🇹 LT 01 - mqgg5630-cyber",
+        "🇱🇹 LT 02 - mqgg5630-cyber"
+      ]
+    },
+    {
+      "type": "urltest",
+      "tag": "auto",
+      "outbounds": [
+        "🇱🇹 LT 01 - mqgg5630-cyber",
+        "🇱🇹 LT 02 - mqgg5630-cyber"
+      ],
+      "url": "https://www.google.com/generate_204",
+      "interval": "5m"
+    },
+    {
+      "type": "vless",
+      "tag": "🇱🇹 LT 01 - mqgg5630-cyber",
+      "server": "5.1.40.51",
+      "server_port": 2083,
+      "uuid": "defca4fe-8922-40e6-8544-046b44ad2b4c",
+      "tls": {
+        "enabled": true,
+        "server_name": "onecloudstream.com",
+        "insecure": true
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/vless-ws",
+        "headers": {
+          "Host": "5.1.40.51"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇱🇹 LT 02 - mqgg5630-cyber",
+      "server": "5.1.40.51",
+      "server_port": 2083,
+      "uuid": "defca4fe-8922-40e6-8544-046b44ad2b4c",
+      "tls": {
+        "enabled": true,
+        "server_name": "onecloudstream.com",
+        "insecure": true
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/vless-ws",
+        "headers": {
+          "Host": "5.1.40.51"
+        }
+      }
+    },
+    {
+      "type": "direct",
+      "tag": "direct"
+    },
+    {
+      "type": "block",
+      "tag": "block"
+    }
+  ]
+}

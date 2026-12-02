@@ -5,6 +5,14 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇺🇸 美国 (United States) 01 (家宽) - mqgg5630-cyber
+  type: trojan
+  server: 12.217.32.106
+  port: 443
+  password: 5DBEA857D0AAD6AF2D056DC38500E67E
+  udp: true
+  sni: a7x2a06a22.boredgamings.xyz
+  skip-cert-verify: true
+- name: 🇺🇸 美国 (United States) 02 (家宽) - mqgg5630-cyber
   type: vless
   server: 179.254.94.184
   port: 443
@@ -17,6 +25,34 @@ proxies:
     public-key: q49v36UVMNsNION3nn-cQU6_8VwgM_psm1s5z7XVaWc
     short-id: e6052385636f0700
   servername: www.bing.com
+  client-fingerprint: firefox
+- name: 🇰🇷 韩国 (South Korea) 03 (家宽) - mqgg5630-cyber
+  type: vless
+  server: 188.114.97.1
+  port: 443
+  uuid: 7f3a9c21-4b8e-4d01-a502-1a2b3c4d0311
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: orc.a56.me
+  network: ws
+  ws-opts:
+    path: /cdnws
+    headers:
+      Host: orc.a56.me
+- name: 🇺🇸 美国 (United States) 04 (家宽) - mqgg5630-cyber
+  type: vless
+  server: 66.253.5.140
+  port: 443
+  uuid: a3539939-c3f7-4d9e-a373-55bb3591f035
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: z1WoBfyDtZcI4DNXp4EA32NQl7n0s44QM9xoGY4S6CY
+    short-id: d0dc4dceed180046
+  servername: www.latimes.com
   client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
@@ -24,11 +60,17 @@ proxy-groups:
   proxies:
   - AUTO
   - 🇺🇸 美国 (United States) 01 (家宽) - mqgg5630-cyber
+  - 🇺🇸 美国 (United States) 02 (家宽) - mqgg5630-cyber
+  - 🇰🇷 韩国 (South Korea) 03 (家宽) - mqgg5630-cyber
+  - 🇺🇸 美国 (United States) 04 (家宽) - mqgg5630-cyber
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
   - 🇺🇸 美国 (United States) 01 (家宽) - mqgg5630-cyber
+  - 🇺🇸 美国 (United States) 02 (家宽) - mqgg5630-cyber
+  - 🇰🇷 韩国 (South Korea) 03 (家宽) - mqgg5630-cyber
+  - 🇺🇸 美国 (United States) 04 (家宽) - mqgg5630-cyber
 rules:
 - MATCH,PROXIES

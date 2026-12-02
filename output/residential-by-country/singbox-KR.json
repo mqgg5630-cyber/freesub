@@ -8,31 +8,34 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇨🇱 CL 01 - mqgg5630-cyber"
+        "🇰🇷 韩国 (South Korea) 01 (家宽) - mqgg5630-cyber"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇨🇱 CL 01 - mqgg5630-cyber"
+        "🇰🇷 韩国 (South Korea) 01 (家宽) - mqgg5630-cyber"
       ],
       "url": "https://www.google.com/generate_204",
       "interval": "5m"
     },
     {
-      "type": "vmess",
-      "tag": "🇨🇱 CL 01 - mqgg5630-cyber",
-      "server": "170.239.86.176",
-      "server_port": 40708,
-      "uuid": "53005ac8-eed1-4e32-8183-7152e099877a",
-      "security": "auto",
-      "alter_id": 0,
+      "type": "vless",
+      "tag": "🇰🇷 韩国 (South Korea) 01 (家宽) - mqgg5630-cyber",
+      "server": "188.114.97.1",
+      "server_port": 443,
+      "uuid": "7f3a9c21-4b8e-4d01-a502-1a2b3c4d0311",
+      "tls": {
+        "enabled": true,
+        "server_name": "orc.a56.me",
+        "insecure": true
+      },
       "transport": {
         "type": "ws",
-        "path": "/arki?ed=2048",
+        "path": "/cdnws",
         "headers": {
-          "Host": ""
+          "Host": "orc.a56.me"
         }
       }
     },

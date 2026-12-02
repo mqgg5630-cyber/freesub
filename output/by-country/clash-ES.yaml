@@ -5,15 +5,46 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇪🇸 西班牙 (Spain) 01 - mqgg5630-cyber
-  type: vless
-  server: 85.90.217.42
+  type: ss
+  server: 108.181.121.178
   port: 443
-  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+  cipher: chacha20-ietf-poly1305
+  password: WSyL4XTwNsdv
+  udp: true
+- name: 🇪🇸 西班牙 (Spain) 02 - mqgg5630-cyber
+  type: ss
+  server: 108.181.121.170
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: qItG8SueYQcP
+  udp: true
+- name: 🇪🇸 西班牙 (Spain) 03 - mqgg5630-cyber
+  type: vless
+  server: 132.243.163.247
+  port: 443
+  uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 85.90.217.42
-- name: 🇪🇸 西班牙 (Spain) 02 - mqgg5630-cyber
+  reality-opts:
+    public-key: tx_8il-BpG2V95ihFGQfIZPO3rAd3sq51O-hSIgEa04
+    short-id: 3989d4c92a195470
+  servername: 3146e2t.es10.h1clayd.shop
+  client-fingerprint: firefox
+- name: 🇪🇸 西班牙 (Spain) 04 - mqgg5630-cyber
+  type: vless
+  server: 194.87.45.118
+  port: 443
+  uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: tx_8il-BpG2V95ihFGQfIZPO3rAd3sq51O-hSIgEa04
+    short-id: 3989d4c92a195470
+  servername: 3146e2t.es15.h1clayd.shop
+  client-fingerprint: firefox
+- name: 🇪🇸 西班牙 (Spain) 05 - mqgg5630-cyber
   type: vless
   server: 212.227.235.66
   port: 2053
@@ -26,7 +57,7 @@ proxies:
     short-id: 385366c80310403d
   servername: www.apple.com
   client-fingerprint: chrome
-- name: 🇪🇸 西班牙 (Spain) 03 - mqgg5630-cyber
+- name: 🇪🇸 西班牙 (Spain) 06 - mqgg5630-cyber
   type: vless
   server: 212.227.235.66
   port: 2053
@@ -38,14 +69,7 @@ proxies:
     public-key: vXr6yPHRK6IKYGTf5sKTBAbdQg3OJWeDFemYUFYXlTU
     short-id: 385366c80310403d
   servername: www.apple.com
-  client-fingerprint: firefox
-- name: 🇪🇸 西班牙 (Spain) 04 - mqgg5630-cyber
-  type: ss
-  server: 108.181.121.170
-  port: 443
-  cipher: chacha20-ietf-poly1305
-  password: qItG8SueYQcP
-  udp: true
+  client-fingerprint: safari
 proxy-groups:
 - name: PROXIES
   type: select
@@ -55,6 +79,8 @@ proxy-groups:
   - 🇪🇸 西班牙 (Spain) 02 - mqgg5630-cyber
   - 🇪🇸 西班牙 (Spain) 03 - mqgg5630-cyber
   - 🇪🇸 西班牙 (Spain) 04 - mqgg5630-cyber
+  - 🇪🇸 西班牙 (Spain) 05 - mqgg5630-cyber
+  - 🇪🇸 西班牙 (Spain) 06 - mqgg5630-cyber
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -64,5 +90,7 @@ proxy-groups:
   - 🇪🇸 西班牙 (Spain) 02 - mqgg5630-cyber
   - 🇪🇸 西班牙 (Spain) 03 - mqgg5630-cyber
   - 🇪🇸 西班牙 (Spain) 04 - mqgg5630-cyber
+  - 🇪🇸 西班牙 (Spain) 05 - mqgg5630-cyber
+  - 🇪🇸 西班牙 (Spain) 06 - mqgg5630-cyber
 rules:
 - MATCH,PROXIES

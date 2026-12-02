@@ -16,10 +16,7 @@
         "🇸🇨 SC 06 - mqgg5630-cyber",
         "🇸🇨 SC 07 - mqgg5630-cyber",
         "🇸🇨 SC 08 - mqgg5630-cyber",
-        "🇸🇨 SC 09 - mqgg5630-cyber",
-        "🇸🇨 SC 10 - mqgg5630-cyber",
-        "🇸🇨 SC 11 - mqgg5630-cyber",
-        "🇸🇨 SC 12 - mqgg5630-cyber"
+        "🇸🇨 SC 09 - mqgg5630-cyber"
       ]
     },
     {
@@ -34,41 +31,34 @@
         "🇸🇨 SC 06 - mqgg5630-cyber",
         "🇸🇨 SC 07 - mqgg5630-cyber",
         "🇸🇨 SC 08 - mqgg5630-cyber",
-        "🇸🇨 SC 09 - mqgg5630-cyber",
-        "🇸🇨 SC 10 - mqgg5630-cyber",
-        "🇸🇨 SC 11 - mqgg5630-cyber",
-        "🇸🇨 SC 12 - mqgg5630-cyber"
+        "🇸🇨 SC 09 - mqgg5630-cyber"
       ],
       "url": "https://www.google.com/generate_204",
       "interval": "5m"
     },
     {
-      "type": "shadowsocks",
+      "type": "vless",
       "tag": "🇸🇨 SC 01 - mqgg5630-cyber",
-      "server": "45.207.207.25",
-      "server_port": 443,
-      "method": "aes-256-gcm",
-      "password": "gj1+XKulKV0nmw6IThckOkkJh5DSM7+C"
+      "server": "nl.alpheratzz.org",
+      "server_port": 8443,
+      "uuid": "f121ffc8-f6dc-4728-a871-a05e3f9cf8c5",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "api-v1-6b09ce88.vmagnum.win",
+        "insecure": true
+      }
     },
     {
       "type": "vless",
       "tag": "🇸🇨 SC 02 - mqgg5630-cyber",
-      "server": "46.29.255.123",
-      "server_port": 59539,
-      "uuid": "30572b57-f5ab-4eb8-82d4-a24d399b99f6",
-      "flow": "xtls-rprx-vision",
+      "server": "45.145.56.134",
+      "server_port": 443,
+      "uuid": "881ae950-6a86-491e-aa90-7087d243637c",
       "tls": {
         "enabled": true,
-        "server_name": "cloudflare-dns.com",
-        "insecure": true,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "R6mPqCsjZMWauci4LHw7Qp1LGKmBd-sxMXplyOn9bSQ"
-        }
+        "server_name": "de5.omgcloud.ru",
+        "insecure": true
       }
     },
     {
@@ -95,7 +85,7 @@
     {
       "type": "vless",
       "tag": "🇸🇨 SC 04 - mqgg5630-cyber",
-      "server": "196.240.125.245",
+      "server": "196.240.125.226",
       "server_port": 8443,
       "uuid": "f121ffc8-f6dc-4728-a871-a05e3f9cf8c5",
       "flow": "xtls-rprx-vision",
@@ -106,8 +96,28 @@
       }
     },
     {
-      "type": "vless",
+      "type": "shadowsocks",
       "tag": "🇸🇨 SC 05 - mqgg5630-cyber",
+      "server": "45.207.207.25",
+      "server_port": 443,
+      "method": "aes-256-gcm",
+      "password": "gj1+XKulKV0nmw6IThckOkkJh5DSM7+C"
+    },
+    {
+      "type": "vless",
+      "tag": "🇸🇨 SC 06 - mqgg5630-cyber",
+      "server": "45.145.56.134",
+      "server_port": 443,
+      "uuid": "881ae950-6a86-491e-aa90-7087d243637c",
+      "tls": {
+        "enabled": true,
+        "server_name": "de5.omgcloud.ru",
+        "insecure": true
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇸🇨 SC 07 - mqgg5630-cyber",
       "server": "201.4.100.9",
       "server_port": 443,
       "uuid": "cc84e386-b814-4cc8-bef1-a0732da9a6b3",
@@ -129,21 +139,8 @@
     },
     {
       "type": "vless",
-      "tag": "🇸🇨 SC 06 - mqgg5630-cyber",
-      "server": "196.240.125.12",
-      "server_port": 8443,
-      "uuid": "f121ffc8-f6dc-4728-a871-a05e3f9cf8c5",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "api-v2-6b09ce88.vmagnum.win",
-        "insecure": true
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇸🇨 SC 07 - mqgg5630-cyber",
-      "server": "196.240.125.245",
+      "tag": "🇸🇨 SC 08 - mqgg5630-cyber",
+      "server": "196.240.125.13",
       "server_port": 8443,
       "uuid": "f121ffc8-f6dc-4728-a871-a05e3f9cf8c5",
       "flow": "xtls-rprx-vision",
@@ -151,71 +148,11 @@
         "enabled": true,
         "server_name": "api-v1-6b09ce88.vmagnum.win",
         "insecure": true
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇸🇨 SC 08 - mqgg5630-cyber",
-      "server": "46.29.255.123",
-      "server_port": 59539,
-      "uuid": "30572b57-f5ab-4eb8-82d4-a24d399b99f6",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "cloudflare-dns.com",
-        "insecure": true,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "safari"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "R6mPqCsjZMWauci4LHw7Qp1LGKmBd-sxMXplyOn9bSQ"
-        }
       }
     },
     {
       "type": "vless",
       "tag": "🇸🇨 SC 09 - mqgg5630-cyber",
-      "server": "196.240.125.245",
-      "server_port": 8443,
-      "uuid": "f121ffc8-f6dc-4728-a871-a05e3f9cf8c5",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "api-v1-6b09ce88.vmagnum.win",
-        "insecure": true
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇸🇨 SC 10 - mqgg5630-cyber",
-      "server": "196.240.125.12",
-      "server_port": 8443,
-      "uuid": "f121ffc8-f6dc-4728-a871-a05e3f9cf8c5",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "api-v2-6b09ce88.vmagnum.win",
-        "insecure": true
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇸🇨 SC 11 - mqgg5630-cyber",
-      "server": "196.240.125.12",
-      "server_port": 8443,
-      "uuid": "f121ffc8-f6dc-4728-a871-a05e3f9cf8c5",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "api-v2-6b09ce88.vmagnum.win",
-        "insecure": true
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇸🇨 SC 12 - mqgg5630-cyber",
       "server": "196.240.125.245",
       "server_port": 8443,
       "uuid": "f121ffc8-f6dc-4728-a871-a05e3f9cf8c5",

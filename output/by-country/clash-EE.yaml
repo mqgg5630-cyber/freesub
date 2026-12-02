@@ -6,7 +6,7 @@ log-level: info
 proxies:
 - name: 🇪🇪 EE 01 - mqgg5630-cyber
   type: vless
-  server: 165.231.157.162
+  server: 165.231.157.164
   port: 8443
   uuid: f121ffc8-f6dc-4728-a871-a05e3f9cf8c5
   udp: true
@@ -16,7 +16,7 @@ proxies:
   servername: usr-6b09ce88-api-v3.alcors.net
 - name: 🇪🇪 EE 02 - mqgg5630-cyber
   type: vless
-  server: 165.231.157.163
+  server: 165.231.157.162
   port: 8443
   uuid: f121ffc8-f6dc-4728-a871-a05e3f9cf8c5
   udp: true
@@ -26,18 +26,18 @@ proxies:
   servername: usr-6b09ce88-api-v3.alcors.net
 - name: 🇪🇪 EE 03 - mqgg5630-cyber
   type: vless
-  server: 31.58.212.76
-  port: 8443
-  uuid: d6f86ea2-e932-4ee8-aa54-e5203d42c173
+  server: 176.100.36.37
+  port: 443
+  uuid: cc7e05d4-33de-4fc5-862b-391484e5ae28
   udp: true
   tls: true
   skip-cert-verify: true
   flow: xtls-rprx-vision
   reality-opts:
-    public-key: wnFfa53eVYfaa1v98XRqL69tON4bzHRjTN0lA0w50BM
-    short-id: 8c5d1aac44870976
-  servername: frames.larchstatic.com
-  client-fingerprint: chrome
+    public-key: PrRVlkkbXfTg7j4AzXrdVvkrqqKL7K3CLTRc27Jmrws
+    short-id: 95c9f24dd9ad36d3
+  servername: c46805t.ee3.h1clayd.click
+  client-fingerprint: edge
 - name: 🇪🇪 EE 04 - mqgg5630-cyber
   type: vless
   server: 165.231.157.162
@@ -49,6 +49,16 @@ proxies:
   flow: xtls-rprx-vision
   servername: usr-6b09ce88-api-v3.alcors.net
 - name: 🇪🇪 EE 05 - mqgg5630-cyber
+  type: vless
+  server: 165.231.157.164
+  port: 8443
+  uuid: f121ffc8-f6dc-4728-a871-a05e3f9cf8c5
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  flow: xtls-rprx-vision
+  servername: usr-6b09ce88-api-v3.alcors.net
+- name: 🇪🇪 EE 06 - mqgg5630-cyber
   type: vless
   server: 196.198.111.166
   port: 8443
@@ -68,6 +78,7 @@ proxy-groups:
   - 🇪🇪 EE 03 - mqgg5630-cyber
   - 🇪🇪 EE 04 - mqgg5630-cyber
   - 🇪🇪 EE 05 - mqgg5630-cyber
+  - 🇪🇪 EE 06 - mqgg5630-cyber
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -78,5 +89,6 @@ proxy-groups:
   - 🇪🇪 EE 03 - mqgg5630-cyber
   - 🇪🇪 EE 04 - mqgg5630-cyber
   - 🇪🇪 EE 05 - mqgg5630-cyber
+  - 🇪🇪 EE 06 - mqgg5630-cyber
 rules:
 - MATCH,PROXIES
