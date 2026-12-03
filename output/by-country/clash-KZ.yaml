@@ -6,14 +6,18 @@ log-level: info
 proxies:
 - name: 🇰🇿 KZ 01 - mqgg5630-cyber
   type: vless
-  server: 196.198.111.189
+  server: 38.107.234.57
   port: 8443
-  uuid: f121ffc8-f6dc-4728-a871-a05e3f9cf8c5
+  uuid: 2424febb-43cb-488d-bdd1-401e923c8e48
   udp: true
   tls: true
   skip-cert-verify: true
-  flow: xtls-rprx-vision
-  servername: usr-6b09ce88-api-v3.alcors.net
+  servername: 3h-kazakhstan1.09vpn.com
+  network: ws
+  ws-opts:
+    path: /vless/
+    headers:
+      Host: 3h-kazakhstan1.09vpn.com
 - name: 🇰🇿 KZ 02 - mqgg5630-cyber
   type: vless
   server: 38.107.234.57
@@ -30,16 +34,6 @@ proxies:
       Host: 38.107.234.57
 - name: 🇰🇿 KZ 03 - mqgg5630-cyber
   type: vless
-  server: one.alpheratzz.org
-  port: 8443
-  uuid: f121ffc8-f6dc-4728-a871-a05e3f9cf8c5
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  flow: xtls-rprx-vision
-  servername: usr-6b09ce88-api-v3.alcors.net
-- name: 🇰🇿 KZ 04 - mqgg5630-cyber
-  type: vless
   server: 38.107.234.57
   port: 8443
   uuid: 2424febb-43cb-488d-bdd1-401e923c8e48
@@ -51,27 +45,7 @@ proxies:
   ws-opts:
     path: /vless/
     headers:
-      Host: 3h-kazakhstan1.09vpn.com
-- name: 🇰🇿 KZ 05 - mqgg5630-cyber
-  type: vless
-  server: 196.198.111.173
-  port: 8443
-  uuid: f121ffc8-f6dc-4728-a871-a05e3f9cf8c5
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  flow: xtls-rprx-vision
-  servername: usr-6b09ce88-api-v3.alcors.net
-- name: 🇰🇿 KZ 06 - mqgg5630-cyber
-  type: vless
-  server: 196.198.111.173
-  port: 8443
-  uuid: f121ffc8-f6dc-4728-a871-a05e3f9cf8c5
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  flow: xtls-rprx-vision
-  servername: usr-6b09ce88-api-v3.alcors.net
+      Host: 38.107.234.57
 proxy-groups:
 - name: PROXIES
   type: select
@@ -80,9 +54,6 @@ proxy-groups:
   - 🇰🇿 KZ 01 - mqgg5630-cyber
   - 🇰🇿 KZ 02 - mqgg5630-cyber
   - 🇰🇿 KZ 03 - mqgg5630-cyber
-  - 🇰🇿 KZ 04 - mqgg5630-cyber
-  - 🇰🇿 KZ 05 - mqgg5630-cyber
-  - 🇰🇿 KZ 06 - mqgg5630-cyber
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -91,8 +62,5 @@ proxy-groups:
   - 🇰🇿 KZ 01 - mqgg5630-cyber
   - 🇰🇿 KZ 02 - mqgg5630-cyber
   - 🇰🇿 KZ 03 - mqgg5630-cyber
-  - 🇰🇿 KZ 04 - mqgg5630-cyber
-  - 🇰🇿 KZ 05 - mqgg5630-cyber
-  - 🇰🇿 KZ 06 - mqgg5630-cyber
 rules:
 - MATCH,PROXIES
