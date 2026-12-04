@@ -6,9 +6,37 @@ log-level: info
 proxies:
 - name: 🌐 其他地区 (Other) 01 - mqgg5630-cyber
   type: vless
-  server: 104.18.41.190
-  port: 8080
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  server: 104.21.219.160
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: jp3.yohototo.top
+  network: ws
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
+- name: 🌐 其他地区 (Other) 02 - mqgg5630-cyber
+  type: vless
+  server: 104.18.37.127
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: jp3.yohototo.top
+  network: ws
+  ws-opts:
+    path: tyxyws
+    headers:
+      Host: jp3.yohototo.top
+- name: 🌐 其他地区 (Other) 03 - mqgg5630-cyber
+  type: vless
+  server: 188.114.99.137
+  port: 80
+  uuid: 018a0a24-2004-4a65-9a84-45b90773ba2a
   udp: true
   tls: false
   skip-cert-verify: true
@@ -16,104 +44,23 @@ proxies:
   ws-opts:
     path: /
     headers:
-      Host: free.nadun.store
-- name: 🌐 其他地区 (Other) 02 - mqgg5630-cyber
-  type: vless
-  server: 104.16.10.2
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: jp3.yohototo.top
-  network: ws
-  ws-opts:
-    path: /tyxyws#telegram--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI
-    headers:
-      Host: jp3.yohototo.top
-- name: 🌐 其他地区 (Other) 03 - mqgg5630-cyber
-  type: vless
-  server: 172.64.190.13
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: jp3.yohototo.top
-  network: ws
-  ws-opts:
-    path: /tyxyws
-    headers:
-      Host: jp3.yohototo.top
+      Host: sg2.encryzon.com
 - name: 🌐 其他地区 (Other) 04 - mqgg5630-cyber
-  type: vless
-  server: 188.114.97.1
+  type: vmess
+  server: continent-urw-caribbean-respective.trycloudflare.com
   port: 443
-  uuid: 7f3a9c21-4b8e-4d01-a502-1a2b3c4d0311
+  uuid: 2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea
+  alterId: 0
+  cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: orc.a56.me
+  servername: continent-urw-caribbean-respective.trycloudflare.com
   network: ws
   ws-opts:
-    path: /cdnws
+    path: /2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea-vm
     headers:
-      Host: orc.a56.me
-- name: 🌐 其他地区 (Other) 05 - mqgg5630-cyber
-  type: vless
-  server: 188.114.98.0
-  port: 443
-  uuid: 5f4e9bd0-4c9a-416b-92c3-ca43174728de
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: farsnewsir.pages.dev
-  network: ws
-  ws-opts:
-    path: /?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560
-    headers:
-      Host: farsnewsir.pages.dev
-- name: 🌐 其他地区 (Other) 06 - mqgg5630-cyber
-  type: trojan
-  server: sopor-gpbs.amirkhanir20.workers.dev
-  port: 443
-  password: e4ef5c9e-f4b1-4cc8-9389-1ae324700b25
-  udp: true
-  sni: sopor-gpbs.amirkhanir20.workers.dev
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /stream/DEVCOP/1ae324700b25?ed=2048
-    headers:
-      Host: sopor-gpbs.amirkhanir20.workers.dev
-- name: 🌐 其他地区 (Other) 07 - mqgg5630-cyber
-  type: vless
-  server: 104.18.153.10
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: jp3.yohototo.top
-  network: ws
-  ws-opts:
-    path: /tyxyws
-    headers:
-      Host: jp3.yohototo.top
-- name: 🌐 其他地区 (Other) 08 - mqgg5630-cyber
-  type: vless
-  server: 104.16.111.202
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: jp3.yohototo.top
-  network: ws
-  ws-opts:
-    path: /tyxyws
-    headers:
-      Host: jp3.yohototo.top
+      Host: continent-urw-caribbean-respective.trycloudflare.com
 proxy-groups:
 - name: PROXIES
   type: select
@@ -123,10 +70,6 @@ proxy-groups:
   - 🌐 其他地区 (Other) 02 - mqgg5630-cyber
   - 🌐 其他地区 (Other) 03 - mqgg5630-cyber
   - 🌐 其他地区 (Other) 04 - mqgg5630-cyber
-  - 🌐 其他地区 (Other) 05 - mqgg5630-cyber
-  - 🌐 其他地区 (Other) 06 - mqgg5630-cyber
-  - 🌐 其他地区 (Other) 07 - mqgg5630-cyber
-  - 🌐 其他地区 (Other) 08 - mqgg5630-cyber
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -136,9 +79,5 @@ proxy-groups:
   - 🌐 其他地区 (Other) 02 - mqgg5630-cyber
   - 🌐 其他地区 (Other) 03 - mqgg5630-cyber
   - 🌐 其他地区 (Other) 04 - mqgg5630-cyber
-  - 🌐 其他地区 (Other) 05 - mqgg5630-cyber
-  - 🌐 其他地区 (Other) 06 - mqgg5630-cyber
-  - 🌐 其他地区 (Other) 07 - mqgg5630-cyber
-  - 🌐 其他地区 (Other) 08 - mqgg5630-cyber
 rules:
 - MATCH,PROXIES

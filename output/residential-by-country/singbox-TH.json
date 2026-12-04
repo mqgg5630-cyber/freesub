@@ -8,29 +8,34 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇹🇷 土耳其 (Turkey) 01 - mqgg5630-cyber"
+        "🇹🇭 TH 01 (家宽) - mqgg5630-cyber"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇹🇷 土耳其 (Turkey) 01 - mqgg5630-cyber"
+        "🇹🇭 TH 01 (家宽) - mqgg5630-cyber"
       ],
       "url": "https://www.google.com/generate_204",
       "interval": "5m"
     },
     {
       "type": "vless",
-      "tag": "🇹🇷 土耳其 (Turkey) 01 - mqgg5630-cyber",
-      "server": "v2new.nimbaha9.ir",
-      "server_port": 8080,
-      "uuid": "89957791-e6ac-4c07-a2b2-ea0af997a433",
+      "tag": "🇹🇭 TH 01 (家宽) - mqgg5630-cyber",
+      "server": "188.114.97.1",
+      "server_port": 443,
+      "uuid": "7f3a9c21-4b8e-4d01-a502-1a2b3c4d0311",
+      "tls": {
+        "enabled": true,
+        "server_name": "orc.a56.me",
+        "insecure": true
+      },
       "transport": {
         "type": "ws",
-        "path": "/XDS45",
+        "path": "/cdnws",
         "headers": {
-          "Host": "v2new.nimbaha9.ir"
+          "Host": "orc.a56.me"
         }
       }
     },
