@@ -6,24 +6,78 @@ log-level: info
 proxies:
 - name: 🇩🇪 德国 (Germany) 01 - mqgg5630-cyber
   type: vless
-  server: 159.195.207.238
-  port: 49313
-  uuid: 855c7aaa-e7d6-463e-971e-d36032744428
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: 🇩🇪 德国 (Germany) 02 - mqgg5630-cyber
-  type: vmess
-  server: 185.177.229.95
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  server: static.237.152.62.46.clients.your-server.de
+  port: 8009
+  uuid: d5d738da-85e7-5ed0-fad0-491488c77ccf
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: hy.cksurge.ir
+- name: 🇩🇪 德国 (Germany) 02 - mqgg5630-cyber
+  type: vless
+  server: 46.62.152.237
+  port: 8009
+  uuid: d5d738da-85e7-5ed0-fad0-491488c77ccf
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: hy.cksurge.ir
 - name: 🇩🇪 德国 (Germany) 03 - mqgg5630-cyber
+  type: vless
+  server: 152.53.182.222
+  port: 8443
+  uuid: 9e42c913-9d18-46ba-8017-93bcd6fce6c2
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: KUQhgWGcF7u_dkKk4O4gULb6yydXNfooDq13yiTtbFU
+    short-id: 10e6b484e4ec
+  servername: www.github.com
+  client-fingerprint: chrome
+- name: 🇩🇪 德国 (Germany) 04 - mqgg5630-cyber
+  type: ss
+  server: 136.176.66.193
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: SWBJ2eOCrLJkAAA
+  udp: true
+- name: 🇩🇪 德国 (Germany) 05 - mqgg5630-cyber
+  type: vless
+  server: 91.107.185.86
+  port: 16893
+  uuid: 80256d6f-7cd3-4a3a-8df6-2981e52551dc
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: dpmXAfLC6-Sf6cPjkQKGx_NliRQRFZ_oUiiPA5ALW0I
+    short-id: 849711f2b99d1176
+  servername: play.google.com
+  client-fingerprint: firefox
+- name: 🇩🇪 德国 (Germany) 06 - mqgg5630-cyber
+  type: ss
+  server: 193.108.116.98
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇩🇪 德国 (Germany) 07 - mqgg5630-cyber
+  type: vless
+  server: 177.3.216.57
+  port: 443
+  uuid: 1d1eda2e-0bd7-4478-877b-1c5425c6c4dd
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: yr_opKG6DGTppNDXkk-DhGSYJZXbb9o-caexk2FZO38
+    short-id: 8f3c6e2a1b5d4f09
+  servername: tradingview.com
+  client-fingerprint: firefox
+- name: 🇩🇪 德国 (Germany) 08 - mqgg5630-cyber
   type: vless
   server: 91.107.182.189
   port: 993
@@ -37,7 +91,14 @@ proxies:
     path: /
     headers:
       Host: hw8.iranichergh.com.
-- name: 🇩🇪 德国 (Germany) 04 - mqgg5630-cyber
+- name: 🇩🇪 德国 (Germany) 09 - mqgg5630-cyber
+  type: ss
+  server: 47.254.143.169
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  udp: true
+- name: 🇩🇪 德国 (Germany) 10 - mqgg5630-cyber
   type: vless
   server: 94.159.98.82
   port: 2053
@@ -47,81 +108,19 @@ proxies:
   skip-cert-verify: true
   flow: xtls-rprx-vision
   servername: 94.159.98.82
-- name: 🇩🇪 德国 (Germany) 05 - mqgg5630-cyber
-  type: vmess
-  server: 193.108.119.87
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇩🇪 德国 (Germany) 06 - mqgg5630-cyber
-  type: ss
-  server: 47.254.128.109
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  udp: true
-- name: 🇩🇪 德国 (Germany) 07 - mqgg5630-cyber
-  type: vless
-  server: 82.118.19.153
-  port: 443
-  uuid: adcaa148-7c66-4282-a81a-99ec8afa029d
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: Tiuy8om5Lk0pWL95-8LaFFTwH0vbURVMoOkaW9xGaiE
-    short-id: 670ed9f350bd8ee0
-  servername: www.cloudflare.com
-  client-fingerprint: firefox
-- name: 🇩🇪 德国 (Germany) 08 - mqgg5630-cyber
-  type: vless
-  server: 185.125.50.21
-  port: 2053
-  uuid: fbe22815-0718-4eae-816f-e91c67d15b54
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  flow: xtls-rprx-vision
-  servername: 185.125.50.21
-- name: 🇩🇪 德国 (Germany) 09 - mqgg5630-cyber
-  type: ss
-  server: 5.61.37.19
-  port: 23272
-  cipher: chacha20-ietf-poly1305
-  password: sEGndYhnZ6RdJhJeXqeWuw
-  udp: true
-- name: 🇩🇪 德国 (Germany) 10 - mqgg5630-cyber
-  type: vless
-  server: 152.53.182.222
-  port: 8443
-  uuid: 9e42c913-9d18-46ba-8017-93bcd6fce6c2
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: KUQhgWGcF7u_dkKk4O4gULb6yydXNfooDq13yiTtbFU
-    short-id: 10e6b484e4ec
-  servername: www.github.com
-  client-fingerprint: random
 - name: 🇩🇪 德国 (Germany) 11 - mqgg5630-cyber
   type: vless
-  server: 216.106.187.170
-  port: 443
-  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+  server: demsn.welnax.ir
+  port: 9443
+  uuid: 7a46821a-fbd6-36e8-6a92-31b25d114920
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: kuruish.org
+  flow: xtls-rprx-vision
+  servername: demsn.welnax.ir
 - name: 🇩🇪 德国 (Germany) 12 - mqgg5630-cyber
   type: vless
-  server: hw7.jirjirakirani.com
+  server: 91.107.162.0
   port: 993
   uuid: 52406fc7-b008-4985-8de1-4bc43b2b873a
   udp: true
@@ -135,60 +134,67 @@ proxies:
       Host: hw7.jirjirakirani.com.
 - name: 🇩🇪 德国 (Germany) 13 - mqgg5630-cyber
   type: vless
-  server: 185.125.50.21
-  port: 2053
-  uuid: fbe22815-0718-4eae-816f-e91c67d15b54
+  server: 111.235.151.68
+  port: 9443
+  uuid: 7a46821a-fbd6-36e8-6a92-31b25d114920
   udp: true
   tls: true
   skip-cert-verify: true
   flow: xtls-rprx-vision
-  servername: 185.125.50.21
+  servername: demsn.welnax.ir
 - name: 🇩🇪 德国 (Germany) 14 - mqgg5630-cyber
   type: vless
-  server: 46.62.152.237
-  port: 8009
-  uuid: d5d738da-85e7-5ed0-fad0-491488c77ccf
+  server: 111.235.151.68
+  port: 9443
+  uuid: 7a46821a-fbd6-36e8-6a92-31b25d114920
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: hy.cksurge.ir
+  flow: xtls-rprx-vision
+  servername: demsn.welnax.ir
 - name: 🇩🇪 德国 (Germany) 15 - mqgg5630-cyber
   type: vless
-  server: 91.107.185.86
-  port: 16893
-  uuid: 80256d6f-7cd3-4a3a-8df6-2981e52551dc
+  server: 152.53.182.222
+  port: 8443
+  uuid: 9e42c913-9d18-46ba-8017-93bcd6fce6c2
   udp: true
   tls: true
   skip-cert-verify: true
+  flow: xtls-rprx-vision
   reality-opts:
-    public-key: dpmXAfLC6-Sf6cPjkQKGx_NliRQRFZ_oUiiPA5ALW0I
-    short-id: 849711f2b99d1176
-  servername: play.google.com
-  client-fingerprint: edge
+    public-key: KUQhgWGcF7u_dkKk4O4gULb6yydXNfooDq13yiTtbFU
+    short-id: 10e6b484e4ec
+  servername: www.github.com
+  client-fingerprint: firefox
 - name: 🇩🇪 德国 (Germany) 16 - mqgg5630-cyber
-  type: ss
-  server: 178.162.254.38
-  port: 8388
-  cipher: aes-256-gcm
-  password: itzvpn@321
-  udp: true
-- name: 🇩🇪 德国 (Germany) 17 - mqgg5630-cyber
-  type: ss
-  server: 18.171.135.30
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
-  udp: true
-- name: 🇩🇪 德国 (Germany) 18 - mqgg5630-cyber
   type: vless
-  server: 46.62.152.237
-  port: 8009
-  uuid: d5d738da-85e7-5ed0-fad0-491488c77ccf
+  server: 191.44.118.152
+  port: 443
+  uuid: 8c0676ea-ac9f-4de5-9c6f-b0de31e38704
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: hy.cksurge.ir
-- name: 🇩🇪 德国 (Germany) 19 - mqgg5630-cyber
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: 9-1h5QIACA5yQlzJDGh5ag_n4cvNhH4n6Ca2y3HDBjc
+    short-id: b07db271aacb7c23
+  servername: node-de.webstealing.cc
+  client-fingerprint: firefox
+- name: 🇩🇪 德国 (Germany) 17 - mqgg5630-cyber
+  type: vless
+  server: 152.53.182.222
+  port: 8443
+  uuid: 9e42c913-9d18-46ba-8017-93bcd6fce6c2
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: KUQhgWGcF7u_dkKk4O4gULb6yydXNfooDq13yiTtbFU
+    short-id: 10e6b484e4ec
+  servername: www.github.com
+  client-fingerprint: chrome
+- name: 🇩🇪 德国 (Germany) 18 - mqgg5630-cyber
   type: vless
   server: 89.167.2.185
   port: 993
@@ -202,6 +208,20 @@ proxies:
     path: /
     headers:
       Host: 89.167.2.185
+- name: 🇩🇪 德国 (Germany) 19 - mqgg5630-cyber
+  type: vless
+  server: 152.53.182.222
+  port: 8443
+  uuid: 9e42c913-9d18-46ba-8017-93bcd6fce6c2
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: KUQhgWGcF7u_dkKk4O4gULb6yydXNfooDq13yiTtbFU
+    short-id: 10e6b484e4ec
+  servername: www.github.com
+  client-fingerprint: ios
 - name: 🇩🇪 德国 (Germany) 20 - mqgg5630-cyber
   type: ss
   server: 185.226.172.8
@@ -211,83 +231,33 @@ proxies:
   udp: true
 - name: 🇩🇪 德国 (Germany) 21 - mqgg5630-cyber
   type: vless
-  server: ov-germany1.09vpn.com
-  port: 80
-  uuid: 7d90f043-ed7f-40c9-ac2f-352987904958
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /vless/
-    headers:
-      Host: ov-germany1.09vpn.com
-- name: 🇩🇪 德国 (Germany) 22 - mqgg5630-cyber
-  type: vless
-  server: 153.56.229.218
-  port: 443
-  uuid: ba0dbd83-3569-46dc-bc3d-ef6e58ffc97b
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: 3wFF83gtIA0sXj-6GGCAa--oQbSr0MVUj0FBc-0QmiE
-    short-id: e572b6579ea525d4
-  servername: 71b840t.de7.h1clayd.click
-  client-fingerprint: chrome
-- name: 🇩🇪 德国 (Germany) 23 - mqgg5630-cyber
-  type: vless
-  server: 46.62.152.237
-  port: 8009
-  uuid: d5d738da-85e7-5ed0-fad0-491488c77ccf
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: hy.cksurge.ir
-- name: 🇩🇪 德国 (Germany) 24 - mqgg5630-cyber
-  type: vless
-  server: 169.40.42.163
-  port: 443
-  uuid: d65cc14c-f53f-4fe2-b262-97856601319c
+  server: 152.53.182.222
+  port: 8443
+  uuid: 9e42c913-9d18-46ba-8017-93bcd6fce6c2
   udp: true
   tls: true
   skip-cert-verify: true
   flow: xtls-rprx-vision
   reality-opts:
-    public-key: e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg
-    short-id: c39cc7310a
-  servername: yahoo.com
-  client-fingerprint: ios
-- name: 🇩🇪 德国 (Germany) 25 - mqgg5630-cyber
+    public-key: KUQhgWGcF7u_dkKk4O4gULb6yydXNfooDq13yiTtbFU
+    short-id: 10e6b484e4ec
+  servername: www.github.com
+  client-fingerprint: edge
+- name: 🇩🇪 德国 (Germany) 22 - mqgg5630-cyber
   type: vless
-  server: 216.106.187.170
+  server: 191.44.118.152
   port: 443
-  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+  uuid: 8c0676ea-ac9f-4de5-9c6f-b0de31e38704
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: kuruish.org
-- name: 🇩🇪 德国 (Germany) 26 - mqgg5630-cyber
-  type: vless
-  server: 57.129.41.216
-  port: 80
-  uuid: 7d74eae4-8a06-4306-a923-ad686f30bf26
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /vless/
-    headers:
-      Host: OV-Germany1.09vpn.com
-- name: 🇩🇪 德国 (Germany) 27 - mqgg5630-cyber
-  type: ss
-  server: 136.176.66.193
-  port: 443
-  cipher: chacha20-ietf-poly1305
-  password: SWBJ2eOCrLJkAAA
-  udp: true
-- name: 🇩🇪 德国 (Germany) 28 - mqgg5630-cyber
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: 9-1h5QIACA5yQlzJDGh5ag_n4cvNhH4n6Ca2y3HDBjc
+    short-id: b07db271aacb7c23
+  servername: node-de.webstealing.cc
+  client-fingerprint: safari
+- name: 🇩🇪 德国 (Germany) 23 - mqgg5630-cyber
   type: vmess
   server: 216.106.187.137
   port: 443
@@ -303,25 +273,7 @@ proxies:
     path: /linkvws
     headers:
       Host: avgobeat.org
-- name: 🇩🇪 德国 (Germany) 29 - mqgg5630-cyber
-  type: vmess
-  server: 193.108.117.61
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇩🇪 德国 (Germany) 30 - mqgg5630-cyber
-  type: ss
-  server: 47.254.170.95
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  udp: true
-- name: 🇩🇪 德国 (Germany) 31 - mqgg5630-cyber
+- name: 🇩🇪 德国 (Germany) 24 - mqgg5630-cyber
   type: vless
   server: 152.53.182.222
   port: 8443
@@ -334,8 +286,171 @@ proxies:
     public-key: KUQhgWGcF7u_dkKk4O4gULb6yydXNfooDq13yiTtbFU
     short-id: 10e6b484e4ec
   servername: www.github.com
-  client-fingerprint: safari
+  client-fingerprint: random
+- name: 🇩🇪 德国 (Germany) 25 - mqgg5630-cyber
+  type: vmess
+  server: 185.177.229.95
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇩🇪 德国 (Germany) 26 - mqgg5630-cyber
+  type: ss
+  server: 47.254.149.216
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  udp: true
+- name: 🇩🇪 德国 (Germany) 27 - mqgg5630-cyber
+  type: vless
+  server: demsn.welnax.ir
+  port: 9443
+  uuid: 7a46821a-fbd6-36e8-6a92-31b25d114920
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  flow: xtls-rprx-vision
+  servername: demsn.welnax.ir
+- name: 🇩🇪 德国 (Germany) 28 - mqgg5630-cyber
+  type: ss
+  server: 47.254.170.95
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  udp: true
+- name: 🇩🇪 德国 (Germany) 29 - mqgg5630-cyber
+  type: vless
+  server: 191.44.118.152
+  port: 443
+  uuid: 8c0676ea-ac9f-4de5-9c6f-b0de31e38704
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: 9-1h5QIACA5yQlzJDGh5ag_n4cvNhH4n6Ca2y3HDBjc
+    short-id: b07db271aacb7c23
+  servername: node-de.webstealing.cc
+  client-fingerprint: chrome
+- name: 🇩🇪 德国 (Germany) 30 - mqgg5630-cyber
+  type: vless
+  server: 152.53.182.222
+  port: 8443
+  uuid: 9e42c913-9d18-46ba-8017-93bcd6fce6c2
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: KUQhgWGcF7u_dkKk4O4gULb6yydXNfooDq13yiTtbFU
+    short-id: 10e6b484e4ec
+  servername: www.github.com
+  client-fingerprint: ios
+- name: 🇩🇪 德国 (Germany) 31 - mqgg5630-cyber
+  type: ss
+  server: 18.134.246.224
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
+  udp: true
 - name: 🇩🇪 德国 (Germany) 32 - mqgg5630-cyber
+  type: vless
+  server: 216.106.187.170
+  port: 443
+  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: kuruish.org
+- name: 🇩🇪 德国 (Germany) 33 - mqgg5630-cyber
+  type: ss
+  server: 47.254.171.1
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  udp: true
+- name: 🇩🇪 德国 (Germany) 34 - mqgg5630-cyber
+  type: vless
+  server: 89.167.2.185
+  port: 993
+  uuid: 17ead557-8407-42ae-b9a1-f11a869f99c6
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ifi1.modemjibi.com.
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: 89.167.2.185
+- name: 🇩🇪 德国 (Germany) 35 - mqgg5630-cyber
+  type: vless
+  server: 46.62.152.237
+  port: 8009
+  uuid: d5d738da-85e7-5ed0-fad0-491488c77ccf
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: hy.cksurge.ir
+- name: 🇩🇪 德国 (Germany) 36 - mqgg5630-cyber
+  type: vless
+  server: 191.217.215.228
+  port: 2096
+  uuid: fbe22815-0718-4eae-816f-e91c67d15b54
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: st3b6e5.rumedia-cdn.com
+  network: ws
+  ws-opts:
+    path: /cdn/v3/live
+    headers:
+      Host: st3b6e5.rumedia-cdn.com
+- name: 🇩🇪 德国 (Germany) 37 - mqgg5630-cyber
+  type: vless
+  server: 191.44.118.152
+  port: 443
+  uuid: 8c0676ea-ac9f-4de5-9c6f-b0de31e38704
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: 9-1h5QIACA5yQlzJDGh5ag_n4cvNhH4n6Ca2y3HDBjc
+    short-id: b07db271aacb7c23
+  servername: node-de.webstealing.cc
+  client-fingerprint: chrome
+- name: 🇩🇪 德国 (Germany) 38 - mqgg5630-cyber
+  type: vless
+  server: 91.107.185.86
+  port: 16893
+  uuid: 80256d6f-7cd3-4a3a-8df6-2981e52551dc
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: dpmXAfLC6-Sf6cPjkQKGx_NliRQRFZ_oUiiPA5ALW0I
+    short-id: 849711f2b99d1176
+  servername: play.google.com
+  client-fingerprint: safari
+- name: 🇩🇪 德国 (Germany) 39 - mqgg5630-cyber
+  type: vless
+  server: 91.107.185.86
+  port: 16893
+  uuid: 80256d6f-7cd3-4a3a-8df6-2981e52551dc
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: dpmXAfLC6-Sf6cPjkQKGx_NliRQRFZ_oUiiPA5ALW0I
+    short-id: 849711f2b99d1176
+  servername: play.google.com
+  client-fingerprint: chrome
+- name: 🇩🇪 德国 (Germany) 40 - mqgg5630-cyber
   type: vless
   server: 91.107.182.189
   port: 993
@@ -349,39 +464,29 @@ proxies:
     path: /
     headers:
       Host: hw8.iranichergh.com.
-- name: 🇩🇪 德国 (Germany) 33 - mqgg5630-cyber
-  type: vmess
-  server: 193.108.119.87
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇩🇪 德国 (Germany) 34 - mqgg5630-cyber
+- name: 🇩🇪 德国 (Germany) 41 - mqgg5630-cyber
   type: vless
-  server: 91.107.162.0
-  port: 993
-  uuid: 52406fc7-b008-4985-8de1-4bc43b2b873a
+  server: 83.243.86.189
+  port: 443
+  uuid: cd78f948-69a7-43e6-b1b3-fa09eba50d5d
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: hw7.jirjirakirani.com.
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: hw7.jirjirakirani.com.
-- name: 🇩🇪 德国 (Germany) 35 - mqgg5630-cyber
-  type: ss
-  server: 193.108.116.98
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  reality-opts:
+    public-key: jfPQXsfvAIZNCDFvW_W3n3Akt6HJv1GD6XaWSApmPGk
+    short-id: 3d6eb45b18abfd6a
+  servername: www.tradingview.com
+  client-fingerprint: chrome
+- name: 🇩🇪 德国 (Germany) 42 - mqgg5630-cyber
+  type: vless
+  server: 46.62.152.237
+  port: 8009
+  uuid: d5d738da-85e7-5ed0-fad0-491488c77ccf
   udp: true
-- name: 🇩🇪 德国 (Germany) 36 - mqgg5630-cyber
+  tls: true
+  skip-cert-verify: true
+  servername: hy.cksurge.ir
+- name: 🇩🇪 德国 (Germany) 43 - mqgg5630-cyber
   type: vless
   server: 152.53.182.222
   port: 8443
@@ -394,101 +499,28 @@ proxies:
     public-key: KUQhgWGcF7u_dkKk4O4gULb6yydXNfooDq13yiTtbFU
     short-id: 10e6b484e4ec
   servername: www.github.com
-  client-fingerprint: chrome
-- name: 🇩🇪 德国 (Germany) 37 - mqgg5630-cyber
-  type: ss
-  server: 185.176.204.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇩🇪 德国 (Germany) 38 - mqgg5630-cyber
-  type: vmess
-  server: 216.106.187.137
-  port: 443
-  uuid: ee716238-0808-4db5-a6be-145dab475114
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-  network: ws
-  ws-opts:
-    path: /linkvws
-    headers:
-      Host: ''
-- name: 🇩🇪 德国 (Germany) 39 - mqgg5630-cyber
-  type: vless
-  server: 91.107.162.0
-  port: 993
-  uuid: 52406fc7-b008-4985-8de1-4bc43b2b873a
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: hw7.jirjirakirani.com.
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: hw7.jirjirakirani.com.
-- name: 🇩🇪 德国 (Germany) 40 - mqgg5630-cyber
-  type: vless
-  server: demsn.welnax.ir
-  port: 9443
-  uuid: 7a46821a-fbd6-36e8-6a92-31b25d114920
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  flow: xtls-rprx-vision
-  servername: demsn.welnax.ir
-- name: 🇩🇪 德国 (Germany) 41 - mqgg5630-cyber
-  type: vmess
-  server: 193.108.117.61
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇩🇪 德国 (Germany) 42 - mqgg5630-cyber
-  type: ss
-  server: 57.129.113.16
-  port: 8388
-  cipher: chacha20-ietf-poly1305
-  password: NcAXc0UZI6yQJE1p8QmOv8
-  udp: true
-- name: 🇩🇪 德国 (Germany) 43 - mqgg5630-cyber
-  type: vless
-  server: 191.44.118.152
-  port: 443
-  uuid: 8c0676ea-ac9f-4de5-9c6f-b0de31e38704
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: 9-1h5QIACA5yQlzJDGh5ag_n4cvNhH4n6Ca2y3HDBjc
-    short-id: b07db271aacb7c23
-  servername: node-de.webstealing.cc
-  client-fingerprint: firefox
+  client-fingerprint: edge
 - name: 🇩🇪 德国 (Germany) 44 - mqgg5630-cyber
+  type: ss
+  server: 63.181.34.29
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  udp: true
+- name: 🇩🇪 德国 (Germany) 45 - mqgg5630-cyber
   type: vless
-  server: 89.167.2.185
-  port: 993
-  uuid: 17ead557-8407-42ae-b9a1-f11a869f99c6
+  server: 153.52.85.198
+  port: 443
+  uuid: 26843758-24de-4f76-b5d0-624038e353c4
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ifi1.modemjibi.com
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: 89.167.2.185
-- name: 🇩🇪 德国 (Germany) 45 - mqgg5630-cyber
+  reality-opts:
+    public-key: xv6OUZcyzEHXFMTfumuJH-1Rd4NQ0cdmWikek4mm0m4
+    short-id: c71118d9399fb8c2
+  servername: 15d7fft.nl11.h1clayd.click
+  client-fingerprint: chrome
+- name: 🇩🇪 德国 (Germany) 46 - mqgg5630-cyber
   type: vless
   server: 191.44.118.152
   port: 443
@@ -502,17 +534,193 @@ proxies:
     short-id: b07db271aacb7c23
   servername: node-de.webstealing.cc
   client-fingerprint: random
-- name: 🇩🇪 德国 (Germany) 46 - mqgg5630-cyber
+- name: 🇩🇪 德国 (Germany) 47 - mqgg5630-cyber
   type: vless
-  server: 111.235.151.68
-  port: 9443
-  uuid: 7a46821a-fbd6-36e8-6a92-31b25d114920
+  server: 177.3.216.57
+  port: 443
+  uuid: 1d1eda2e-0bd7-4478-877b-1c5425c6c4dd
   udp: true
   tls: true
   skip-cert-verify: true
   flow: xtls-rprx-vision
-  servername: demsn.welnax.ir
-- name: 🇩🇪 德国 (Germany) 47 - mqgg5630-cyber
+  reality-opts:
+    public-key: yr_opKG6DGTppNDXkk-DhGSYJZXbb9o-caexk2FZO38
+    short-id: 8f3c6e2a1b5d4f09
+  servername: tradingview.com
+  client-fingerprint: chrome
+- name: 🇩🇪 德国 (Germany) 48 - mqgg5630-cyber
+  type: ss
+  server: 47.254.143.169
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  udp: true
+- name: 🇩🇪 德国 (Germany) 49 - mqgg5630-cyber
+  type: vless
+  server: 94.159.98.82
+  port: 2053
+  uuid: fbe22815-0718-4eae-816f-e91c67d15b54
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  flow: xtls-rprx-vision
+  servername: 94.159.98.82
+- name: 🇩🇪 德国 (Germany) 50 - mqgg5630-cyber
+  type: vmess
+  server: 193.108.117.61
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇩🇪 德国 (Germany) 51 - mqgg5630-cyber
+  type: vless
+  server: 191.217.215.186
+  port: 2053
+  uuid: fbe22815-0718-4eae-816f-e91c67d15b54
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  flow: xtls-rprx-vision
+  servername: 191.217.215.186
+- name: 🇩🇪 德国 (Germany) 52 - mqgg5630-cyber
+  type: ss
+  server: 35.178.6.34
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
+  udp: true
+- name: 🇩🇪 德国 (Germany) 53 - mqgg5630-cyber
+  type: vless
+  server: 153.56.229.218
+  port: 443
+  uuid: ba0dbd83-3569-46dc-bc3d-ef6e58ffc97b
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: 3wFF83gtIA0sXj-6GGCAa--oQbSr0MVUj0FBc-0QmiE
+    short-id: e572b6579ea525d4
+  servername: 71b840t.de7.h1clayd.click
+  client-fingerprint: chrome
+- name: 🇩🇪 德国 (Germany) 54 - mqgg5630-cyber
+  type: vless
+  server: 5da0f2t.de40.hopnode.icu
+  port: 443
+  uuid: 2da4ad05-f029-43a1-927c-fa50b817f2b5
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: wlk0wR76szPRM8sZx_s0ARqzHreR-JYQGh8lW2wNFlg
+    short-id: 940b4190cc186320
+  servername: 5da0f2t.de40.hopnode.icu
+  client-fingerprint: firefox
+- name: 🇩🇪 德国 (Germany) 55 - mqgg5630-cyber
+  type: vless
+  server: 191.217.215.228
+  port: 2053
+  uuid: fbe22815-0718-4eae-816f-e91c67d15b54
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  flow: xtls-rprx-vision
+  servername: 191.217.215.228
+- name: 🇩🇪 德国 (Germany) 56 - mqgg5630-cyber
+  type: ss
+  server: 185.226.172.8
+  port: 8008
+  cipher: aes-256-gcm
+  password: XKFKl2rULjIp74
+  udp: true
+- name: 🇩🇪 德国 (Germany) 57 - mqgg5630-cyber
+  type: vmess
+  server: 193.108.117.61
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇩🇪 德国 (Germany) 58 - mqgg5630-cyber
+  type: vless
+  server: 216.106.187.170
+  port: 443
+  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: kuruish.org
+- name: 🇩🇪 德国 (Germany) 59 - mqgg5630-cyber
+  type: vless
+  server: 152.53.182.222
+  port: 8443
+  uuid: 9e42c913-9d18-46ba-8017-93bcd6fce6c2
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: KUQhgWGcF7u_dkKk4O4gULb6yydXNfooDq13yiTtbFU
+    short-id: 10e6b484e4ec
+  servername: www.github.com
+  client-fingerprint: safari
+- name: 🇩🇪 德国 (Germany) 60 - mqgg5630-cyber
+  type: vless
+  server: 91.107.185.86
+  port: 16893
+  uuid: 80256d6f-7cd3-4a3a-8df6-2981e52551dc
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: dpmXAfLC6-Sf6cPjkQKGx_NliRQRFZ_oUiiPA5ALW0I
+    short-id: 849711f2b99d1176
+  servername: play.google.com
+  client-fingerprint: edge
+- name: 🇩🇪 德国 (Germany) 61 - mqgg5630-cyber
+  type: ss
+  server: 57.129.113.16
+  port: 8388
+  cipher: chacha20-ietf-poly1305
+  password: NcAXc0UZI6yQJE1p8QmOv8
+  udp: true
+- name: 🇩🇪 德国 (Germany) 62 - mqgg5630-cyber
+  type: vless
+  server: cloud-de01.dynv6.net
+  port: 443
+  uuid: 1d1eda2e-0bd7-4478-877b-1c5425c6c4dd
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: yr_opKG6DGTppNDXkk-DhGSYJZXbb9o-caexk2FZO38
+    short-id: 8f3c6e2a1b5d4f09
+  servername: tradingview.com
+  client-fingerprint: chrome
+- name: 🇩🇪 德国 (Germany) 63 - mqgg5630-cyber
+  type: vmess
+  server: avgobeat.org
+  port: 443
+  uuid: ee716238-0808-4db5-a6be-145dab475114
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: avgobeat.org
+  network: ws
+  ws-opts:
+    path: /linkvws
+    headers:
+      Host: avgobeat.org
+- name: 🇩🇪 德国 (Germany) 64 - mqgg5630-cyber
   type: vless
   server: 191.217.215.228
   port: 2096
@@ -526,72 +734,110 @@ proxies:
     path: /cdn/v3/live
     headers:
       Host: st3b6e5.rumedia-cdn.com
-- name: 🇩🇪 德国 (Germany) 48 - mqgg5630-cyber
+- name: 🇩🇪 德国 (Germany) 65 - mqgg5630-cyber
   type: vless
-  server: 191.217.215.186
+  server: 152.53.182.222
+  port: 8443
+  uuid: 9e42c913-9d18-46ba-8017-93bcd6fce6c2
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: KUQhgWGcF7u_dkKk4O4gULb6yydXNfooDq13yiTtbFU
+    short-id: 10e6b484e4ec
+  servername: www.github.com
+  client-fingerprint: safari
+- name: 🇩🇪 德国 (Germany) 66 - mqgg5630-cyber
+  type: vless
+  server: bropas.netbazshop.ir
+  port: 8080
+  uuid: a6c4de33-b99f-4ea0-8762-67eedd3917cc
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: n6X7NsIIyoJD95edXX99lNR4Rm26bTl_2nVo3sml4jI
+    short-id: '488942'
+  servername: tgju.org
+  client-fingerprint: firefox
+- name: 🇩🇪 德国 (Germany) 67 - mqgg5630-cyber
+  type: vless
+  server: 159.195.207.238
+  port: 49313
+  uuid: 855c7aaa-e7d6-463e-971e-d36032744428
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇩🇪 德国 (Germany) 68 - mqgg5630-cyber
+  type: vless
+  server: 159.195.207.238
+  port: 49313
+  uuid: 855c7aaa-e7d6-463e-971e-d36032744428
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇩🇪 德国 (Germany) 69 - mqgg5630-cyber
+  type: vless
+  server: 191.44.118.152
+  port: 443
+  uuid: 8c0676ea-ac9f-4de5-9c6f-b0de31e38704
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: 9-1h5QIACA5yQlzJDGh5ag_n4cvNhH4n6Ca2y3HDBjc
+    short-id: b07db271aacb7c23
+  servername: node-de.webstealing.cc
+  client-fingerprint: edge
+- name: 🇩🇪 德国 (Germany) 70 - mqgg5630-cyber
+  type: ss
+  server: 178.162.254.38
+  port: 8388
+  cipher: aes-256-gcm
+  password: itzvpn@321
+  udp: true
+- name: 🇩🇪 德国 (Germany) 71 - mqgg5630-cyber
+  type: vless
+  server: 185.125.50.21
   port: 2053
   uuid: fbe22815-0718-4eae-816f-e91c67d15b54
   udp: true
   tls: true
   skip-cert-verify: true
   flow: xtls-rprx-vision
-  servername: 191.217.215.186
-- name: 🇩🇪 德国 (Germany) 49 - mqgg5630-cyber
+  servername: 185.125.50.21
+- name: 🇩🇪 德国 (Germany) 72 - mqgg5630-cyber
   type: vless
-  server: 185.255.115.103
+  server: 169.40.42.90
   port: 443
-  uuid: 4201786b-d99b-4147-a5f0-20d47acddb81
+  uuid: d65cc14c-f53f-4fe2-b262-97856601319c
   udp: true
   tls: true
   skip-cert-verify: true
   flow: xtls-rprx-vision
   reality-opts:
-    public-key: MzgB17ZFbKqs8pbC3EscTzHid_ENc-k_Cp6nXl-2knw
-    short-id: 6976d670818644cc
-  servername: 4935e4t.de25.h1clayd.click
-  client-fingerprint: ios
-- name: 🇩🇪 德国 (Germany) 50 - mqgg5630-cyber
-  type: vmess
-  server: 193.108.117.61
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇩🇪 德国 (Germany) 51 - mqgg5630-cyber
-  type: ss
-  server: 185.176.204.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇩🇪 德国 (Germany) 52 - mqgg5630-cyber
-  type: vless
-  server: 83.243.86.189
-  port: 443
-  uuid: cd78f948-69a7-43e6-b1b3-fa09eba50d5d
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: jfPQXsfvAIZNCDFvW_W3n3Akt6HJv1GD6XaWSApmPGk
-    short-id: 3d6eb45b18abfd6a
-  servername: www.tradingview.com
+    public-key: e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg
+    short-id: c39cc7310a
+  servername: yahoo.com
   client-fingerprint: chrome
-- name: 🇩🇪 德国 (Germany) 53 - mqgg5630-cyber
+- name: 🇩🇪 德国 (Germany) 73 - mqgg5630-cyber
   type: vless
   server: 191.217.215.228
-  port: 2053
+  port: 2096
   uuid: fbe22815-0718-4eae-816f-e91c67d15b54
   udp: true
   tls: true
   skip-cert-verify: true
-  flow: xtls-rprx-vision
-  servername: 191.217.215.228
-- name: 🇩🇪 德国 (Germany) 54 - mqgg5630-cyber
+  servername: st3b6e5.rumedia-cdn.com
+  network: ws
+  ws-opts:
+    path: /cdn/v3/live
+    headers:
+      Host: 191.217.215.228
+- name: 🇩🇪 德国 (Germany) 74 - mqgg5630-cyber
   type: vless
   server: 46.247.109.135
   port: 443
@@ -604,41 +850,73 @@ proxies:
     short-id: ''
   servername: graff.cosmograff.com
   client-fingerprint: firefox
-- name: 🇩🇪 德国 (Germany) 55 - mqgg5630-cyber
-  type: ss
-  server: 47.254.171.1
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+- name: 🇩🇪 德国 (Germany) 75 - mqgg5630-cyber
+  type: vmess
+  server: 193.108.119.87
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
-- name: 🇩🇪 德国 (Germany) 56 - mqgg5630-cyber
-  type: ss
-  server: 47.254.149.216
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇩🇪 德国 (Germany) 76 - mqgg5630-cyber
+  type: vmess
+  server: 193.108.117.61
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
-- name: 🇩🇪 德国 (Germany) 57 - mqgg5630-cyber
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇩🇪 德国 (Germany) 77 - mqgg5630-cyber
+  type: ss
+  server: 193.108.116.98
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇩🇪 德国 (Germany) 78 - mqgg5630-cyber
   type: vless
-  server: 191.217.215.228
-  port: 2096
+  server: 91.107.162.0
+  port: 993
+  uuid: 52406fc7-b008-4985-8de1-4bc43b2b873a
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: hw7.jirjirakirani.com.
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: hw7.jirjirakirani.com.
+- name: 🇩🇪 德国 (Germany) 79 - mqgg5630-cyber
+  type: vless
+  server: 130.12.242.106
+  port: 443
+  uuid: bc058e69-0444-4c7b-98da-bd67f0b143da
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: vnjp7zIK2H3CGdjSis_79KXqS6IG-opmpbETPUD-EC8
+    short-id: 15affa0af66dfc79
+  servername: deepl.com
+  client-fingerprint: random
+- name: 🇩🇪 德国 (Germany) 80 - mqgg5630-cyber
+  type: vless
+  server: 185.125.50.21
+  port: 2053
   uuid: fbe22815-0718-4eae-816f-e91c67d15b54
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: st3b6e5.rumedia-cdn.com
-  network: ws
-  ws-opts:
-    path: /cdn/v3/live
-    headers:
-      Host: st3b6e5.rumedia-cdn.com
-- name: 🇩🇪 德国 (Germany) 58 - mqgg5630-cyber
-  type: ss
-  server: 47.254.175.2
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  udp: true
+  flow: xtls-rprx-vision
+  servername: 185.125.50.21
 proxy-groups:
 - name: PROXIES
   type: select
@@ -702,6 +980,28 @@ proxy-groups:
   - 🇩🇪 德国 (Germany) 56 - mqgg5630-cyber
   - 🇩🇪 德国 (Germany) 57 - mqgg5630-cyber
   - 🇩🇪 德国 (Germany) 58 - mqgg5630-cyber
+  - 🇩🇪 德国 (Germany) 59 - mqgg5630-cyber
+  - 🇩🇪 德国 (Germany) 60 - mqgg5630-cyber
+  - 🇩🇪 德国 (Germany) 61 - mqgg5630-cyber
+  - 🇩🇪 德国 (Germany) 62 - mqgg5630-cyber
+  - 🇩🇪 德国 (Germany) 63 - mqgg5630-cyber
+  - 🇩🇪 德国 (Germany) 64 - mqgg5630-cyber
+  - 🇩🇪 德国 (Germany) 65 - mqgg5630-cyber
+  - 🇩🇪 德国 (Germany) 66 - mqgg5630-cyber
+  - 🇩🇪 德国 (Germany) 67 - mqgg5630-cyber
+  - 🇩🇪 德国 (Germany) 68 - mqgg5630-cyber
+  - 🇩🇪 德国 (Germany) 69 - mqgg5630-cyber
+  - 🇩🇪 德国 (Germany) 70 - mqgg5630-cyber
+  - 🇩🇪 德国 (Germany) 71 - mqgg5630-cyber
+  - 🇩🇪 德国 (Germany) 72 - mqgg5630-cyber
+  - 🇩🇪 德国 (Germany) 73 - mqgg5630-cyber
+  - 🇩🇪 德国 (Germany) 74 - mqgg5630-cyber
+  - 🇩🇪 德国 (Germany) 75 - mqgg5630-cyber
+  - 🇩🇪 德国 (Germany) 76 - mqgg5630-cyber
+  - 🇩🇪 德国 (Germany) 77 - mqgg5630-cyber
+  - 🇩🇪 德国 (Germany) 78 - mqgg5630-cyber
+  - 🇩🇪 德国 (Germany) 79 - mqgg5630-cyber
+  - 🇩🇪 德国 (Germany) 80 - mqgg5630-cyber
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -765,5 +1065,27 @@ proxy-groups:
   - 🇩🇪 德国 (Germany) 56 - mqgg5630-cyber
   - 🇩🇪 德国 (Germany) 57 - mqgg5630-cyber
   - 🇩🇪 德国 (Germany) 58 - mqgg5630-cyber
+  - 🇩🇪 德国 (Germany) 59 - mqgg5630-cyber
+  - 🇩🇪 德国 (Germany) 60 - mqgg5630-cyber
+  - 🇩🇪 德国 (Germany) 61 - mqgg5630-cyber
+  - 🇩🇪 德国 (Germany) 62 - mqgg5630-cyber
+  - 🇩🇪 德国 (Germany) 63 - mqgg5630-cyber
+  - 🇩🇪 德国 (Germany) 64 - mqgg5630-cyber
+  - 🇩🇪 德国 (Germany) 65 - mqgg5630-cyber
+  - 🇩🇪 德国 (Germany) 66 - mqgg5630-cyber
+  - 🇩🇪 德国 (Germany) 67 - mqgg5630-cyber
+  - 🇩🇪 德国 (Germany) 68 - mqgg5630-cyber
+  - 🇩🇪 德国 (Germany) 69 - mqgg5630-cyber
+  - 🇩🇪 德国 (Germany) 70 - mqgg5630-cyber
+  - 🇩🇪 德国 (Germany) 71 - mqgg5630-cyber
+  - 🇩🇪 德国 (Germany) 72 - mqgg5630-cyber
+  - 🇩🇪 德国 (Germany) 73 - mqgg5630-cyber
+  - 🇩🇪 德国 (Germany) 74 - mqgg5630-cyber
+  - 🇩🇪 德国 (Germany) 75 - mqgg5630-cyber
+  - 🇩🇪 德国 (Germany) 76 - mqgg5630-cyber
+  - 🇩🇪 德国 (Germany) 77 - mqgg5630-cyber
+  - 🇩🇪 德国 (Germany) 78 - mqgg5630-cyber
+  - 🇩🇪 德国 (Germany) 79 - mqgg5630-cyber
+  - 🇩🇪 德国 (Germany) 80 - mqgg5630-cyber
 rules:
 - MATCH,PROXIES

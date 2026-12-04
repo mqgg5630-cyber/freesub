@@ -8,34 +8,35 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇹🇭 TH 01 (家宽) - mqgg5630-cyber"
+        "🇨🇿 CZ 01 - mqgg5630-cyber"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇹🇭 TH 01 (家宽) - mqgg5630-cyber"
+        "🇨🇿 CZ 01 - mqgg5630-cyber"
       ],
       "url": "https://www.google.com/generate_204",
       "interval": "5m"
     },
     {
       "type": "vless",
-      "tag": "🇹🇭 TH 01 (家宽) - mqgg5630-cyber",
-      "server": "188.114.97.1",
+      "tag": "🇨🇿 CZ 01 - mqgg5630-cyber",
+      "server": "138.124.37.18",
       "server_port": 443,
-      "uuid": "7f3a9c21-4b8e-4d01-a502-1a2b3c4d0311",
+      "uuid": "e5827b6d-aa77-4ab8-a670-24193cfd1ec5",
       "tls": {
         "enabled": true,
-        "server_name": "orc.a56.me",
-        "insecure": true
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/cdnws",
-        "headers": {
-          "Host": "orc.a56.me"
+        "server_name": "de-modx.nodexphere.net",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "mvftK1HPHzpwowTw8ElAwf-GEECYx38GCTq4ihhEmAY"
         }
       }
     },

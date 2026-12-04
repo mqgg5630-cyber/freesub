@@ -20,7 +20,49 @@ proxies:
       Host: jp3.yohototo.top
 - name: 🌐 其他地区 (Other) 02 - mqgg5630-cyber
   type: vless
-  server: 104.18.37.127
+  server: 172.64.190.13
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: jp3.yohototo.top
+  network: ws
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
+- name: 🌐 其他地区 (Other) 03 - mqgg5630-cyber
+  type: vless
+  server: 104.21.0.87
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: jp3.yohototo.top
+  network: ws
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
+- name: 🌐 其他地区 (Other) 04 - mqgg5630-cyber
+  type: vless
+  server: 172.64.190.13
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: jp3.yohototo.top
+  network: ws
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
+- name: 🌐 其他地区 (Other) 05 - mqgg5630-cyber
+  type: vless
+  server: 104.19.33.25
   port: 443
   uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
   udp: true
@@ -32,35 +74,6 @@ proxies:
     path: tyxyws
     headers:
       Host: jp3.yohototo.top
-- name: 🌐 其他地区 (Other) 03 - mqgg5630-cyber
-  type: vless
-  server: 188.114.99.137
-  port: 80
-  uuid: 018a0a24-2004-4a65-9a84-45b90773ba2a
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: sg2.encryzon.com
-- name: 🌐 其他地区 (Other) 04 - mqgg5630-cyber
-  type: vmess
-  server: continent-urw-caribbean-respective.trycloudflare.com
-  port: 443
-  uuid: 2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: continent-urw-caribbean-respective.trycloudflare.com
-  network: ws
-  ws-opts:
-    path: /2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea-vm
-    headers:
-      Host: continent-urw-caribbean-respective.trycloudflare.com
 proxy-groups:
 - name: PROXIES
   type: select
@@ -70,6 +83,7 @@ proxy-groups:
   - 🌐 其他地区 (Other) 02 - mqgg5630-cyber
   - 🌐 其他地区 (Other) 03 - mqgg5630-cyber
   - 🌐 其他地区 (Other) 04 - mqgg5630-cyber
+  - 🌐 其他地区 (Other) 05 - mqgg5630-cyber
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -79,5 +93,6 @@ proxy-groups:
   - 🌐 其他地区 (Other) 02 - mqgg5630-cyber
   - 🌐 其他地区 (Other) 03 - mqgg5630-cyber
   - 🌐 其他地区 (Other) 04 - mqgg5630-cyber
+  - 🌐 其他地区 (Other) 05 - mqgg5630-cyber
 rules:
 - MATCH,PROXIES
