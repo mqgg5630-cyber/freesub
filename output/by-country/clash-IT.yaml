@@ -6,14 +6,14 @@ log-level: info
 proxies:
 - name: 🇮🇹 意大利 (Italy) 01 - mqgg5630-cyber
   type: ss
-  server: 185.164.175.81
+  server: 202.50.253.54
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇮🇹 意大利 (Italy) 02 - mqgg5630-cyber
   type: ss
-  server: 202.50.253.27
+  server: 202.50.253.90
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -27,14 +27,14 @@ proxies:
   udp: true
 - name: 🇮🇹 意大利 (Italy) 04 - mqgg5630-cyber
   type: ss
-  server: 202.50.253.18
+  server: 202.50.253.45
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇮🇹 意大利 (Italy) 05 - mqgg5630-cyber
   type: ss
-  server: 202.50.253.36
+  server: 202.50.253.27
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -48,35 +48,35 @@ proxies:
   udp: true
 - name: 🇮🇹 意大利 (Italy) 07 - mqgg5630-cyber
   type: ss
-  server: 202.50.253.63
+  server: 202.50.253.45
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇮🇹 意大利 (Italy) 08 - mqgg5630-cyber
   type: ss
-  server: 202.50.253.81
+  server: 202.50.253.54
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇮🇹 意大利 (Italy) 09 - mqgg5630-cyber
   type: ss
-  server: 202.50.253.81
+  server: 202.50.253.99
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇮🇹 意大利 (Italy) 10 - mqgg5630-cyber
   type: ss
-  server: 202.50.253.90
+  server: 202.50.253.72
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇮🇹 意大利 (Italy) 11 - mqgg5630-cyber
   type: ss
-  server: 202.50.253.45
+  server: 202.50.253.18
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -90,28 +90,35 @@ proxies:
   udp: true
 - name: 🇮🇹 意大利 (Italy) 13 - mqgg5630-cyber
   type: ss
-  server: 202.50.253.18
+  server: 202.50.253.81
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇮🇹 意大利 (Italy) 14 - mqgg5630-cyber
-  type: ss
-  server: 202.50.253.36
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  type: vless
+  server: 217.60.57.76
+  port: 8443
+  uuid: d6f86ea2-e932-4ee8-aa54-e5203d42c173
   udp: true
+  tls: true
+  skip-cert-verify: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: 17-fqcIIoH1zjdxdokN-V7uOGx4aHzggiApZKyLXqQM
+    short-id: c41e35299956dfb4
+  servername: glyphs.larchstatic.com
+  client-fingerprint: safari
 - name: 🇮🇹 意大利 (Italy) 15 - mqgg5630-cyber
   type: ss
-  server: 202.50.253.72
+  server: 202.50.253.63
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇮🇹 意大利 (Italy) 16 - mqgg5630-cyber
   type: ss
-  server: 202.50.253.45
+  server: 202.50.253.36
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -125,186 +132,52 @@ proxies:
   udp: true
 - name: 🇮🇹 意大利 (Italy) 18 - mqgg5630-cyber
   type: ss
-  server: 202.50.253.54
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇮🇹 意大利 (Italy) 19 - mqgg5630-cyber
-  type: vless
-  server: 82.118.16.189
-  port: 443
-  uuid: 29f178f7-f96f-46ba-8fc0-bbcd690ba788
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: zmo2VkZkfjh2kWjaRghXUs39ImQo87LmPhjvzbX3yB4
-    short-id: 1e9a49dd374c1191
-  servername: www.cloudflare.com
-  client-fingerprint: firefox
-- name: 🇮🇹 意大利 (Italy) 20 - mqgg5630-cyber
-  type: vless
-  server: 217.60.57.76
-  port: 8443
-  uuid: d6f86ea2-e932-4ee8-aa54-e5203d42c173
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: 17-fqcIIoH1zjdxdokN-V7uOGx4aHzggiApZKyLXqQM
-    short-id: c41e35299956dfb4
-  servername: glyphs.larchstatic.com
-  client-fingerprint: edge
-- name: 🇮🇹 意大利 (Italy) 21 - mqgg5630-cyber
-  type: vless
-  server: 217.60.57.76
-  port: 8443
-  uuid: d6f86ea2-e932-4ee8-aa54-e5203d42c173
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: 17-fqcIIoH1zjdxdokN-V7uOGx4aHzggiApZKyLXqQM
-    short-id: c41e35299956dfb4
-  servername: glyphs.larchstatic.com
-  client-fingerprint: firefox
-- name: 🇮🇹 意大利 (Italy) 22 - mqgg5630-cyber
-  type: vless
-  server: 217.60.57.76
-  port: 8443
-  uuid: d6f86ea2-e932-4ee8-aa54-e5203d42c173
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: 17-fqcIIoH1zjdxdokN-V7uOGx4aHzggiApZKyLXqQM
-    short-id: c41e35299956dfb4
-  servername: glyphs.larchstatic.com
-  client-fingerprint: safari
-- name: 🇮🇹 意大利 (Italy) 23 - mqgg5630-cyber
-  type: vless
-  server: 217.60.57.76
-  port: 8443
-  uuid: d6f86ea2-e932-4ee8-aa54-e5203d42c173
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: 17-fqcIIoH1zjdxdokN-V7uOGx4aHzggiApZKyLXqQM
-    short-id: c41e35299956dfb4
-  servername: glyphs.larchstatic.com
-  client-fingerprint: safari
-- name: 🇮🇹 意大利 (Italy) 24 - mqgg5630-cyber
-  type: vless
-  server: 217.60.57.76
-  port: 8443
-  uuid: d6f86ea2-e932-4ee8-aa54-e5203d42c173
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: 17-fqcIIoH1zjdxdokN-V7uOGx4aHzggiApZKyLXqQM
-    short-id: c41e35299956dfb4
-  servername: glyphs.larchstatic.com
-  client-fingerprint: chrome
-- name: 🇮🇹 意大利 (Italy) 25 - mqgg5630-cyber
-  type: vless
-  server: 217.60.57.76
-  port: 8443
-  uuid: d6f86ea2-e932-4ee8-aa54-e5203d42c173
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: 17-fqcIIoH1zjdxdokN-V7uOGx4aHzggiApZKyLXqQM
-    short-id: c41e35299956dfb4
-  servername: glyphs.larchstatic.com
-  client-fingerprint: firefox
-- name: 🇮🇹 意大利 (Italy) 26 - mqgg5630-cyber
-  type: ss
-  server: 202.50.253.99
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇮🇹 意大利 (Italy) 27 - mqgg5630-cyber
-  type: ss
   server: 202.50.253.72
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇮🇹 意大利 (Italy) 28 - mqgg5630-cyber
+- name: 🇮🇹 意大利 (Italy) 19 - mqgg5630-cyber
   type: ss
-  server: 202.50.253.54
+  server: 202.50.253.81
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇮🇹 意大利 (Italy) 29 - mqgg5630-cyber
+- name: 🇮🇹 意大利 (Italy) 20 - mqgg5630-cyber
+  type: ss
+  server: 185.164.175.81
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇮🇹 意大利 (Italy) 21 - mqgg5630-cyber
   type: vless
-  server: 217.60.57.76
-  port: 8443
-  uuid: d6f86ea2-e932-4ee8-aa54-e5203d42c173
+  server: 57.131.38.163
+  port: 2053
+  uuid: 06184d34-c8c0-403b-9df7-f5cbd865650f
   udp: true
   tls: true
   skip-cert-verify: true
-  flow: xtls-rprx-vision
   reality-opts:
-    public-key: 17-fqcIIoH1zjdxdokN-V7uOGx4aHzggiApZKyLXqQM
-    short-id: c41e35299956dfb4
-  servername: glyphs.larchstatic.com
-  client-fingerprint: edge
-- name: 🇮🇹 意大利 (Italy) 30 - mqgg5630-cyber
-  type: vless
-  server: 217.60.57.76
-  port: 8443
-  uuid: d6f86ea2-e932-4ee8-aa54-e5203d42c173
+    public-key: r0dikfj3S7_pyyxCvciNVDIlCHhM3JUgWbqCOOeAIVI
+    short-id: 26add55edd7d1e11
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
+- name: 🇮🇹 意大利 (Italy) 22 - mqgg5630-cyber
+  type: ss
+  server: 202.50.253.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: 17-fqcIIoH1zjdxdokN-V7uOGx4aHzggiApZKyLXqQM
-    short-id: c41e35299956dfb4
-  servername: glyphs.larchstatic.com
-  client-fingerprint: safari
-- name: 🇮🇹 意大利 (Italy) 31 - mqgg5630-cyber
-  type: vless
-  server: 217.60.57.76
-  port: 8443
-  uuid: d6f86ea2-e932-4ee8-aa54-e5203d42c173
+- name: 🇮🇹 意大利 (Italy) 23 - mqgg5630-cyber
+  type: ss
+  server: 185.164.175.81
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: 17-fqcIIoH1zjdxdokN-V7uOGx4aHzggiApZKyLXqQM
-    short-id: c41e35299956dfb4
-  servername: glyphs.larchstatic.com
-  client-fingerprint: safari
-- name: 🇮🇹 意大利 (Italy) 32 - mqgg5630-cyber
-  type: vless
-  server: 217.60.57.76
-  port: 8443
-  uuid: d6f86ea2-e932-4ee8-aa54-e5203d42c173
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: 17-fqcIIoH1zjdxdokN-V7uOGx4aHzggiApZKyLXqQM
-    short-id: c41e35299956dfb4
-  servername: glyphs.larchstatic.com
-  client-fingerprint: random
 proxy-groups:
 - name: PROXIES
   type: select
@@ -333,15 +206,6 @@ proxy-groups:
   - 🇮🇹 意大利 (Italy) 21 - mqgg5630-cyber
   - 🇮🇹 意大利 (Italy) 22 - mqgg5630-cyber
   - 🇮🇹 意大利 (Italy) 23 - mqgg5630-cyber
-  - 🇮🇹 意大利 (Italy) 24 - mqgg5630-cyber
-  - 🇮🇹 意大利 (Italy) 25 - mqgg5630-cyber
-  - 🇮🇹 意大利 (Italy) 26 - mqgg5630-cyber
-  - 🇮🇹 意大利 (Italy) 27 - mqgg5630-cyber
-  - 🇮🇹 意大利 (Italy) 28 - mqgg5630-cyber
-  - 🇮🇹 意大利 (Italy) 29 - mqgg5630-cyber
-  - 🇮🇹 意大利 (Italy) 30 - mqgg5630-cyber
-  - 🇮🇹 意大利 (Italy) 31 - mqgg5630-cyber
-  - 🇮🇹 意大利 (Italy) 32 - mqgg5630-cyber
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -370,14 +234,5 @@ proxy-groups:
   - 🇮🇹 意大利 (Italy) 21 - mqgg5630-cyber
   - 🇮🇹 意大利 (Italy) 22 - mqgg5630-cyber
   - 🇮🇹 意大利 (Italy) 23 - mqgg5630-cyber
-  - 🇮🇹 意大利 (Italy) 24 - mqgg5630-cyber
-  - 🇮🇹 意大利 (Italy) 25 - mqgg5630-cyber
-  - 🇮🇹 意大利 (Italy) 26 - mqgg5630-cyber
-  - 🇮🇹 意大利 (Italy) 27 - mqgg5630-cyber
-  - 🇮🇹 意大利 (Italy) 28 - mqgg5630-cyber
-  - 🇮🇹 意大利 (Italy) 29 - mqgg5630-cyber
-  - 🇮🇹 意大利 (Italy) 30 - mqgg5630-cyber
-  - 🇮🇹 意大利 (Italy) 31 - mqgg5630-cyber
-  - 🇮🇹 意大利 (Italy) 32 - mqgg5630-cyber
 rules:
 - MATCH,PROXIES

@@ -1,0 +1,78 @@
+{
+  "log": {
+    "level": "info"
+  },
+  "outbounds": [
+    {
+      "type": "selector",
+      "tag": "select",
+      "outbounds": [
+        "auto",
+        "🇲🇴 MO 01 - mqgg5630-cyber",
+        "🇲🇴 MO 02 - mqgg5630-cyber"
+      ]
+    },
+    {
+      "type": "urltest",
+      "tag": "auto",
+      "outbounds": [
+        "🇲🇴 MO 01 - mqgg5630-cyber",
+        "🇲🇴 MO 02 - mqgg5630-cyber"
+      ],
+      "url": "https://www.google.com/generate_204",
+      "interval": "5m"
+    },
+    {
+      "type": "vless",
+      "tag": "🇲🇴 MO 01 - mqgg5630-cyber",
+      "server": "chongshifei.cpminig.com",
+      "server_port": 443,
+      "uuid": "725704a8-9fac-4151-9457-54aa81791643",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.venetianmacao.com",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "INcpi-jMJjdEfLzD8sRuAS1BkeEnk2-bh1zpux4sPXE",
+          "short_id": "60a6ce4607a7f2ce"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇲🇴 MO 02 - mqgg5630-cyber",
+      "server": "hp.cpminig.com",
+      "server_port": 443,
+      "uuid": "725704a8-9fac-4151-9457-54aa81791643",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.apple.com",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "b0TDWhxnBZIjjv73j1MWmbdzHB-93HLHvOZ1BeNRCFs",
+          "short_id": "fb6f1ba0"
+        }
+      }
+    },
+    {
+      "type": "direct",
+      "tag": "direct"
+    },
+    {
+      "type": "block",
+      "tag": "block"
+    }
+  ]
+}

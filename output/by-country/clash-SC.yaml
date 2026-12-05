@@ -6,6 +6,20 @@ log-level: info
 proxies:
 - name: 🇸🇨 SC 01 - mqgg5630-cyber
   type: vless
+  server: 196.196.149.18
+  port: 443
+  uuid: 4201786b-d99b-4147-a5f0-20d47acddb81
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: MzgB17ZFbKqs8pbC3EscTzHid_ENc-k_Cp6nXl-2knw
+    short-id: 6976d670818644cc
+  servername: 4935e4t.de25.h1clayd.click
+  client-fingerprint: chrome
+- name: 🇸🇨 SC 02 - mqgg5630-cyber
+  type: vless
   server: 45.145.56.134
   port: 443
   uuid: 881ae950-6a86-491e-aa90-7087d243637c
@@ -13,29 +27,20 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: de5.omgcloud.ru
-- name: 🇸🇨 SC 02 - mqgg5630-cyber
-  type: vless
-  server: 45.145.56.45
-  port: 443
-  uuid: c23c9520-ae93-4380-8328-921fd7bedc5f
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 45.145.56.78
 - name: 🇸🇨 SC 03 - mqgg5630-cyber
   type: vless
-  server: 201.4.100.9
-  port: 443
-  uuid: cc84e386-b814-4cc8-bef1-a0732da9a6b3
+  server: 154.218.15.250
+  port: 2083
+  uuid: 40af9131-d540-448a-bc56-5bba147a1dc3
   udp: true
   tls: true
   skip-cert-verify: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: D2vgGR7KojsxONEWfX5P-zLnM_wNuYx0eeI5s3wjcHA
-    short-id: 29ec2393169cc890
-  servername: betmenvpn.store
-  client-fingerprint: firefox
+  servername: proxy-1cu.pages.dev
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: proxy-1cu.pages.dev
 - name: 🇸🇨 SC 04 - mqgg5630-cyber
   type: vless
   server: 45.145.56.134
@@ -47,13 +52,18 @@ proxies:
   servername: de5.omgcloud.ru
 - name: 🇸🇨 SC 05 - mqgg5630-cyber
   type: vless
-  server: 45.145.56.134
-  port: 443
-  uuid: 881ae950-6a86-491e-aa90-7087d243637c
+  server: 154.211.8.227
+  port: 2087
+  uuid: 40af9131-d540-448a-bc56-5bba147a1dc3
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: de5.omgcloud.ru
+  servername: proxy-34l.pages.dev
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: proxy-34l.pages.dev
 - name: 🇸🇨 SC 06 - mqgg5630-cyber
   type: trojan
   server: 156.226.174.41
@@ -62,6 +72,24 @@ proxies:
   udp: true
   sni: t29.emnode.top
   skip-cert-verify: true
+- name: 🇸🇨 SC 07 - mqgg5630-cyber
+  type: vless
+  server: 45.145.56.45
+  port: 443
+  uuid: c23c9520-ae93-4380-8328-921fd7bedc5f
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 45.145.56.78
+- name: 🇸🇨 SC 08 - mqgg5630-cyber
+  type: vless
+  server: 45.145.56.134
+  port: 443
+  uuid: 881ae950-6a86-491e-aa90-7087d243637c
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: de5.omgcloud.ru
 proxy-groups:
 - name: PROXIES
   type: select
@@ -73,6 +101,8 @@ proxy-groups:
   - 🇸🇨 SC 04 - mqgg5630-cyber
   - 🇸🇨 SC 05 - mqgg5630-cyber
   - 🇸🇨 SC 06 - mqgg5630-cyber
+  - 🇸🇨 SC 07 - mqgg5630-cyber
+  - 🇸🇨 SC 08 - mqgg5630-cyber
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -84,5 +114,7 @@ proxy-groups:
   - 🇸🇨 SC 04 - mqgg5630-cyber
   - 🇸🇨 SC 05 - mqgg5630-cyber
   - 🇸🇨 SC 06 - mqgg5630-cyber
+  - 🇸🇨 SC 07 - mqgg5630-cyber
+  - 🇸🇨 SC 08 - mqgg5630-cyber
 rules:
 - MATCH,PROXIES
