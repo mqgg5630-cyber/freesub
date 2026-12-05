@@ -6,12 +6,68 @@ log-level: info
 proxies:
 - name: 🇯🇵 日本 (Japan) 01 - mqgg5630-cyber
   type: ss
-  server: 84.247.155.196
-  port: 80
+  server: 8.216.9.154
+  port: 5555
   cipher: aes-256-gcm
-  password: 3eOFeNssde7PYYMv
+  password: '123456'
   udp: true
 - name: 🇯🇵 日本 (Japan) 02 - mqgg5630-cyber
+  type: vless
+  server: 192.238.162.41
+  port: 443
+  uuid: 7858b795-6585-4b85-974b-2130209d16a8
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: owQR7S8Ey1NwRJhwYD8qXnbtPPL305CaQTsPsvuaHiE
+    short-id: c5967a84c78d02d3
+  servername: www.hhgaa.cc
+  client-fingerprint: firefox
+- name: 🇯🇵 日本 (Japan) 03 - mqgg5630-cyber
+  type: vless
+  server: 162.159.254.3
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: jp3.yohototo.top
+  network: ws
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
+- name: 🇯🇵 日本 (Japan) 04 - mqgg5630-cyber
+  type: ss
+  server: 8.216.14.94
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇯🇵 日本 (Japan) 05 - mqgg5630-cyber
+  type: ss
+  server: 8.209.197.190
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇯🇵 日本 (Japan) 06 - mqgg5630-cyber
+  type: ss
+  server: 8.216.15.55
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇯🇵 日本 (Japan) 07 - mqgg5630-cyber
+  type: ss
+  server: 8.216.9.190
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇯🇵 日本 (Japan) 08 - mqgg5630-cyber
   type: vless
   server: 158.101.151.157
   port: 443
@@ -25,65 +81,6 @@ proxies:
     short-id: 684c7531e599dec0
   servername: www.microsoft.com
   client-fingerprint: firefox
-- name: 🇯🇵 日本 (Japan) 03 - mqgg5630-cyber
-  type: vmess
-  server: 168.110.63.247
-  port: 8081
-  uuid: c3bde296-8e44-4b8c-a325-577d5b3cc7c8
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /vless
-    headers:
-      Host: 168.110.63.247
-- name: 🇯🇵 日本 (Japan) 04 - mqgg5630-cyber
-  type: ss
-  server: 8.216.3.83
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: 🇯🇵 日本 (Japan) 05 - mqgg5630-cyber
-  type: ss
-  server: 47.91.2.13
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: 🇯🇵 日本 (Japan) 06 - mqgg5630-cyber
-  type: ss
-  server: 47.91.29.60
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: 🇯🇵 日本 (Japan) 07 - mqgg5630-cyber
-  type: vmess
-  server: JP032011.ssgreen.org
-  port: 443
-  uuid: 901145de-ec56-4e5c-babd-44ab7a0b633d
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: JP032011.ssgreen.org
-  network: ws
-  ws-opts:
-    path: /wes
-    headers:
-      Host: JP032011.ssgreen.org
-- name: 🇯🇵 日本 (Japan) 08 - mqgg5630-cyber
-  type: ss
-  server: 8.216.9.142
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
 - name: 🇯🇵 日本 (Japan) 09 - mqgg5630-cyber
   type: vless
   server: 158.101.151.157
@@ -100,121 +97,69 @@ proxies:
   client-fingerprint: chrome
 - name: 🇯🇵 日本 (Japan) 10 - mqgg5630-cyber
   type: vmess
-  server: jp032006.ssgreen.org
-  port: 443
-  uuid: d774e1a6-a606-4ca8-a9f5-ce311bb236e5
+  server: 168.110.63.247
+  port: 8081
+  uuid: c3bde296-8e44-4b8c-a325-577d5b3cc7c8
   alterId: 0
   cipher: auto
   udp: true
-  tls: true
+  tls: false
   skip-cert-verify: true
-  servername: jp032006.ssgreen.org
   network: ws
   ws-opts:
-    path: /wes
+    path: /vless
     headers:
-      Host: jp032006.ssgreen.org
+      Host: ''
 - name: 🇯🇵 日本 (Japan) 11 - mqgg5630-cyber
   type: ss
-  server: 8.216.4.158
+  server: 8.216.8.185
   port: 5555
   cipher: aes-256-gcm
   password: '123456'
   udp: true
 - name: 🇯🇵 日本 (Japan) 12 - mqgg5630-cyber
   type: ss
-  server: 8.209.221.90
+  server: 47.91.15.175
   port: 5555
   cipher: aes-256-gcm
   password: '123456'
   udp: true
 - name: 🇯🇵 日本 (Japan) 13 - mqgg5630-cyber
   type: ss
+  server: 8.216.18.139
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇯🇵 日本 (Japan) 14 - mqgg5630-cyber
+  type: ss
   server: 84.247.155.196
-  port: 443
+  port: 80
   cipher: aes-256-gcm
   password: 3eOFeNssde7PYYMv
   udp: true
-- name: 🇯🇵 日本 (Japan) 14 - mqgg5630-cyber
-  type: vmess
-  server: 168.110.63.247
-  port: 8081
-  uuid: c3bde296-8e44-4b8c-a325-577d5b3cc7c8
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /vless
-    headers:
-      Host: 168.110.63.247
 - name: 🇯🇵 日本 (Japan) 15 - mqgg5630-cyber
-  type: vmess
-  server: 168.110.63.247
-  port: 8081
-  uuid: c3bde296-8e44-4b8c-a325-577d5b3cc7c8
-  alterId: 0
-  cipher: auto
+  type: vless
+  server: 185.200.66.193
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
   udp: true
-  tls: false
+  tls: true
   skip-cert-verify: true
+  servername: jp3.yohototo.top
   network: ws
   ws-opts:
-    path: /vless
+    path: /tyxyws
     headers:
-      Host: 168.110.63.247
+      Host: jp3.yohototo.top
 - name: 🇯🇵 日本 (Japan) 16 - mqgg5630-cyber
-  type: vless
-  server: 158.101.151.157
-  port: 443
-  uuid: 66171cbe-0b4b-4b24-99f6-d5a822f4dc9a
+  type: ss
+  server: 8.216.9.15
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
   udp: true
-  tls: true
-  skip-cert-verify: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: 99eQkMBHqOEKororOWKFlmH8M0o9VaVpV9w1vQIxhz8
-    short-id: 684c7531e599dec0
-  servername: www.microsoft.com
-  client-fingerprint: chrome
 - name: 🇯🇵 日本 (Japan) 17 - mqgg5630-cyber
-  type: ss
-  server: 8.216.8.84
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: 🇯🇵 日本 (Japan) 18 - mqgg5630-cyber
-  type: vless
-  server: 158.101.151.157
-  port: 443
-  uuid: 66171cbe-0b4b-4b24-99f6-d5a822f4dc9a
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: 99eQkMBHqOEKororOWKFlmH8M0o9VaVpV9w1vQIxhz8
-    short-id: 684c7531e599dec0
-  servername: www.microsoft.com
-  client-fingerprint: random
-- name: 🇯🇵 日本 (Japan) 19 - mqgg5630-cyber
-  type: ss
-  server: 8.216.9.154
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: 🇯🇵 日本 (Japan) 20 - mqgg5630-cyber
-  type: ss
-  server: 8.209.253.213
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: 🇯🇵 日本 (Japan) 21 - mqgg5630-cyber
   type: vmess
   server: 172.111.146.64
   port: 80
@@ -229,99 +174,138 @@ proxies:
     path: /vmess/
     headers:
       Host: zoom.us
-- name: 🇯🇵 日本 (Japan) 22 - mqgg5630-cyber
-  type: vmess
-  server: JP032006.ssgreen.org
+- name: 🇯🇵 日本 (Japan) 18 - mqgg5630-cyber
+  type: ss
+  server: 47.245.54.15
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇯🇵 日本 (Japan) 19 - mqgg5630-cyber
+  type: ss
+  server: 8.209.222.150
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇯🇵 日本 (Japan) 20 - mqgg5630-cyber
+  type: vless
+  server: 62.106.70.68
   port: 443
-  uuid: d774e1a6-a606-4ca8-a9f5-ce311bb236e5
-  alterId: 0
-  cipher: auto
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: JP032006.ssgreen.org
+  servername: jp3.yohototo.top
   network: ws
   ws-opts:
-    path: /wes
+    path: /tyxyws
     headers:
-      Host: JP032006.ssgreen.org
+      Host: jp3.yohototo.top
+- name: 🇯🇵 日本 (Japan) 21 - mqgg5630-cyber
+  type: vmess
+  server: 168.138.43.75
+  port: 80
+  uuid: 11c3627f-31e8-4695-dfbd-34076e2f1f5d
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /cctv13.m3u8
+    headers:
+      Host: jp01.a0a.xyz
+- name: 🇯🇵 日本 (Japan) 22 - mqgg5630-cyber
+  type: trojan
+  server: jpk.wentibuxiaobuda.xyz
+  port: 9443
+  password: gfVP588mN_WKDUVTnHq18uO7fCdlDW76Wu0Zbd7vtzs
+  udp: true
+  sni: jpk.wentibuxiaobuda.xyz
+  skip-cert-verify: true
 - name: 🇯🇵 日本 (Japan) 23 - mqgg5630-cyber
   type: ss
-  server: 8.211.129.80
+  server: 8.211.128.146
   port: 5555
   cipher: aes-256-gcm
   password: '123456'
   udp: true
 - name: 🇯🇵 日本 (Japan) 24 - mqgg5630-cyber
-  type: ss
-  server: 8.216.9.190
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
+  type: vless
+  server: 158.101.151.157
+  port: 443
+  uuid: 66171cbe-0b4b-4b24-99f6-d5a822f4dc9a
   udp: true
+  tls: true
+  skip-cert-verify: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: 99eQkMBHqOEKororOWKFlmH8M0o9VaVpV9w1vQIxhz8
+    short-id: 684c7531e599dec0
+  servername: www.microsoft.com
+  client-fingerprint: chrome
 - name: 🇯🇵 日本 (Japan) 25 - mqgg5630-cyber
-  type: ss
-  server: 8.209.198.176
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
+  type: vless
+  server: 62.106.75.37
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: jp3.yohototo.top
+  network: ws
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
 - name: 🇯🇵 日本 (Japan) 26 - mqgg5630-cyber
   type: ss
-  server: jpa.123069.xyz
-  port: 53758
-  cipher: aes-128-gcm
-  password: Bwlqh7GcFB
+  server: 8.209.249.205
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
   udp: true
 - name: 🇯🇵 日本 (Japan) 27 - mqgg5630-cyber
   type: ss
-  server: 47.74.0.207
+  server: 47.245.42.226
   port: 5555
   cipher: aes-256-gcm
   password: '123456'
   udp: true
 - name: 🇯🇵 日本 (Japan) 28 - mqgg5630-cyber
-  type: vmess
-  server: jp032011.ssgreen.org
-  port: 443
-  uuid: 901145de-ec56-4e5c-babd-44ab7a0b633d
-  alterId: 0
-  cipher: auto
+  type: ss
+  server: 168.138.205.100
+  port: 53758
+  cipher: aes-128-gcm
+  password: Bwlqh7GcFB
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-  network: ws
-  ws-opts:
-    path: /wes
-    headers:
-      Host: ''
 - name: 🇯🇵 日本 (Japan) 29 - mqgg5630-cyber
   type: vmess
-  server: jp032011.ssgreen.org
-  port: 443
-  uuid: 901145de-ec56-4e5c-babd-44ab7a0b633d
+  server: 161.33.20.255
+  port: 8880
+  uuid: e0856508-d693-450a-a099-455091dc4f25
   alterId: 0
   cipher: auto
   udp: true
-  tls: true
+  tls: false
   skip-cert-verify: true
-  servername: jp032011.ssgreen.org
   network: ws
   ws-opts:
-    path: /wes
+    path: e0856508-d693-450a-a099-455091dc4f25-vm
     headers:
-      Host: jp032011.ssgreen.org
+      Host: ''
 - name: 🇯🇵 日本 (Japan) 30 - mqgg5630-cyber
   type: ss
-  server: 8.216.15.55
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
+  server: 172.237.13.73
+  port: 1080
+  cipher: chacha20-ietf-poly1305
+  password: 86d13a1c9e334f6b9e0373de70c51847
   udp: true
 - name: 🇯🇵 日本 (Japan) 31 - mqgg5630-cyber
   type: ss
-  server: 8.216.18.189
+  server: 8.216.14.14
   port: 5555
   cipher: aes-256-gcm
   password: '123456'
@@ -340,7 +324,7 @@ proxies:
   ws-opts:
     path: /vless
     headers:
-      Host: ''
+      Host: 168.110.63.247
 - name: 🇯🇵 日本 (Japan) 33 - mqgg5630-cyber
   type: vmess
   server: 161.33.20.255
@@ -357,15 +341,22 @@ proxies:
     headers:
       Host: 161.33.20.255
 - name: 🇯🇵 日本 (Japan) 34 - mqgg5630-cyber
-  type: ss
-  server: 8.216.9.41
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
+  type: vless
+  server: 158.101.151.157
+  port: 443
+  uuid: 66171cbe-0b4b-4b24-99f6-d5a822f4dc9a
   udp: true
+  tls: true
+  skip-cert-verify: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: 99eQkMBHqOEKororOWKFlmH8M0o9VaVpV9w1vQIxhz8
+    short-id: 684c7531e599dec0
+  servername: www.microsoft.com
+  client-fingerprint: firefox
 - name: 🇯🇵 日本 (Japan) 35 - mqgg5630-cyber
   type: ss
-  server: 8.216.9.151
+  server: 8.216.3.160
   port: 5555
   cipher: aes-256-gcm
   password: '123456'
@@ -383,8 +374,36 @@ proxies:
     public-key: 99eQkMBHqOEKororOWKFlmH8M0o9VaVpV9w1vQIxhz8
     short-id: 684c7531e599dec0
   servername: www.microsoft.com
-  client-fingerprint: firefox
+  client-fingerprint: random
 - name: 🇯🇵 日本 (Japan) 37 - mqgg5630-cyber
+  type: ss
+  server: 8.216.7.10
+  port: 6666
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇯🇵 日本 (Japan) 38 - mqgg5630-cyber
+  type: ss
+  server: 47.91.18.202
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇯🇵 日本 (Japan) 39 - mqgg5630-cyber
+  type: ss
+  server: 47.91.2.13
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇯🇵 日本 (Japan) 40 - mqgg5630-cyber
+  type: ss
+  server: 84.247.155.196
+  port: 443
+  cipher: aes-256-gcm
+  password: 3eOFeNssde7PYYMv
+  udp: true
+- name: 🇯🇵 日本 (Japan) 41 - mqgg5630-cyber
   type: vmess
   server: 161.33.20.255
   port: 8880
@@ -396,31 +415,10 @@ proxies:
   skip-cert-verify: true
   network: ws
   ws-opts:
-    path: /e0856508-d693-450a-a099-455091dc4f25-vm
+    path: e0856508-d693-450a-a099-455091dc4f25-vm
     headers:
-      Host: ''
-- name: 🇯🇵 日本 (Japan) 38 - mqgg5630-cyber
-  type: vless
-  server: 62.106.75.37
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: jp3.yohototo.top
-  network: ws
-  ws-opts:
-    path: /tyxyws
-    headers:
-      Host: jp3.yohototo.top
-- name: 🇯🇵 日本 (Japan) 39 - mqgg5630-cyber
-  type: ss
-  server: 8.216.18.167
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: 🇯🇵 日本 (Japan) 40 - mqgg5630-cyber
+      Host: 161.33.20.255
+- name: 🇯🇵 日本 (Japan) 42 - mqgg5630-cyber
   type: vmess
   server: 161.33.20.255
   port: 8880
@@ -435,21 +433,36 @@ proxies:
     path: /e0856508-d693-450a-a099-455091dc4f25-vm
     headers:
       Host: 161.33.20.255
-- name: 🇯🇵 日本 (Japan) 41 - mqgg5630-cyber
-  type: ss
-  server: 47.74.9.21
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: 🇯🇵 日本 (Japan) 42 - mqgg5630-cyber
-  type: ss
-  server: 8.216.17.52
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
 - name: 🇯🇵 日本 (Japan) 43 - mqgg5630-cyber
+  type: ss
+  server: 47.245.40.193
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇯🇵 日本 (Japan) 44 - mqgg5630-cyber
+  type: vmess
+  server: 168.110.63.247
+  port: 8081
+  uuid: c3bde296-8e44-4b8c-a325-577d5b3cc7c8
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /vless
+    headers:
+      Host: ''
+- name: 🇯🇵 日本 (Japan) 45 - mqgg5630-cyber
+  type: ss
+  server: 8.216.8.84
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇯🇵 日本 (Japan) 46 - mqgg5630-cyber
   type: vmess
   server: 161.33.20.255
   port: 8880
@@ -463,52 +476,17 @@ proxies:
   ws-opts:
     path: e0856508-d693-450a-a099-455091dc4f25-vm
     headers:
-      Host: ''
-- name: 🇯🇵 日本 (Japan) 44 - mqgg5630-cyber
-  type: vless
-  server: 185.200.66.193
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: jp3.yohototo.top
-  network: ws
-  ws-opts:
-    path: /tyxyws
-    headers:
-      Host: jp3.yohototo.top
-- name: 🇯🇵 日本 (Japan) 45 - mqgg5630-cyber
-  type: vless
-  server: 158.101.151.157
-  port: 443
-  uuid: 66171cbe-0b4b-4b24-99f6-d5a822f4dc9a
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: 99eQkMBHqOEKororOWKFlmH8M0o9VaVpV9w1vQIxhz8
-    short-id: 684c7531e599dec0
-  servername: www.microsoft.com
-  client-fingerprint: firefox
-- name: 🇯🇵 日本 (Japan) 46 - mqgg5630-cyber
-  type: ss
-  server: 47.74.27.11
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
+      Host: 161.33.20.255
 - name: 🇯🇵 日本 (Japan) 47 - mqgg5630-cyber
   type: ss
-  server: 8.216.16.98
+  server: 8.211.174.191
   port: 5555
   cipher: aes-256-gcm
   password: '123456'
   udp: true
 - name: 🇯🇵 日本 (Japan) 48 - mqgg5630-cyber
   type: ss
-  server: 8.216.14.14
+  server: 8.216.18.173
   port: 5555
   cipher: aes-256-gcm
   password: '123456'
@@ -525,17 +503,110 @@ proxies:
   skip-cert-verify: true
   network: ws
   ws-opts:
-    path: e0856508-d693-450a-a099-455091dc4f25-vm
+    path: /e0856508-d693-450a-a099-455091dc4f25-vm
     headers:
-      Host: 161.33.20.255
+      Host: ''
 - name: 🇯🇵 日本 (Japan) 50 - mqgg5630-cyber
+  type: vmess
+  server: 168.110.63.247
+  port: 8081
+  uuid: c3bde296-8e44-4b8c-a325-577d5b3cc7c8
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /vless
+    headers:
+      Host: 168.110.63.247
+- name: 🇯🇵 日本 (Japan) 51 - mqgg5630-cyber
   type: ss
-  server: 8.216.8.185
+  server: 8.216.18.189
   port: 5555
   cipher: aes-256-gcm
   password: '123456'
   udp: true
-- name: 🇯🇵 日本 (Japan) 51 - mqgg5630-cyber
+- name: 🇯🇵 日本 (Japan) 52 - mqgg5630-cyber
+  type: vless
+  server: 104.21.219.160
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: jp3.yohototo.top
+  network: ws
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
+- name: 🇯🇵 日本 (Japan) 53 - mqgg5630-cyber
+  type: vless
+  server: 140.238.55.215
+  port: 46935
+  uuid: 7a87d516-058e-495a-bc09-e527178639b4
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: MmzrzoNr4muOhgi1ZAmzHbuciiKTWeu3hoi66Rp8Ai4
+    short-id: e582410c5e3ccd68
+  servername: yahoo.com
+  client-fingerprint: random
+- name: 🇯🇵 日本 (Japan) 54 - mqgg5630-cyber
+  type: vmess
+  server: 168.110.63.247
+  port: 8081
+  uuid: c3bde296-8e44-4b8c-a325-577d5b3cc7c8
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /vless
+    headers:
+      Host: ''
+- name: 🇯🇵 日本 (Japan) 55 - mqgg5630-cyber
+  type: ss
+  server: 8.211.129.80
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇯🇵 日本 (Japan) 56 - mqgg5630-cyber
+  type: ss
+  server: 8.209.198.176
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇯🇵 日本 (Japan) 57 - mqgg5630-cyber
+  type: ss
+  server: 8.216.5.230
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇯🇵 日本 (Japan) 58 - mqgg5630-cyber
+  type: ss
+  server: 8.209.253.213
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇯🇵 日本 (Japan) 59 - mqgg5630-cyber
+  type: ss
+  server: 8.209.221.90
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇯🇵 日本 (Japan) 60 - mqgg5630-cyber
   type: vless
   server: 158.101.151.157
   port: 443
@@ -549,7 +620,49 @@ proxies:
     short-id: 684c7531e599dec0
   servername: www.microsoft.com
   client-fingerprint: chrome
-- name: 🇯🇵 日本 (Japan) 52 - mqgg5630-cyber
+- name: 🇯🇵 日本 (Japan) 61 - mqgg5630-cyber
+  type: ss
+  server: 8.216.9.41
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇯🇵 日本 (Japan) 62 - mqgg5630-cyber
+  type: ss
+  server: 8.216.7.48
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇯🇵 日本 (Japan) 63 - mqgg5630-cyber
+  type: vless
+  server: jp.075661.xyz
+  port: 46935
+  uuid: 7a87d516-058e-495a-bc09-e527178639b4
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: MmzrzoNr4muOhgi1ZAmzHbuciiKTWeu3hoi66Rp8Ai4
+    short-id: e582410c5e3ccd68
+  servername: yahoo.com
+  client-fingerprint: chrome
+- name: 🇯🇵 日本 (Japan) 64 - mqgg5630-cyber
+  type: ss
+  server: 8.216.8.176
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇯🇵 日本 (Japan) 65 - mqgg5630-cyber
+  type: ss
+  server: 8.216.18.170
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇯🇵 日本 (Japan) 66 - mqgg5630-cyber
   type: vmess
   server: 161.33.20.255
   port: 8880
@@ -564,35 +677,56 @@ proxies:
     path: /e0856508-d693-450a-a099-455091dc4f25-vm
     headers:
       Host: ''
-- name: 🇯🇵 日本 (Japan) 53 - mqgg5630-cyber
+- name: 🇯🇵 日本 (Japan) 67 - mqgg5630-cyber
   type: ss
   server: 47.74.41.139
   port: 5555
   cipher: aes-256-gcm
   password: '123456'
   udp: true
-- name: 🇯🇵 日本 (Japan) 54 - mqgg5630-cyber
+- name: 🇯🇵 日本 (Japan) 68 - mqgg5630-cyber
   type: ss
-  server: 8.209.199.75
+  server: 47.91.29.60
   port: 5555
   cipher: aes-256-gcm
   password: '123456'
   udp: true
-- name: 🇯🇵 日本 (Japan) 55 - mqgg5630-cyber
+- name: 🇯🇵 日本 (Japan) 69 - mqgg5630-cyber
   type: ss
-  server: 8.209.197.190
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
+  server: 138.2.6.122
+  port: 10001
+  cipher: aes-128-gcm
+  password: Vk1Zid3Cjybl80vYCWPk/g==
   udp: true
-- name: 🇯🇵 日本 (Japan) 56 - mqgg5630-cyber
-  type: ss
-  server: 8.216.17.86
-  port: 6666
-  cipher: aes-256-gcm
-  password: '123456'
+- name: 🇯🇵 日本 (Japan) 70 - mqgg5630-cyber
+  type: vless
+  server: 172.64.190.13
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
   udp: true
-- name: 🇯🇵 日本 (Japan) 57 - mqgg5630-cyber
+  tls: true
+  skip-cert-verify: true
+  servername: jp3.yohototo.top
+  network: ws
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
+- name: 🇯🇵 日本 (Japan) 71 - mqgg5630-cyber
+  type: vless
+  server: jp.075661.xyz
+  port: 46935
+  uuid: 7a87d516-058e-495a-bc09-e527178639b4
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: MmzrzoNr4muOhgi1ZAmzHbuciiKTWeu3hoi66Rp8Ai4
+    short-id: e582410c5e3ccd68
+  servername: yahoo.com
+  client-fingerprint: firefox
+- name: 🇯🇵 日本 (Japan) 72 - mqgg5630-cyber
   type: vmess
   server: 161.33.20.255
   port: 8880
@@ -607,27 +741,6 @@ proxies:
     path: /e0856508-d693-450a-a099-455091dc4f25-vm
     headers:
       Host: 161.33.20.255
-- name: 🇯🇵 日本 (Japan) 58 - mqgg5630-cyber
-  type: ss
-  server: 47.91.18.202
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: 🇯🇵 日本 (Japan) 59 - mqgg5630-cyber
-  type: ss
-  server: 8.216.18.173
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: 🇯🇵 日本 (Japan) 60 - mqgg5630-cyber
-  type: ss
-  server: 47.91.15.175
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
 proxy-groups:
 - name: PROXIES
   type: select
@@ -693,6 +806,18 @@ proxy-groups:
   - 🇯🇵 日本 (Japan) 58 - mqgg5630-cyber
   - 🇯🇵 日本 (Japan) 59 - mqgg5630-cyber
   - 🇯🇵 日本 (Japan) 60 - mqgg5630-cyber
+  - 🇯🇵 日本 (Japan) 61 - mqgg5630-cyber
+  - 🇯🇵 日本 (Japan) 62 - mqgg5630-cyber
+  - 🇯🇵 日本 (Japan) 63 - mqgg5630-cyber
+  - 🇯🇵 日本 (Japan) 64 - mqgg5630-cyber
+  - 🇯🇵 日本 (Japan) 65 - mqgg5630-cyber
+  - 🇯🇵 日本 (Japan) 66 - mqgg5630-cyber
+  - 🇯🇵 日本 (Japan) 67 - mqgg5630-cyber
+  - 🇯🇵 日本 (Japan) 68 - mqgg5630-cyber
+  - 🇯🇵 日本 (Japan) 69 - mqgg5630-cyber
+  - 🇯🇵 日本 (Japan) 70 - mqgg5630-cyber
+  - 🇯🇵 日本 (Japan) 71 - mqgg5630-cyber
+  - 🇯🇵 日本 (Japan) 72 - mqgg5630-cyber
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -758,5 +883,17 @@ proxy-groups:
   - 🇯🇵 日本 (Japan) 58 - mqgg5630-cyber
   - 🇯🇵 日本 (Japan) 59 - mqgg5630-cyber
   - 🇯🇵 日本 (Japan) 60 - mqgg5630-cyber
+  - 🇯🇵 日本 (Japan) 61 - mqgg5630-cyber
+  - 🇯🇵 日本 (Japan) 62 - mqgg5630-cyber
+  - 🇯🇵 日本 (Japan) 63 - mqgg5630-cyber
+  - 🇯🇵 日本 (Japan) 64 - mqgg5630-cyber
+  - 🇯🇵 日本 (Japan) 65 - mqgg5630-cyber
+  - 🇯🇵 日本 (Japan) 66 - mqgg5630-cyber
+  - 🇯🇵 日本 (Japan) 67 - mqgg5630-cyber
+  - 🇯🇵 日本 (Japan) 68 - mqgg5630-cyber
+  - 🇯🇵 日本 (Japan) 69 - mqgg5630-cyber
+  - 🇯🇵 日本 (Japan) 70 - mqgg5630-cyber
+  - 🇯🇵 日本 (Japan) 71 - mqgg5630-cyber
+  - 🇯🇵 日本 (Japan) 72 - mqgg5630-cyber
 rules:
 - MATCH,PROXIES

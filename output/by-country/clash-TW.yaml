@@ -19,7 +19,7 @@ proxies:
       Host: 156.245.236.104
 - name: 🇹🇼 中国台湾 (Taiwan) 02 - mqgg5630-cyber
   type: vless
-  server: sky1.tw.fastline0927.com
+  server: 103.246.219.152
   port: 443
   uuid: 6a4fde6c-9cb9-4f5f-a6c2-ce41c61b4a35
   udp: true
@@ -33,7 +33,7 @@ proxies:
   client-fingerprint: chrome
 - name: 🇹🇼 中国台湾 (Taiwan) 03 - mqgg5630-cyber
   type: vless
-  server: 103.246.219.152
+  server: sky1.tw.fastline0927.com
   port: 443
   uuid: 6a4fde6c-9cb9-4f5f-a6c2-ce41c61b4a35
   udp: true
@@ -72,6 +72,62 @@ proxies:
     public-key: QvpHpeq4FcHS76UCgy4-jldhWGJZOCbAn_Z7aWRCyTg
     short-id: 5524f861c3b5d537
   servername: www.apple.com
+  client-fingerprint: firefox
+- name: 🇹🇼 中国台湾 (Taiwan) 06 - mqgg5630-cyber
+  type: vless
+  server: sky1.tw.fastline0927.com
+  port: 443
+  uuid: 6a4fde6c-9cb9-4f5f-a6c2-ce41c61b4a35
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: QvpHpeq4FcHS76UCgy4-jldhWGJZOCbAn_Z7aWRCyTg
+    short-id: 5524f861c3b5d537
+  servername: www.apple.com
+  client-fingerprint: chrome
+- name: 🇹🇼 中国台湾 (Taiwan) 07 - mqgg5630-cyber
+  type: vless
+  server: 103.246.219.152
+  port: 443
+  uuid: 6a4fde6c-9cb9-4f5f-a6c2-ce41c61b4a35
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: QvpHpeq4FcHS76UCgy4-jldhWGJZOCbAn_Z7aWRCyTg
+    short-id: 5524f861c3b5d537
+  servername: www.apple.com
+  client-fingerprint: chrome
+- name: 🇹🇼 中国台湾 (Taiwan) 08 - mqgg5630-cyber
+  type: vless
+  server: 103.246.219.152
+  port: 443
+  uuid: 6a4fde6c-9cb9-4f5f-a6c2-ce41c61b4a35
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: QvpHpeq4FcHS76UCgy4-jldhWGJZOCbAn_Z7aWRCyTg
+    short-id: 5524f861c3b5d537
+  servername: www.apple.com
+  client-fingerprint: firefox
+- name: 🇹🇼 中国台湾 (Taiwan) 09 - mqgg5630-cyber
+  type: vless
+  server: sky1.tw.fastline0927.com
+  port: 443
+  uuid: 6a4fde6c-9cb9-4f5f-a6c2-ce41c61b4a35
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: QvpHpeq4FcHS76UCgy4-jldhWGJZOCbAn_Z7aWRCyTg
+    short-id: 5524f861c3b5d537
+  servername: www.apple.com
   client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
@@ -83,6 +139,10 @@ proxy-groups:
   - 🇹🇼 中国台湾 (Taiwan) 03 - mqgg5630-cyber
   - 🇹🇼 中国台湾 (Taiwan) 04 - mqgg5630-cyber
   - 🇹🇼 中国台湾 (Taiwan) 05 - mqgg5630-cyber
+  - 🇹🇼 中国台湾 (Taiwan) 06 - mqgg5630-cyber
+  - 🇹🇼 中国台湾 (Taiwan) 07 - mqgg5630-cyber
+  - 🇹🇼 中国台湾 (Taiwan) 08 - mqgg5630-cyber
+  - 🇹🇼 中国台湾 (Taiwan) 09 - mqgg5630-cyber
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -93,5 +153,9 @@ proxy-groups:
   - 🇹🇼 中国台湾 (Taiwan) 03 - mqgg5630-cyber
   - 🇹🇼 中国台湾 (Taiwan) 04 - mqgg5630-cyber
   - 🇹🇼 中国台湾 (Taiwan) 05 - mqgg5630-cyber
+  - 🇹🇼 中国台湾 (Taiwan) 06 - mqgg5630-cyber
+  - 🇹🇼 中国台湾 (Taiwan) 07 - mqgg5630-cyber
+  - 🇹🇼 中国台湾 (Taiwan) 08 - mqgg5630-cyber
+  - 🇹🇼 中国台湾 (Taiwan) 09 - mqgg5630-cyber
 rules:
 - MATCH,PROXIES

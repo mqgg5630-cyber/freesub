@@ -6,14 +6,13 @@ log-level: info
 proxies:
 - name: 🇸🇨 SC 01 - mqgg5630-cyber
   type: vless
-  server: 196.240.125.22
-  port: 8443
-  uuid: fedcf544-dc4f-4160-affc-d6aa35fc7e58
+  server: 45.145.56.87
+  port: 443
+  uuid: 6ff8a124-831e-457f-b63b-1a87f82fe2cf
   udp: true
   tls: true
   skip-cert-verify: true
-  flow: xtls-rprx-vision
-  servername: api-v1-6b10251e.vmagnum.win
+  servername: de.omgcloud.ru
 - name: 🇸🇨 SC 02 - mqgg5630-cyber
   type: vless
   server: 45.145.56.134
@@ -24,25 +23,6 @@ proxies:
   skip-cert-verify: true
   servername: de5.omgcloud.ru
 - name: 🇸🇨 SC 03 - mqgg5630-cyber
-  type: vless
-  server: 45.145.56.45
-  port: 443
-  uuid: c23c9520-ae93-4380-8328-921fd7bedc5f
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 45.145.56.78
-- name: 🇸🇨 SC 04 - mqgg5630-cyber
-  type: vless
-  server: 196.240.125.230
-  port: 8443
-  uuid: fedcf544-dc4f-4160-affc-d6aa35fc7e58
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  flow: xtls-rprx-vision
-  servername: api-v1-6b10251e.vmagnum.win
-- name: 🇸🇨 SC 05 - mqgg5630-cyber
   type: vless
   server: 201.4.100.9
   port: 443
@@ -56,7 +36,7 @@ proxies:
     short-id: 29ec2393169cc890
   servername: betmenvpn.store
   client-fingerprint: firefox
-- name: 🇸🇨 SC 06 - mqgg5630-cyber
+- name: 🇸🇨 SC 04 - mqgg5630-cyber
   type: vless
   server: 45.145.56.45
   port: 443
@@ -65,6 +45,24 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 45.145.56.78
+- name: 🇸🇨 SC 05 - mqgg5630-cyber
+  type: vless
+  server: 45.145.56.134
+  port: 443
+  uuid: 881ae950-6a86-491e-aa90-7087d243637c
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: de5.omgcloud.ru
+- name: 🇸🇨 SC 06 - mqgg5630-cyber
+  type: vless
+  server: 45.145.56.134
+  port: 443
+  uuid: 881ae950-6a86-491e-aa90-7087d243637c
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: de5.omgcloud.ru
 - name: 🇸🇨 SC 07 - mqgg5630-cyber
   type: vless
   server: 45.145.56.134
@@ -76,13 +74,13 @@ proxies:
   servername: de5.omgcloud.ru
 - name: 🇸🇨 SC 08 - mqgg5630-cyber
   type: vless
-  server: 45.145.56.134
+  server: 45.145.56.45
   port: 443
-  uuid: 881ae950-6a86-491e-aa90-7087d243637c
+  uuid: c23c9520-ae93-4380-8328-921fd7bedc5f
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: de5.omgcloud.ru
+  servername: 45.145.56.78
 proxy-groups:
 - name: PROXIES
   type: select
