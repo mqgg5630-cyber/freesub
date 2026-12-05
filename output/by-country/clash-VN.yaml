@@ -6,19 +6,44 @@ log-level: info
 proxies:
 - name: 🇻🇳 VN 01 - mqgg5630-cyber
   type: vless
-  server: chongshifei.cpminig.com
-  port: 443
-  uuid: 725704a8-9fac-4151-9457-54aa81791643
+  server: kir3.crackerbinam.org
+  port: 56026
+  uuid: a1f0cbb8-c74a-4c27-b881-7b14d96aece1
   udp: true
   tls: true
   skip-cert-verify: true
-  flow: xtls-rprx-vision
   reality-opts:
-    public-key: RiEfCp2R7ONmTBra-OV5ipNWvMxR6xsU2ajn1iwwMA0
-    short-id: 7076ab5bed
-  servername: www.viettel.com.vn
-  client-fingerprint: ios
+    public-key: gjOKbmRb5cGDPbdz3x8xkBFL43pn3xqL-I6sALHO7ls
+    short-id: 99676967e6867063
+  servername: www.cloudflare.com
+  client-fingerprint: random
 - name: 🇻🇳 VN 02 - mqgg5630-cyber
+  type: vless
+  server: 103.163.24.22
+  port: 56026
+  uuid: a1f0cbb8-c74a-4c27-b881-7b14d96aece1
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: gjOKbmRb5cGDPbdz3x8xkBFL43pn3xqL-I6sALHO7ls
+    short-id: 99676967e6867063
+  servername: www.cloudflare.com
+  client-fingerprint: random
+- name: 🇻🇳 VN 03 - mqgg5630-cyber
+  type: vless
+  server: 103.163.24.22
+  port: 56026
+  uuid: a1f0cbb8-c74a-4c27-b881-7b14d96aece1
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: gjOKbmRb5cGDPbdz3x8xkBFL43pn3xqL-I6sALHO7ls
+    short-id: 99676967e6867063
+  servername: www.cloudflare.com
+  client-fingerprint: firefox
+- name: 🇻🇳 VN 04 - mqgg5630-cyber
   type: vless
   server: 150.95.109.109
   port: 2086
@@ -33,6 +58,8 @@ proxy-groups:
   - AUTO
   - 🇻🇳 VN 01 - mqgg5630-cyber
   - 🇻🇳 VN 02 - mqgg5630-cyber
+  - 🇻🇳 VN 03 - mqgg5630-cyber
+  - 🇻🇳 VN 04 - mqgg5630-cyber
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -40,5 +67,7 @@ proxy-groups:
   proxies:
   - 🇻🇳 VN 01 - mqgg5630-cyber
   - 🇻🇳 VN 02 - mqgg5630-cyber
+  - 🇻🇳 VN 03 - mqgg5630-cyber
+  - 🇻🇳 VN 04 - mqgg5630-cyber
 rules:
 - MATCH,PROXIES
