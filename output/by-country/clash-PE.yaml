@@ -32,20 +32,6 @@ proxies:
     short-id: 38d72071
   servername: www.tesla.com
   client-fingerprint: firefox
-- name: 🇵🇪 PE 03 - mqgg5630-cyber
-  type: vless
-  server: 134.185.81.5
-  port: 47881
-  uuid: 59b203b2-b1bc-4e9c-a9e5-ccb8f691bf72
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: 6XmXX1QXGodmtqU37Zx9CDHnCnPtonRdq8ieLmt__g4
-    short-id: 38d72071
-  servername: www.tesla.com
-  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
@@ -53,7 +39,6 @@ proxy-groups:
   - AUTO
   - 🇵🇪 PE 01 - mqgg5630-cyber
   - 🇵🇪 PE 02 - mqgg5630-cyber
-  - 🇵🇪 PE 03 - mqgg5630-cyber
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -61,6 +46,5 @@ proxy-groups:
   proxies:
   - 🇵🇪 PE 01 - mqgg5630-cyber
   - 🇵🇪 PE 02 - mqgg5630-cyber
-  - 🇵🇪 PE 03 - mqgg5630-cyber
 rules:
 - MATCH,PROXIES
