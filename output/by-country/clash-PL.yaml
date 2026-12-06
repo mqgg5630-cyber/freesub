@@ -15,39 +15,6 @@ proxies:
   servername: pl2.omgcloud.ru
 - name: 🇵🇱 PL 02 - mqgg5630-cyber
   type: vless
-  server: 144.31.171.20
-  port: 443
-  uuid: 743064d5-f1d6-4c04-bc2d-280eb047a750
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: pl2.omgcloud.ru
-- name: 🇵🇱 PL 03 - mqgg5630-cyber
-  type: vless
-  server: 82.118.22.161
-  port: 443
-  uuid: 05488656-d4bf-4634-8b2e-e4ff5a56c7e2
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: xY1KpNxaIGmi6jfeudYQ_aaLGQqWK_uHStnwUFd2_2E
-    short-id: fa3ea655619a3e78
-  servername: www.cloudflare.com
-  client-fingerprint: chrome
-- name: 🇵🇱 PL 04 - mqgg5630-cyber
-  type: vless
-  server: 45.194.66.177
-  port: 443
-  uuid: 352a250d-080b-47b5-b7db-f9f8fa31c551
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  flow: xtls-rprx-vision
-  servername: 31tawwo0.virtual-network.lol
-- name: 🇵🇱 PL 05 - mqgg5630-cyber
-  type: vless
   server: 144.31.171.12
   port: 443
   uuid: 9c26c094-b48e-4be7-9c91-f960daace09a
@@ -55,7 +22,16 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: pl2.omgcloud.ru
-- name: 🇵🇱 PL 06 - mqgg5630-cyber
+- name: 🇵🇱 PL 03 - mqgg5630-cyber
+  type: vless
+  server: 144.31.171.20
+  port: 443
+  uuid: 743064d5-f1d6-4c04-bc2d-280eb047a750
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: pl2.omgcloud.ru
+- name: 🇵🇱 PL 04 - mqgg5630-cyber
   type: vless
   server: 150.251.113.34
   port: 443
@@ -69,24 +45,20 @@ proxies:
     short-id: 150a627d15154cf2
   servername: www.cloudflare.com
   client-fingerprint: chrome
-- name: 🇵🇱 PL 07 - mqgg5630-cyber
-  type: vless
-  server: a7dc6bg.pl7.nodegate.club
-  port: 443
-  uuid: fa68695f-0b9a-444b-9c7a-654cdc44203d
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: e_DBXMJpVp1FfGFvggVtOIrwXmQQQ7s7Hitd5qAah1U
-    short-id: 2e09998233273745
-  servername: a7dc6bg.pl7.nodegate.club
-  client-fingerprint: firefox
-- name: 🇵🇱 PL 08 - mqgg5630-cyber
+- name: 🇵🇱 PL 05 - mqgg5630-cyber
   type: vless
   server: 144.31.171.20
   port: 443
   uuid: 743064d5-f1d6-4c04-bc2d-280eb047a750
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: pl2.omgcloud.ru
+- name: 🇵🇱 PL 06 - mqgg5630-cyber
+  type: vless
+  server: 144.31.171.1
+  port: 443
+  uuid: aa3a0bcb-41e9-42cf-b083-b1fce7fc950f
   udp: true
   tls: true
   skip-cert-verify: true
@@ -102,8 +74,6 @@ proxy-groups:
   - 🇵🇱 PL 04 - mqgg5630-cyber
   - 🇵🇱 PL 05 - mqgg5630-cyber
   - 🇵🇱 PL 06 - mqgg5630-cyber
-  - 🇵🇱 PL 07 - mqgg5630-cyber
-  - 🇵🇱 PL 08 - mqgg5630-cyber
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -115,7 +85,5 @@ proxy-groups:
   - 🇵🇱 PL 04 - mqgg5630-cyber
   - 🇵🇱 PL 05 - mqgg5630-cyber
   - 🇵🇱 PL 06 - mqgg5630-cyber
-  - 🇵🇱 PL 07 - mqgg5630-cyber
-  - 🇵🇱 PL 08 - mqgg5630-cyber
 rules:
 - MATCH,PROXIES

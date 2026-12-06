@@ -4,7 +4,33 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇺🇸 美国 (United States) 01 (家宽) - mqgg5630-cyber
+- name: 🇹🇼 中国台湾 (Taiwan) 01 (家宽) - mqgg5630-cyber
+  type: trojan
+  server: zhilegelian444.bpca2026.top
+  port: 443
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  udp: true
+  sni: zhilegelian444.bpca2026.top
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /images
+    headers:
+      Host: zhilegelian444.bpca2026.top
+- name: 🇹🇼 中国台湾 (Taiwan) 02 (家宽) - mqgg5630-cyber
+  type: trojan
+  server: t2w2t2w2.bpca2026.top
+  port: 443
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  udp: true
+  sni: t2w2t2w2.bpca2026.top
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /images
+    headers:
+      Host: t2w2t2w2.bpca2026.top
+- name: 🇺🇸 美国 (United States) 03 (家宽) - mqgg5630-cyber
   type: vless
   server: 2.27.243.120
   port: 443
@@ -18,12 +44,16 @@ proxy-groups:
   type: select
   proxies:
   - AUTO
-  - 🇺🇸 美国 (United States) 01 (家宽) - mqgg5630-cyber
+  - 🇹🇼 中国台湾 (Taiwan) 01 (家宽) - mqgg5630-cyber
+  - 🇹🇼 中国台湾 (Taiwan) 02 (家宽) - mqgg5630-cyber
+  - 🇺🇸 美国 (United States) 03 (家宽) - mqgg5630-cyber
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
-  - 🇺🇸 美国 (United States) 01 (家宽) - mqgg5630-cyber
+  - 🇹🇼 中国台湾 (Taiwan) 01 (家宽) - mqgg5630-cyber
+  - 🇹🇼 中国台湾 (Taiwan) 02 (家宽) - mqgg5630-cyber
+  - 🇺🇸 美国 (United States) 03 (家宽) - mqgg5630-cyber
 rules:
 - MATCH,PROXIES
