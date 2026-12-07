@@ -4,31 +4,31 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇱🇹 LT 01 - mqgg5630-cyber
+- name: 🇨🇾 CY 01 - mqgg5630-cyber
   type: vless
-  server: lt.glassgrove.cloud
-  port: 443
-  uuid: bb91dcce-035d-4759-b2d5-bd5bd63a283c
+  server: 132.243.242.216
+  port: 9543
+  uuid: 54b7761a-113d-4f4c-8552-95cf3e314f15
   udp: true
   tls: true
   skip-cert-verify: true
   flow: xtls-rprx-vision
   reality-opts:
-    public-key: QPj-ZKNv0duWyAyI8vbBedzxtoansEwxi9SF4XEJWjQ
-    short-id: a1ab5a56bcca15
-  servername: lt.glassgrove.cloud
-  client-fingerprint: random
+    public-key: M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc
+    short-id: 123abcdf
+  servername: storage.yandexcloud.net
+  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇱🇹 LT 01 - mqgg5630-cyber
+  - 🇨🇾 CY 01 - mqgg5630-cyber
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
-  - 🇱🇹 LT 01 - mqgg5630-cyber
+  - 🇨🇾 CY 01 - mqgg5630-cyber
 rules:
 - MATCH,PROXIES
