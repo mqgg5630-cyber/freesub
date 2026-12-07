@@ -17,26 +17,22 @@ proxies:
     public-key: 6KMo18LYdywJS5XccfIC2cRHxPrJ51MIMOHpqa5MRT4
     short-id: 515609a16c7e755d
   servername: drive-spain.peregrine-sub.net
-  client-fingerprint: random
+  client-fingerprint: firefox
 - name: 🇸🇨 SC 02 - mqgg5630-cyber
   type: vless
-  server: 45.145.56.45
-  port: 443
-  uuid: c23c9520-ae93-4380-8328-921fd7bedc5f
+  server: 154.211.8.227
+  port: 2087
+  uuid: 40af9131-d540-448a-bc56-5bba147a1dc3
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 45.145.56.78
+  servername: proxy-34l.pages.dev
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: proxy-34l.pages.dev
 - name: 🇸🇨 SC 03 - mqgg5630-cyber
-  type: vless
-  server: 45.145.56.45
-  port: 443
-  uuid: c23c9520-ae93-4380-8328-921fd7bedc5f
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 45.145.56.78
-- name: 🇸🇨 SC 04 - mqgg5630-cyber
   type: vless
   server: 196.196.149.13
   port: 25661
@@ -50,6 +46,20 @@ proxies:
     short-id: 515609a16c7e755d
   servername: drive-spain.peregrine-sub.net
   client-fingerprint: chrome
+- name: 🇸🇨 SC 04 - mqgg5630-cyber
+  type: vless
+  server: 154.218.15.250
+  port: 2083
+  uuid: 40af9131-d540-448a-bc56-5bba147a1dc3
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: proxy-1cu.pages.dev
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: proxy-1cu.pages.dev
 - name: 🇸🇨 SC 05 - mqgg5630-cyber
   type: vless
   server: 45.145.56.45
@@ -70,18 +80,35 @@ proxies:
   servername: 45.145.56.78
 - name: 🇸🇨 SC 07 - mqgg5630-cyber
   type: vless
-  server: 201.4.100.9
+  server: 196.196.148.85
   port: 443
-  uuid: cc84e386-b814-4cc8-bef1-a0732da9a6b3
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
   udp: true
   tls: true
   skip-cert-verify: true
-  flow: xtls-rprx-vision
   reality-opts:
-    public-key: D2vgGR7KojsxONEWfX5P-zLnM_wNuYx0eeI5s3wjcHA
-    short-id: 29ec2393169cc890
-  servername: betmenvpn.store
+    public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
+    short-id: 361d0dd59c70516f
+  servername: 5d0319t.nl7.h1clayd.click
   client-fingerprint: firefox
+- name: 🇸🇨 SC 08 - mqgg5630-cyber
+  type: vless
+  server: 45.145.56.45
+  port: 443
+  uuid: c23c9520-ae93-4380-8328-921fd7bedc5f
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 45.145.56.78
+- name: 🇸🇨 SC 09 - mqgg5630-cyber
+  type: vless
+  server: 45.145.56.45
+  port: 443
+  uuid: c23c9520-ae93-4380-8328-921fd7bedc5f
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 45.145.56.78
 proxy-groups:
 - name: PROXIES
   type: select
@@ -94,6 +121,8 @@ proxy-groups:
   - 🇸🇨 SC 05 - mqgg5630-cyber
   - 🇸🇨 SC 06 - mqgg5630-cyber
   - 🇸🇨 SC 07 - mqgg5630-cyber
+  - 🇸🇨 SC 08 - mqgg5630-cyber
+  - 🇸🇨 SC 09 - mqgg5630-cyber
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -106,5 +135,7 @@ proxy-groups:
   - 🇸🇨 SC 05 - mqgg5630-cyber
   - 🇸🇨 SC 06 - mqgg5630-cyber
   - 🇸🇨 SC 07 - mqgg5630-cyber
+  - 🇸🇨 SC 08 - mqgg5630-cyber
+  - 🇸🇨 SC 09 - mqgg5630-cyber
 rules:
 - MATCH,PROXIES
