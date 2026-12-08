@@ -6,24 +6,6 @@ log-level: info
 proxies:
 - name: 🇵🇱 PL 01 - mqgg5630-cyber
   type: vless
-  server: 144.31.171.20
-  port: 443
-  uuid: 743064d5-f1d6-4c04-bc2d-280eb047a750
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: pl2.omgcloud.ru
-- name: 🇵🇱 PL 02 - mqgg5630-cyber
-  type: vless
-  server: 144.31.171.20
-  port: 443
-  uuid: 743064d5-f1d6-4c04-bc2d-280eb047a750
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: pl2.omgcloud.ru
-- name: 🇵🇱 PL 03 - mqgg5630-cyber
-  type: vless
   server: 150.251.113.34
   port: 443
   uuid: d7d724b5-17ce-4f3c-877d-dfbf0f07afa1
@@ -36,7 +18,7 @@ proxies:
     short-id: 150a627d15154cf2
   servername: www.cloudflare.com
   client-fingerprint: chrome
-- name: 🇵🇱 PL 04 - mqgg5630-cyber
+- name: 🇵🇱 PL 02 - mqgg5630-cyber
   type: vless
   server: 144.31.171.12
   port: 443
@@ -45,55 +27,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: pl2.omgcloud.ru
-- name: 🇵🇱 PL 05 - mqgg5630-cyber
-  type: vless
-  server: 82.118.22.161
-  port: 443
-  uuid: 05488656-d4bf-4634-8b2e-e4ff5a56c7e2
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: xY1KpNxaIGmi6jfeudYQ_aaLGQqWK_uHStnwUFd2_2E
-    short-id: fa3ea655619a3e78
-  servername: www.cloudflare.com
-  client-fingerprint: chrome
-- name: 🇵🇱 PL 06 - mqgg5630-cyber
-  type: vless
-  server: 144.31.171.20
-  port: 443
-  uuid: 743064d5-f1d6-4c04-bc2d-280eb047a750
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: pl2.omgcloud.ru
-- name: 🇵🇱 PL 07 - mqgg5630-cyber
-  type: vless
-  server: 45.92.143.22
-  port: 443
-  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: tLuVW5LqFhQhjS23o7qxFzBABF_wqm_IOz_G9oKcoz4
-    short-id: 1463e3da6fb051f8
-  servername: 95e489t.pl17.hopnode.icu
-  client-fingerprint: chrome
-- name: 🇵🇱 PL 08 - mqgg5630-cyber
-  type: vless
-  server: 8d3887t.nl25.h1clayd.shop
-  port: 443
-  uuid: 2d6b68d0-8376-4338-8225-db1c8226a6eb
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: U7ImjCYEBT1tWOuNwz06qezlLVXsXDkcwVUKfIwV6BM
-    short-id: 3c32e1d148f1b29c
-  servername: 8d3887t.nl25.h1clayd.shop
-  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
@@ -101,12 +34,6 @@ proxy-groups:
   - AUTO
   - 🇵🇱 PL 01 - mqgg5630-cyber
   - 🇵🇱 PL 02 - mqgg5630-cyber
-  - 🇵🇱 PL 03 - mqgg5630-cyber
-  - 🇵🇱 PL 04 - mqgg5630-cyber
-  - 🇵🇱 PL 05 - mqgg5630-cyber
-  - 🇵🇱 PL 06 - mqgg5630-cyber
-  - 🇵🇱 PL 07 - mqgg5630-cyber
-  - 🇵🇱 PL 08 - mqgg5630-cyber
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -114,11 +41,5 @@ proxy-groups:
   proxies:
   - 🇵🇱 PL 01 - mqgg5630-cyber
   - 🇵🇱 PL 02 - mqgg5630-cyber
-  - 🇵🇱 PL 03 - mqgg5630-cyber
-  - 🇵🇱 PL 04 - mqgg5630-cyber
-  - 🇵🇱 PL 05 - mqgg5630-cyber
-  - 🇵🇱 PL 06 - mqgg5630-cyber
-  - 🇵🇱 PL 07 - mqgg5630-cyber
-  - 🇵🇱 PL 08 - mqgg5630-cyber
 rules:
 - MATCH,PROXIES
