@@ -4,31 +4,30 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇨🇱 CL 01 - mqgg5630-cyber
+- name: 🇨🇿 CZ 01 - mqgg5630-cyber
   type: vless
-  server: 155.181.43.62
-  port: 60702
-  uuid: 4193ba00-4edd-4d44-a36d-def1ef0b5b47
+  server: 95.182.80.144
+  port: 8443
+  uuid: 2db97b2a-8ce7-484c-99b2-51d96e563937
   udp: true
   tls: true
   skip-cert-verify: true
-  flow: xtls-rprx-vision
   reality-opts:
-    public-key: U7t4RFE9MSMtC-o1DoJ8pYzKMfgVpTg6ZhTTknBrVkU
-    short-id: 1f2519bb96e5589c
-  servername: www.cloudflare.com
+    public-key: yIpL6HUCUCvLQFSqgDwVGKW6V-w5DnRqItA8nwd3VCI
+    short-id: 52c46bf7fdd3b5be
+  servername: www.speedtest.net
   client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇨🇱 CL 01 - mqgg5630-cyber
+  - 🇨🇿 CZ 01 - mqgg5630-cyber
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
-  - 🇨🇱 CL 01 - mqgg5630-cyber
+  - 🇨🇿 CZ 01 - mqgg5630-cyber
 rules:
 - MATCH,PROXIES

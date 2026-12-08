@@ -5,95 +5,8 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇯🇵 日本 (Japan) 01 - mqgg5630-cyber
-  type: vmess
-  server: 161.33.20.255
-  port: 8880
-  uuid: e0856508-d693-450a-a099-455091dc4f25
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /e0856508-d693-450a-a099-455091dc4f25-vm
-    headers:
-      Host: 161.33.20.255
-- name: 🇯🇵 日本 (Japan) 02 - mqgg5630-cyber
   type: vless
-  server: 103.137.215.121
-  port: 443
-  uuid: 7d68db13-75fc-4b2f-a2c6-e4923dc3d308
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: Nc7wIydanjj4LtDZvMI6UKR5Tbt1Tl2RmCTPFVbR3EA
-    short-id: 9de0781494911ff3
-  servername: www.apple.com
-  client-fingerprint: safari
-- name: 🇯🇵 日本 (Japan) 03 - mqgg5630-cyber
-  type: vmess
-  server: 168.110.63.247
-  port: 8081
-  uuid: c3bde296-8e44-4b8c-a325-577d5b3cc7c8
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /vless
-    headers:
-      Host: 168.110.63.247
-- name: 🇯🇵 日本 (Japan) 04 - mqgg5630-cyber
-  type: ss
-  server: 47.74.24.29
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: 🇯🇵 日本 (Japan) 05 - mqgg5630-cyber
-  type: vmess
-  server: 168.110.63.247
-  port: 8081
-  uuid: c3bde296-8e44-4b8c-a325-577d5b3cc7c8
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /vless
-    headers:
-      Host: ''
-- name: 🇯🇵 日本 (Japan) 06 - mqgg5630-cyber
-  type: ss
-  server: 8.216.6.19
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: 🇯🇵 日本 (Japan) 07 - mqgg5630-cyber
-  type: vless
-  server: 104.17.138.39
-  port: 2087
-  uuid: 2ff4039e-7c80-4cbf-97ac-2a1da573199a
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: proxytunnel-79o.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: proxytunnel-79o.pages.dev
-- name: 🇯🇵 日本 (Japan) 08 - mqgg5630-cyber
-  type: vless
-  server: 140.238.55.215
+  server: jp.075661.xyz
   port: 46935
   uuid: 7a87d516-058e-495a-bc09-e527178639b4
   udp: true
@@ -104,22 +17,36 @@ proxies:
     public-key: MmzrzoNr4muOhgi1ZAmzHbuciiKTWeu3hoi66Rp8Ai4
     short-id: e582410c5e3ccd68
   servername: yahoo.com
-  client-fingerprint: random
-- name: 🇯🇵 日本 (Japan) 09 - mqgg5630-cyber
+  client-fingerprint: firefox
+- name: 🇯🇵 日本 (Japan) 02 - mqgg5630-cyber
   type: ss
-  server: 8.216.16.98
+  server: 8.211.132.94
   port: 5555
   cipher: aes-256-gcm
   password: '123456'
   udp: true
-- name: 🇯🇵 日本 (Japan) 10 - mqgg5630-cyber
+- name: 🇯🇵 日本 (Japan) 03 - mqgg5630-cyber
   type: ss
-  server: 8.216.18.173
+  server: 8.216.4.158
   port: 5555
   cipher: aes-256-gcm
   password: '123456'
   udp: true
-- name: 🇯🇵 日本 (Japan) 11 - mqgg5630-cyber
+- name: 🇯🇵 日本 (Japan) 04 - mqgg5630-cyber
+  type: vless
+  server: 23.175.24.78
+  port: 443
+  uuid: a725456f-d38d-40f7-933b-eb477a25731e
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: eVUpB5rJx11qjmAWU64bcWY5Jn0JSpd9UWZTDwpGAlE
+    short-id: 24a3286fe092a0c5
+  servername: www.apple.com
+  client-fingerprint: chrome
+- name: 🇯🇵 日本 (Japan) 05 - mqgg5630-cyber
   type: vless
   server: 38.207.136.179
   port: 443
@@ -132,12 +59,33 @@ proxies:
     public-key: qU5Hj4zl68gH-PoXoM8mFW0Ow0HT0xbxsbwgk5aQ0Co
     short-id: e60808a5876b245d
   servername: www.apple.com
+  client-fingerprint: safari
+- name: 🇯🇵 日本 (Japan) 06 - mqgg5630-cyber
+  type: vless
+  server: 158.101.151.157
+  port: 443
+  uuid: 66171cbe-0b4b-4b24-99f6-d5a822f4dc9a
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: 99eQkMBHqOEKororOWKFlmH8M0o9VaVpV9w1vQIxhz8
+    short-id: 684c7531e599dec0
+  servername: www.microsoft.com
   client-fingerprint: chrome
-- name: 🇯🇵 日本 (Japan) 12 - mqgg5630-cyber
+- name: 🇯🇵 日本 (Japan) 07 - mqgg5630-cyber
+  type: ss
+  server: 8.216.17.52
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇯🇵 日本 (Japan) 08 - mqgg5630-cyber
   type: vmess
-  server: 161.33.20.255
-  port: 8880
-  uuid: e0856508-d693-450a-a099-455091dc4f25
+  server: 168.138.43.75
+  port: 80
+  uuid: 11c3627f-31e8-4695-dfbd-34076e2f1f5d
   alterId: 0
   cipher: auto
   udp: true
@@ -145,229 +93,221 @@ proxies:
   skip-cert-verify: true
   network: ws
   ws-opts:
-    path: e0856508-d693-450a-a099-455091dc4f25-vm
+    path: /cctv13.m3u8
     headers:
-      Host: ''
-- name: 🇯🇵 日本 (Japan) 13 - mqgg5630-cyber
+      Host: 168.138.43.75
+- name: 🇯🇵 日本 (Japan) 09 - mqgg5630-cyber
   type: ss
-  server: 8.216.9.190
+  server: 47.91.15.111
   port: 5555
   cipher: aes-256-gcm
   password: '123456'
   udp: true
+- name: 🇯🇵 日本 (Japan) 10 - mqgg5630-cyber
+  type: ss
+  server: 8.216.7.48
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇯🇵 日本 (Japan) 11 - mqgg5630-cyber
+  type: vmess
+  server: 168.138.43.75
+  port: 80
+  uuid: 11c3627f-31e8-4695-dfbd-34076e2f1f5d
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /cctv13.m3u8
+    headers:
+      Host: jp01.a0a.xyz
+- name: 🇯🇵 日本 (Japan) 12 - mqgg5630-cyber
+  type: ss
+  server: 47.74.24.29
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇯🇵 日本 (Japan) 13 - mqgg5630-cyber
+  type: vmess
+  server: 168.138.43.75
+  port: 80
+  uuid: 11c3627f-31e8-4695-dfbd-34076e2f1f5d
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /cctv13.m3u8
+    headers:
+      Host: none
 - name: 🇯🇵 日本 (Japan) 14 - mqgg5630-cyber
   type: ss
-  server: 47.91.29.60
+  server: 47.91.15.175
   port: 5555
   cipher: aes-256-gcm
   password: '123456'
   udp: true
 - name: 🇯🇵 日本 (Japan) 15 - mqgg5630-cyber
-  type: vmess
-  server: 161.33.20.255
-  port: 8880
-  uuid: e0856508-d693-450a-a099-455091dc4f25
-  alterId: 0
-  cipher: auto
+  type: vless
+  server: 35.212.159.236
+  port: 59098
+  uuid: d64cd1db-0720-4139-b366-ad6803ae53e3
   udp: true
-  tls: false
+  tls: true
   skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: e0856508-d693-450a-a099-455091dc4f25-vm
-    headers:
-      Host: ''
+  reality-opts:
+    public-key: 4Pye4dawmsG6vNoc0Dz_0D958g4JfP_hCT3jlgNOWT4
+    short-id: c7f3a060
+  servername: www.tesla.com
+  client-fingerprint: chrome
 - name: 🇯🇵 日本 (Japan) 16 - mqgg5630-cyber
-  type: vless
-  server: 162.159.158.24
-  port: 2096
-  uuid: 2ff4039e-7c80-4cbf-97ac-2a1da573199a
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: proxytunnel-f0f.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: proxytunnel-f0f.pages.dev
-- name: 🇯🇵 日本 (Japan) 17 - mqgg5630-cyber
-  type: vless
-  server: 104.16.218.241
-  port: 2087
-  uuid: 2ff4039e-7c80-4cbf-97ac-2a1da573199a
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: proxytunnel-5xs.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: proxytunnel-5xs.pages.dev
-- name: 🇯🇵 日本 (Japan) 18 - mqgg5630-cyber
   type: ss
-  server: 47.74.17.125
+  server: 8.216.14.14
   port: 5555
   cipher: aes-256-gcm
   password: '123456'
   udp: true
-- name: 🇯🇵 日本 (Japan) 19 - mqgg5630-cyber
+- name: 🇯🇵 日本 (Japan) 17 - mqgg5630-cyber
+  type: vless
+  server: 103.137.215.121
+  port: 443
+  uuid: 7d68db13-75fc-4b2f-a2c6-e4923dc3d308
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: Nc7wIydanjj4LtDZvMI6UKR5Tbt1Tl2RmCTPFVbR3EA
+    short-id: 9de0781494911ff3
+  servername: www.apple.com
+  client-fingerprint: chrome
+- name: 🇯🇵 日本 (Japan) 18 - mqgg5630-cyber
   type: ss
   server: 84.247.155.196
   port: 80
   cipher: aes-256-gcm
   password: 3eOFeNssde7PYYMv
   udp: true
-- name: 🇯🇵 日本 (Japan) 20 - mqgg5630-cyber
+- name: 🇯🇵 日本 (Japan) 19 - mqgg5630-cyber
   type: vless
-  server: 104.17.189.25
+  server: 23.175.24.78
   port: 443
-  uuid: 2ff4039e-7c80-4cbf-97ac-2a1da573199a
+  uuid: a725456f-d38d-40f7-933b-eb477a25731e
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: proxytunnel-2ev.pages.dev
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: eVUpB5rJx11qjmAWU64bcWY5Jn0JSpd9UWZTDwpGAlE
+    short-id: 24a3286fe092a0c5
+  servername: www.apple.com
+  client-fingerprint: chrome
+- name: 🇯🇵 日本 (Japan) 20 - mqgg5630-cyber
+  type: ss
+  server: 8.216.8.185
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇯🇵 日本 (Japan) 21 - mqgg5630-cyber
+  type: ss
+  server: 8.216.9.154
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇯🇵 日本 (Japan) 22 - mqgg5630-cyber
+  type: ss
+  server: 8.216.11.25
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇯🇵 日本 (Japan) 23 - mqgg5630-cyber
+  type: vless
+  server: 103.137.215.121
+  port: 443
+  uuid: 7d68db13-75fc-4b2f-a2c6-e4923dc3d308
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: Nc7wIydanjj4LtDZvMI6UKR5Tbt1Tl2RmCTPFVbR3EA
+    short-id: 9de0781494911ff3
+  servername: www.apple.com
+  client-fingerprint: chrome
+- name: 🇯🇵 日本 (Japan) 24 - mqgg5630-cyber
+  type: vmess
+  server: 161.33.20.255
+  port: 8880
+  uuid: e0856508-d693-450a-a099-455091dc4f25
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
   network: ws
   ws-opts:
-    path: /
+    path: e0856508-d693-450a-a099-455091dc4f25-vm
     headers:
-      Host: proxytunnel-2ev.pages.dev
-- name: 🇯🇵 日本 (Japan) 21 - mqgg5630-cyber
+      Host: ''
+- name: 🇯🇵 日本 (Japan) 25 - mqgg5630-cyber
+  type: ss
+  server: 8.216.15.55
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇯🇵 日本 (Japan) 26 - mqgg5630-cyber
+  type: ss
+  server: jpa.123069.xyz
+  port: 53758
+  cipher: aes-128-gcm
+  password: Bwlqh7GcFB
+  udp: true
+- name: 🇯🇵 日本 (Japan) 27 - mqgg5630-cyber
+  type: ss
+  server: 47.74.41.139
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇯🇵 日本 (Japan) 28 - mqgg5630-cyber
+  type: ss
+  server: 8.216.9.15
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇯🇵 日本 (Japan) 29 - mqgg5630-cyber
   type: vless
-  server: storage.plumstatic.com
+  server: files2.plumstatic.com
   port: 443
   uuid: eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: storage.plumstatic.com
+  servername: files2.plumstatic.com
   network: ws
   ws-opts:
     path: /ws
     headers:
-      Host: storage.plumstatic.com
-- name: 🇯🇵 日本 (Japan) 22 - mqgg5630-cyber
-  type: vless
-  server: 104.19.46.172
-  port: 443
-  uuid: 2ff4039e-7c80-4cbf-97ac-2a1da573199a
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: proxytunnel-4j6.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: proxytunnel-4j6.pages.dev
-- name: 🇯🇵 日本 (Japan) 23 - mqgg5630-cyber
-  type: vless
-  server: 104.17.168.121
-  port: 2096
-  uuid: 2ff4039e-7c80-4cbf-97ac-2a1da573199a
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: proxytunnel-dc5.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: proxytunnel-dc5.pages.dev
-- name: 🇯🇵 日本 (Japan) 24 - mqgg5630-cyber
+      Host: files2.plumstatic.com
+- name: 🇯🇵 日本 (Japan) 30 - mqgg5630-cyber
   type: ss
-  server: 8.209.245.25
+  server: 8.216.9.41
   port: 5555
   cipher: aes-256-gcm
   password: '123456'
   udp: true
-- name: 🇯🇵 日本 (Japan) 25 - mqgg5630-cyber
-  type: vmess
-  server: 172.111.146.64
-  port: 80
-  uuid: 05b8c783-7f59-47f9-9923-06a465679f6a
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /vmess/
-    headers:
-      Host: ''
-- name: 🇯🇵 日本 (Japan) 26 - mqgg5630-cyber
-  type: vmess
-  server: 172.111.146.64
-  port: 80
-  uuid: 05b8c783-7f59-47f9-9923-06a465679f6a
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /vmess/
-    headers:
-      Host: zoom.us
-- name: 🇯🇵 日本 (Japan) 27 - mqgg5630-cyber
-  type: vless
-  server: 104.19.57.92
-  port: 443
-  uuid: 2ff4039e-7c80-4cbf-97ac-2a1da573199a
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: proxytunnel-e5i.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: proxytunnel-e5i.pages.dev
-- name: 🇯🇵 日本 (Japan) 28 - mqgg5630-cyber
-  type: vless
-  server: 104.17.222.104
-  port: 2087
-  uuid: 2ff4039e-7c80-4cbf-97ac-2a1da573199a
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: proxytunnel-4nv.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: proxytunnel-4nv.pages.dev
-- name: 🇯🇵 日本 (Japan) 29 - mqgg5630-cyber
-  type: vless
-  server: 158.101.151.157
-  port: 443
-  uuid: 66171cbe-0b4b-4b24-99f6-d5a822f4dc9a
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: 99eQkMBHqOEKororOWKFlmH8M0o9VaVpV9w1vQIxhz8
-    short-id: 684c7531e599dec0
-  servername: www.microsoft.com
-  client-fingerprint: firefox
-- name: 🇯🇵 日本 (Japan) 30 - mqgg5630-cyber
-  type: vless
-  server: 158.101.151.157
-  port: 443
-  uuid: 66171cbe-0b4b-4b24-99f6-d5a822f4dc9a
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: 99eQkMBHqOEKororOWKFlmH8M0o9VaVpV9w1vQIxhz8
-    short-id: 684c7531e599dec0
-  servername: www.microsoft.com
-  client-fingerprint: random
 - name: 🇯🇵 日本 (Japan) 31 - mqgg5630-cyber
   type: vless
   server: 158.101.151.157
@@ -381,339 +321,8 @@ proxies:
     public-key: 99eQkMBHqOEKororOWKFlmH8M0o9VaVpV9w1vQIxhz8
     short-id: 684c7531e599dec0
   servername: www.microsoft.com
-  client-fingerprint: chrome
+  client-fingerprint: random
 - name: 🇯🇵 日本 (Japan) 32 - mqgg5630-cyber
-  type: ss
-  server: 8.216.9.154
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: 🇯🇵 日本 (Japan) 33 - mqgg5630-cyber
-  type: vless
-  server: 104.16.253.6
-  port: 8443
-  uuid: 2ff4039e-7c80-4cbf-97ac-2a1da573199a
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: proxytunnel-4nv.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: proxytunnel-4nv.pages.dev
-- name: 🇯🇵 日本 (Japan) 34 - mqgg5630-cyber
-  type: vless
-  server: 23.175.24.78
-  port: 443
-  uuid: a725456f-d38d-40f7-933b-eb477a25731e
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: eVUpB5rJx11qjmAWU64bcWY5Jn0JSpd9UWZTDwpGAlE
-    short-id: 24a3286fe092a0c5
-  servername: www.apple.com
-  client-fingerprint: safari
-- name: 🇯🇵 日本 (Japan) 35 - mqgg5630-cyber
-  type: vless
-  server: 172.66.129.178
-  port: 2083
-  uuid: 2ff4039e-7c80-4cbf-97ac-2a1da573199a
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: proxytunnel-d2t.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: proxytunnel-d2t.pages.dev
-- name: 🇯🇵 日本 (Japan) 36 - mqgg5630-cyber
-  type: vless
-  server: 103.137.215.121
-  port: 443
-  uuid: 7d68db13-75fc-4b2f-a2c6-e4923dc3d308
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: Nc7wIydanjj4LtDZvMI6UKR5Tbt1Tl2RmCTPFVbR3EA
-    short-id: 9de0781494911ff3
-  servername: www.apple.com
-  client-fingerprint: firefox
-- name: 🇯🇵 日本 (Japan) 37 - mqgg5630-cyber
-  type: ss
-  server: 47.74.18.249
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: 🇯🇵 日本 (Japan) 38 - mqgg5630-cyber
-  type: vless
-  server: 104.19.146.139
-  port: 2096
-  uuid: 2ff4039e-7c80-4cbf-97ac-2a1da573199a
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: proxytunnel-4nv.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: proxytunnel-4nv.pages.dev
-- name: 🇯🇵 日本 (Japan) 39 - mqgg5630-cyber
-  type: vless
-  server: storage.plumstatic.com
-  port: 443
-  uuid: eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: storage.plumstatic.com
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: storage.plumstatic.com
-- name: 🇯🇵 日本 (Japan) 40 - mqgg5630-cyber
-  type: ss
-  server: 47.245.54.15
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: 🇯🇵 日本 (Japan) 41 - mqgg5630-cyber
-  type: ss
-  server: 168.138.205.100
-  port: 53758
-  cipher: aes-128-gcm
-  password: Bwlqh7GcFB
-  udp: true
-- name: 🇯🇵 日本 (Japan) 42 - mqgg5630-cyber
-  type: vless
-  server: 104.18.42.221
-  port: 2053
-  uuid: 2ff4039e-7c80-4cbf-97ac-2a1da573199a
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: proxytunnel-1th.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: proxytunnel-1th.pages.dev
-- name: 🇯🇵 日本 (Japan) 43 - mqgg5630-cyber
-  type: ss
-  server: 8.209.236.164
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: 🇯🇵 日本 (Japan) 44 - mqgg5630-cyber
-  type: vless
-  server: 104.18.45.247
-  port: 2096
-  uuid: 2ff4039e-7c80-4cbf-97ac-2a1da573199a
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: proxytunnel-1th.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: proxytunnel-1th.pages.dev
-- name: 🇯🇵 日本 (Japan) 45 - mqgg5630-cyber
-  type: vless
-  server: files2.plumstatic.com
-  port: 443
-  uuid: eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: files2.plumstatic.com
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: files2.plumstatic.com
-- name: 🇯🇵 日本 (Japan) 46 - mqgg5630-cyber
-  type: vless
-  server: files2.plumstatic.com
-  port: 443
-  uuid: eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: files2.plumstatic.com
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: files2.plumstatic.com
-- name: 🇯🇵 日本 (Japan) 47 - mqgg5630-cyber
-  type: vless
-  server: 38.207.136.188
-  port: 443
-  uuid: 270c089e-f696-4fe1-8596-8b257d274027
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: u0jGJTANvBFiG0kFLj5hjNVeE5x9DqbGrlkpCjwmWSQ
-    short-id: d0a877c75daf7359
-  servername: www.apple.com
-  client-fingerprint: chrome
-- name: 🇯🇵 日本 (Japan) 48 - mqgg5630-cyber
-  type: vmess
-  server: 161.33.20.255
-  port: 8880
-  uuid: e0856508-d693-450a-a099-455091dc4f25
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /e0856508-d693-450a-a099-455091dc4f25-vm
-    headers:
-      Host: ''
-- name: 🇯🇵 日本 (Japan) 49 - mqgg5630-cyber
-  type: vless
-  server: 172.64.146.28
-  port: 8443
-  uuid: 2ff4039e-7c80-4cbf-97ac-2a1da573199a
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: proxytunnel-960.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: proxytunnel-960.pages.dev
-- name: 🇯🇵 日本 (Japan) 50 - mqgg5630-cyber
-  type: vless
-  server: 104.17.113.213
-  port: 2053
-  uuid: 2ff4039e-7c80-4cbf-97ac-2a1da573199a
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: proxytunnel-9dx.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: proxytunnel-9dx.pages.dev
-- name: 🇯🇵 日本 (Japan) 51 - mqgg5630-cyber
-  type: ss
-  server: 8.216.7.248
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: 🇯🇵 日本 (Japan) 52 - mqgg5630-cyber
-  type: vless
-  server: 104.16.205.103
-  port: 2087
-  uuid: 2ff4039e-7c80-4cbf-97ac-2a1da573199a
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: proxytunnel-6r1.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: proxytunnel-6r1.pages.dev
-- name: 🇯🇵 日本 (Japan) 53 - mqgg5630-cyber
-  type: ss
-  server: 47.91.15.175
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: 🇯🇵 日本 (Japan) 54 - mqgg5630-cyber
-  type: vless
-  server: 158.101.151.157
-  port: 443
-  uuid: 66171cbe-0b4b-4b24-99f6-d5a822f4dc9a
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: 99eQkMBHqOEKororOWKFlmH8M0o9VaVpV9w1vQIxhz8
-    short-id: 684c7531e599dec0
-  servername: www.microsoft.com
-  client-fingerprint: chrome
-- name: 🇯🇵 日本 (Japan) 55 - mqgg5630-cyber
-  type: vmess
-  server: 161.33.20.255
-  port: 8880
-  uuid: e0856508-d693-450a-a099-455091dc4f25
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: e0856508-d693-450a-a099-455091dc4f25-vm
-    headers:
-      Host: 161.33.20.255
-- name: 🇯🇵 日本 (Japan) 56 - mqgg5630-cyber
-  type: vless
-  server: 103.137.215.121
-  port: 443
-  uuid: 7d68db13-75fc-4b2f-a2c6-e4923dc3d308
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: Nc7wIydanjj4LtDZvMI6UKR5Tbt1Tl2RmCTPFVbR3EA
-    short-id: 9de0781494911ff3
-  servername: www.apple.com
-  client-fingerprint: chrome
-- name: 🇯🇵 日本 (Japan) 57 - mqgg5630-cyber
-  type: vless
-  server: 23.175.24.78
-  port: 443
-  uuid: a725456f-d38d-40f7-933b-eb477a25731e
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: eVUpB5rJx11qjmAWU64bcWY5Jn0JSpd9UWZTDwpGAlE
-    short-id: 24a3286fe092a0c5
-  servername: www.apple.com
-  client-fingerprint: safari
-- name: 🇯🇵 日本 (Japan) 58 - mqgg5630-cyber
-  type: ss
-  server: 8.209.221.90
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: 🇯🇵 日本 (Japan) 59 - mqgg5630-cyber
-  type: ss
-  server: 8.216.19.169
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: 🇯🇵 日本 (Japan) 60 - mqgg5630-cyber
   type: vless
   server: 158.101.151.157
   port: 443
@@ -727,43 +336,21 @@ proxies:
     short-id: 684c7531e599dec0
   servername: www.microsoft.com
   client-fingerprint: random
-- name: 🇯🇵 日本 (Japan) 61 - mqgg5630-cyber
-  type: vless
-  server: 104.16.205.223
-  port: 2096
-  uuid: 2ff4039e-7c80-4cbf-97ac-2a1da573199a
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: proxytunnel-4w1.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: proxytunnel-4w1.pages.dev
-- name: 🇯🇵 日本 (Japan) 62 - mqgg5630-cyber
-  type: vmess
-  server: 161.33.20.255
-  port: 8880
-  uuid: e0856508-d693-450a-a099-455091dc4f25
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: e0856508-d693-450a-a099-455091dc4f25-vm
-    headers:
-      Host: 161.33.20.255
-- name: 🇯🇵 日本 (Japan) 63 - mqgg5630-cyber
+- name: 🇯🇵 日本 (Japan) 33 - mqgg5630-cyber
   type: ss
-  server: 8.216.5.230
+  server: 8.216.3.83
   port: 5555
   cipher: aes-256-gcm
   password: '123456'
   udp: true
-- name: 🇯🇵 日本 (Japan) 64 - mqgg5630-cyber
+- name: 🇯🇵 日本 (Japan) 34 - mqgg5630-cyber
+  type: ss
+  server: 8.211.174.191
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇯🇵 日本 (Japan) 35 - mqgg5630-cyber
   type: vless
   server: 103.137.215.121
   port: 443
@@ -777,84 +364,7 @@ proxies:
     short-id: 9de0781494911ff3
   servername: www.apple.com
   client-fingerprint: chrome
-- name: 🇯🇵 日本 (Japan) 65 - mqgg5630-cyber
-  type: vless
-  server: 104.26.13.106
-  port: 8443
-  uuid: 2ff4039e-7c80-4cbf-97ac-2a1da573199a
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: proxytunnel-5fg.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: proxytunnel-5fg.pages.dev
-- name: 🇯🇵 日本 (Japan) 66 - mqgg5630-cyber
-  type: vless
-  server: 162.159.236.107
-  port: 2087
-  uuid: 2ff4039e-7c80-4cbf-97ac-2a1da573199a
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: proxytunnel-7lu.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: proxytunnel-7lu.pages.dev
-- name: 🇯🇵 日本 (Japan) 67 - mqgg5630-cyber
-  type: vless
-  server: 104.17.111.164
-  port: 2096
-  uuid: 2ff4039e-7c80-4cbf-97ac-2a1da573199a
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: proxytunnel-5h3.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: proxytunnel-5h3.pages.dev
-- name: 🇯🇵 日本 (Japan) 68 - mqgg5630-cyber
-  type: vless
-  server: 158.101.151.157
-  port: 443
-  uuid: 66171cbe-0b4b-4b24-99f6-d5a822f4dc9a
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: 99eQkMBHqOEKororOWKFlmH8M0o9VaVpV9w1vQIxhz8
-    short-id: 684c7531e599dec0
-  servername: www.microsoft.com
-  client-fingerprint: chrome
-- name: 🇯🇵 日本 (Japan) 69 - mqgg5630-cyber
-  type: vless
-  server: 104.20.30.190
-  port: 2053
-  uuid: 2ff4039e-7c80-4cbf-97ac-2a1da573199a
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: proxytunnel-dze.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: proxytunnel-dze.pages.dev
-- name: 🇯🇵 日本 (Japan) 70 - mqgg5630-cyber
-  type: ss
-  server: 8.216.18.167
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: 🇯🇵 日本 (Japan) 71 - mqgg5630-cyber
+- name: 🇯🇵 日本 (Japan) 36 - mqgg5630-cyber
   type: vmess
   server: 161.33.20.255
   port: 8880
@@ -869,176 +379,7 @@ proxies:
     path: /e0856508-d693-450a-a099-455091dc4f25-vm
     headers:
       Host: 161.33.20.255
-- name: 🇯🇵 日本 (Japan) 72 - mqgg5630-cyber
-  type: vmess
-  server: 161.33.20.255
-  port: 8880
-  uuid: e0856508-d693-450a-a099-455091dc4f25
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /e0856508-d693-450a-a099-455091dc4f25-vm
-    headers:
-      Host: 161.33.20.255
-- name: 🇯🇵 日本 (Japan) 73 - mqgg5630-cyber
-  type: ss
-  server: 8.209.253.213
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: 🇯🇵 日本 (Japan) 74 - mqgg5630-cyber
-  type: ss
-  server: 8.216.9.151
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: 🇯🇵 日本 (Japan) 75 - mqgg5630-cyber
-  type: ss
-  server: 8.209.249.190
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: 🇯🇵 日本 (Japan) 76 - mqgg5630-cyber
-  type: vless
-  server: 104.16.10.72
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: jp3.yohototo.top
-  network: ws
-  ws-opts:
-    path: /tyxyws
-    headers:
-      Host: jp3.yohototo.top
-- name: 🇯🇵 日本 (Japan) 77 - mqgg5630-cyber
-  type: vless
-  server: 158.101.151.157
-  port: 443
-  uuid: 66171cbe-0b4b-4b24-99f6-d5a822f4dc9a
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: 99eQkMBHqOEKororOWKFlmH8M0o9VaVpV9w1vQIxhz8
-    short-id: 684c7531e599dec0
-  servername: www.microsoft.com
-  client-fingerprint: firefox
-- name: 🇯🇵 日本 (Japan) 78 - mqgg5630-cyber
-  type: ss
-  server: 8.211.130.59
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: 🇯🇵 日本 (Japan) 79 - mqgg5630-cyber
-  type: vless
-  server: 103.137.215.121
-  port: 443
-  uuid: 7d68db13-75fc-4b2f-a2c6-e4923dc3d308
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: Nc7wIydanjj4LtDZvMI6UKR5Tbt1Tl2RmCTPFVbR3EA
-    short-id: 9de0781494911ff3
-  servername: www.apple.com
-  client-fingerprint: safari
-- name: 🇯🇵 日本 (Japan) 80 - mqgg5630-cyber
-  type: vless
-  server: 104.17.176.216
-  port: 8443
-  uuid: 2ff4039e-7c80-4cbf-97ac-2a1da573199a
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: proxytunnel-exu.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: proxytunnel-exu.pages.dev
-- name: 🇯🇵 日本 (Japan) 81 - mqgg5630-cyber
-  type: vless
-  server: 172.64.152.19
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: jp3.yohototo.top
-  network: ws
-  ws-opts:
-    path: /tyxyws
-    headers:
-      Host: jp3.yohototo.top
-- name: 🇯🇵 日本 (Japan) 82 - mqgg5630-cyber
-  type: vless
-  server: 23.175.24.78
-  port: 443
-  uuid: a725456f-d38d-40f7-933b-eb477a25731e
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: eVUpB5rJx11qjmAWU64bcWY5Jn0JSpd9UWZTDwpGAlE
-    short-id: 24a3286fe092a0c5
-  servername: www.apple.com
-  client-fingerprint: chrome
-- name: 🇯🇵 日本 (Japan) 83 - mqgg5630-cyber
-  type: ss
-  server: 8.216.15.55
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: 🇯🇵 日本 (Japan) 84 - mqgg5630-cyber
-  type: vless
-  server: 172.66.1.28
-  port: 2083
-  uuid: 2ff4039e-7c80-4cbf-97ac-2a1da573199a
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: proxytunnel-547.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: proxytunnel-547.pages.dev
-- name: 🇯🇵 日本 (Japan) 85 - mqgg5630-cyber
-  type: ss
-  server: 8.216.14.94
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: 🇯🇵 日本 (Japan) 86 - mqgg5630-cyber
-  type: vless
-  server: 104.19.42.140
-  port: 2083
-  uuid: 2ff4039e-7c80-4cbf-97ac-2a1da573199a
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: proxytunnel-5w4.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: proxytunnel-5w4.pages.dev
-- name: 🇯🇵 日本 (Japan) 87 - mqgg5630-cyber
+- name: 🇯🇵 日本 (Japan) 37 - mqgg5630-cyber
   type: vmess
   server: 168.110.63.247
   port: 8081
@@ -1053,84 +394,57 @@ proxies:
     path: /vless
     headers:
       Host: 168.110.63.247
-- name: 🇯🇵 日本 (Japan) 88 - mqgg5630-cyber
-  type: vless
-  server: 103.137.215.121
-  port: 443
-  uuid: 7d68db13-75fc-4b2f-a2c6-e4923dc3d308
+- name: 🇯🇵 日本 (Japan) 38 - mqgg5630-cyber
+  type: ss
+  server: 8.216.19.169
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
   udp: true
-  tls: true
+- name: 🇯🇵 日本 (Japan) 39 - mqgg5630-cyber
+  type: ss
+  server: 8.216.6.19
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇯🇵 日本 (Japan) 40 - mqgg5630-cyber
+  type: ss
+  server: 8.209.236.164
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇯🇵 日本 (Japan) 41 - mqgg5630-cyber
+  type: vmess
+  server: 168.110.63.247
+  port: 8081
+  uuid: c3bde296-8e44-4b8c-a325-577d5b3cc7c8
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
   skip-cert-verify: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: Nc7wIydanjj4LtDZvMI6UKR5Tbt1Tl2RmCTPFVbR3EA
-    short-id: 9de0781494911ff3
-  servername: www.apple.com
-  client-fingerprint: chrome
-- name: 🇯🇵 日本 (Japan) 89 - mqgg5630-cyber
+  network: ws
+  ws-opts:
+    path: /vless
+    headers:
+      Host: 168.110.63.247
+- name: 🇯🇵 日本 (Japan) 42 - mqgg5630-cyber
   type: ss
-  server: 47.91.16.50
+  server: 8.211.174.60
   port: 5555
   cipher: aes-256-gcm
   password: '123456'
   udp: true
-- name: 🇯🇵 日本 (Japan) 90 - mqgg5630-cyber
-  type: ss
-  server: 8.209.222.150
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: 🇯🇵 日本 (Japan) 91 - mqgg5630-cyber
-  type: ss
-  server: 8.216.16.102
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: 🇯🇵 日本 (Japan) 92 - mqgg5630-cyber
-  type: vless
-  server: 116.206.93.33
-  port: 443
-  uuid: 6860a77e-bade-46f9-a014-07a9d5403e1f
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: QoCCSRIMj631OMBMek7rWkL8MiZgHbhzjqwVObkLPwI
-    short-id: 9b395e284c122848
-  servername: www.apple.com
-  client-fingerprint: chrome
-- name: 🇯🇵 日本 (Japan) 93 - mqgg5630-cyber
-  type: ss
-  server: 47.91.18.202
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: 🇯🇵 日本 (Japan) 94 - mqgg5630-cyber
+- name: 🇯🇵 日本 (Japan) 43 - mqgg5630-cyber
   type: ss
   server: 47.91.2.13
   port: 5555
   cipher: aes-256-gcm
   password: '123456'
   udp: true
-- name: 🇯🇵 日本 (Japan) 95 - mqgg5630-cyber
-  type: ss
-  server: 8.216.9.41
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: 🇯🇵 日本 (Japan) 96 - mqgg5630-cyber
-  type: ss
-  server: 8.216.8.84
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: 🇯🇵 日本 (Japan) 97 - mqgg5630-cyber
+- name: 🇯🇵 日本 (Japan) 44 - mqgg5630-cyber
   type: vless
   server: 23.175.24.78
   port: 443
@@ -1144,140 +458,539 @@ proxies:
     short-id: 24a3286fe092a0c5
   servername: www.apple.com
   client-fingerprint: chrome
-- name: 🇯🇵 日本 (Japan) 98 - mqgg5630-cyber
+- name: 🇯🇵 日本 (Japan) 45 - mqgg5630-cyber
   type: ss
-  server: 8.216.15.46
+  server: 8.216.8.176
   port: 5555
   cipher: aes-256-gcm
   password: '123456'
   udp: true
-- name: 🇯🇵 日本 (Japan) 99 - mqgg5630-cyber
-  type: ss
-  server: 8.216.8.185
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: 🇯🇵 日本 (Japan) 100 - mqgg5630-cyber
+- name: 🇯🇵 日本 (Japan) 46 - mqgg5630-cyber
   type: vless
-  server: 104.16.218.9
-  port: 2083
-  uuid: 2ff4039e-7c80-4cbf-97ac-2a1da573199a
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: proxytunnel-bv3.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: proxytunnel-bv3.pages.dev
-- name: 🇯🇵 日本 (Japan) 101 - mqgg5630-cyber
-  type: vless
-  server: 104.17.137.179
+  server: 116.206.93.33
   port: 443
-  uuid: 2ff4039e-7c80-4cbf-97ac-2a1da573199a
+  uuid: 6860a77e-bade-46f9-a014-07a9d5403e1f
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: proxytunnel-9yi.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: proxytunnel-9yi.pages.dev
-- name: 🇯🇵 日本 (Japan) 102 - mqgg5630-cyber
-  type: ss
-  server: 8.216.0.168
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: 🇯🇵 日本 (Japan) 103 - mqgg5630-cyber
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: QoCCSRIMj631OMBMek7rWkL8MiZgHbhzjqwVObkLPwI
+    short-id: 9b395e284c122848
+  servername: www.apple.com
+  client-fingerprint: chrome
+- name: 🇯🇵 日本 (Japan) 47 - mqgg5630-cyber
   type: vless
-  server: 104.18.42.141
-  port: 2087
-  uuid: 2ff4039e-7c80-4cbf-97ac-2a1da573199a
+  server: 158.101.151.157
+  port: 443
+  uuid: 66171cbe-0b4b-4b24-99f6-d5a822f4dc9a
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: proxytunnel-wpx.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: proxytunnel-wpx.pages.dev
-- name: 🇯🇵 日本 (Japan) 104 - mqgg5630-cyber
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: 99eQkMBHqOEKororOWKFlmH8M0o9VaVpV9w1vQIxhz8
+    short-id: 684c7531e599dec0
+  servername: www.microsoft.com
+  client-fingerprint: firefox
+- name: 🇯🇵 日本 (Japan) 48 - mqgg5630-cyber
   type: ss
-  server: 8.209.221.183
+  server: 8.209.198.176
   port: 5555
   cipher: aes-256-gcm
   password: '123456'
   udp: true
-- name: 🇯🇵 日本 (Japan) 105 - mqgg5630-cyber
-  type: vless
-  server: 168.110.21.56
-  port: 18461
-  uuid: 0314428a-6fe4-4f90-ab0e-559ac1f8a190
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: 🇯🇵 日本 (Japan) 106 - mqgg5630-cyber
+- name: 🇯🇵 日本 (Japan) 49 - mqgg5630-cyber
   type: ss
-  server: 8.216.17.52
+  server: 47.74.18.249
   port: 5555
   cipher: aes-256-gcm
   password: '123456'
   udp: true
-- name: 🇯🇵 日本 (Japan) 107 - mqgg5630-cyber
-  type: vless
-  server: 172.66.208.49
-  port: 8443
-  uuid: 2ff4039e-7c80-4cbf-97ac-2a1da573199a
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: proxytunnel-b10.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: proxytunnel-b10.pages.dev
-- name: 🇯🇵 日本 (Japan) 108 - mqgg5630-cyber
-  type: ss
-  server: 8.209.197.190
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: 🇯🇵 日本 (Japan) 109 - mqgg5630-cyber
+- name: 🇯🇵 日本 (Japan) 50 - mqgg5630-cyber
   type: ss
   server: 47.74.40.243
   port: 5555
   cipher: aes-256-gcm
   password: '123456'
   udp: true
-- name: 🇯🇵 日本 (Japan) 110 - mqgg5630-cyber
+- name: 🇯🇵 日本 (Japan) 51 - mqgg5630-cyber
   type: vless
-  server: 104.17.140.203
+  server: 158.101.151.157
   port: 443
-  uuid: 2ff4039e-7c80-4cbf-97ac-2a1da573199a
+  uuid: 66171cbe-0b4b-4b24-99f6-d5a822f4dc9a
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: proxytunnel-9yi.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: proxytunnel-9yi.pages.dev
-- name: 🇯🇵 日本 (Japan) 111 - mqgg5630-cyber
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: 99eQkMBHqOEKororOWKFlmH8M0o9VaVpV9w1vQIxhz8
+    short-id: 684c7531e599dec0
+  servername: www.microsoft.com
+  client-fingerprint: chrome
+- name: 🇯🇵 日本 (Japan) 52 - mqgg5630-cyber
+  type: vless
+  server: 38.207.136.188
+  port: 443
+  uuid: 270c089e-f696-4fe1-8596-8b257d274027
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: u0jGJTANvBFiG0kFLj5hjNVeE5x9DqbGrlkpCjwmWSQ
+    short-id: d0a877c75daf7359
+  servername: www.apple.com
+  client-fingerprint: chrome
+- name: 🇯🇵 日本 (Japan) 53 - mqgg5630-cyber
   type: ss
-  server: 8.211.132.94
+  server: 8.216.9.151
   port: 5555
   cipher: aes-256-gcm
   password: '123456'
   udp: true
+- name: 🇯🇵 日本 (Japan) 54 - mqgg5630-cyber
+  type: vmess
+  server: 168.110.63.247
+  port: 8081
+  uuid: c3bde296-8e44-4b8c-a325-577d5b3cc7c8
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /vless
+    headers:
+      Host: ''
+- name: 🇯🇵 日本 (Japan) 55 - mqgg5630-cyber
+  type: ss
+  server: 168.138.205.100
+  port: 53758
+  cipher: aes-128-gcm
+  password: Bwlqh7GcFB
+  udp: true
+- name: 🇯🇵 日本 (Japan) 56 - mqgg5630-cyber
+  type: vless
+  server: files2.plumstatic.com
+  port: 443
+  uuid: eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: files2.plumstatic.com
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: files2.plumstatic.com
+- name: 🇯🇵 日本 (Japan) 57 - mqgg5630-cyber
+  type: ss
+  server: 8.209.221.90
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇯🇵 日本 (Japan) 58 - mqgg5630-cyber
+  type: ss
+  server: 8.216.18.139
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇯🇵 日本 (Japan) 59 - mqgg5630-cyber
+  type: vmess
+  server: 168.110.63.247
+  port: 8081
+  uuid: c3bde296-8e44-4b8c-a325-577d5b3cc7c8
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /vless
+    headers:
+      Host: 168.110.63.247
+- name: 🇯🇵 日本 (Japan) 60 - mqgg5630-cyber
+  type: ss
+  server: 8.216.9.142
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇯🇵 日本 (Japan) 61 - mqgg5630-cyber
+  type: vless
+  server: 23.175.24.78
+  port: 443
+  uuid: a725456f-d38d-40f7-933b-eb477a25731e
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: eVUpB5rJx11qjmAWU64bcWY5Jn0JSpd9UWZTDwpGAlE
+    short-id: 24a3286fe092a0c5
+  servername: www.apple.com
+  client-fingerprint: safari
+- name: 🇯🇵 日本 (Japan) 62 - mqgg5630-cyber
+  type: vless
+  server: 38.207.136.188
+  port: 443
+  uuid: 270c089e-f696-4fe1-8596-8b257d274027
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: u0jGJTANvBFiG0kFLj5hjNVeE5x9DqbGrlkpCjwmWSQ
+    short-id: d0a877c75daf7359
+  servername: www.apple.com
+  client-fingerprint: safari
+- name: 🇯🇵 日本 (Japan) 63 - mqgg5630-cyber
+  type: vmess
+  server: 161.33.20.255
+  port: 8880
+  uuid: e0856508-d693-450a-a099-455091dc4f25
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: e0856508-d693-450a-a099-455091dc4f25-vm
+    headers:
+      Host: 161.33.20.255
+- name: 🇯🇵 日本 (Japan) 64 - mqgg5630-cyber
+  type: vmess
+  server: 161.33.20.255
+  port: 8880
+  uuid: e0856508-d693-450a-a099-455091dc4f25
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: e0856508-d693-450a-a099-455091dc4f25-vm
+    headers:
+      Host: 161.33.20.255
+- name: 🇯🇵 日本 (Japan) 65 - mqgg5630-cyber
+  type: ss
+  server: 54.64.16.147
+  port: 8087
+  cipher: chacha20-ietf-poly1305
+  password: fuckfuckxjpgfw
+  udp: true
+- name: 🇯🇵 日本 (Japan) 66 - mqgg5630-cyber
+  type: ss
+  server: 8.209.249.205
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇯🇵 日本 (Japan) 67 - mqgg5630-cyber
+  type: ss
+  server: 47.74.49.154
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇯🇵 日本 (Japan) 68 - mqgg5630-cyber
+  type: ss
+  server: 8.209.196.11
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇯🇵 日本 (Japan) 69 - mqgg5630-cyber
+  type: ss
+  server: 8.216.18.170
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇯🇵 日本 (Japan) 70 - mqgg5630-cyber
+  type: ss
+  server: 47.74.17.125
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇯🇵 日本 (Japan) 71 - mqgg5630-cyber
+  type: ss
+  server: 8.216.18.173
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇯🇵 日本 (Japan) 72 - mqgg5630-cyber
+  type: ss
+  server: 8.211.128.146
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇯🇵 日本 (Japan) 73 - mqgg5630-cyber
+  type: vmess
+  server: 168.110.63.247
+  port: 8081
+  uuid: c3bde296-8e44-4b8c-a325-577d5b3cc7c8
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /vless
+    headers:
+      Host: 168.110.63.247
+- name: 🇯🇵 日本 (Japan) 74 - mqgg5630-cyber
+  type: ss
+  server: 8.216.9.42
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇯🇵 日本 (Japan) 75 - mqgg5630-cyber
+  type: vmess
+  server: 161.33.20.255
+  port: 8880
+  uuid: e0856508-d693-450a-a099-455091dc4f25
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /e0856508-d693-450a-a099-455091dc4f25-vm
+    headers:
+      Host: 161.33.20.255
+- name: 🇯🇵 日本 (Japan) 76 - mqgg5630-cyber
+  type: vless
+  server: 158.101.151.157
+  port: 443
+  uuid: 66171cbe-0b4b-4b24-99f6-d5a822f4dc9a
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: 99eQkMBHqOEKororOWKFlmH8M0o9VaVpV9w1vQIxhz8
+    short-id: 684c7531e599dec0
+  servername: www.microsoft.com
+  client-fingerprint: firefox
+- name: 🇯🇵 日本 (Japan) 77 - mqgg5630-cyber
+  type: ss
+  server: 84.247.155.196
+  port: 443
+  cipher: aes-256-gcm
+  password: 3eOFeNssde7PYYMv
+  udp: true
+- name: 🇯🇵 日本 (Japan) 78 - mqgg5630-cyber
+  type: vless
+  server: 103.137.215.121
+  port: 443
+  uuid: 7d68db13-75fc-4b2f-a2c6-e4923dc3d308
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: Nc7wIydanjj4LtDZvMI6UKR5Tbt1Tl2RmCTPFVbR3EA
+    short-id: 9de0781494911ff3
+  servername: www.apple.com
+  client-fingerprint: chrome
+- name: 🇯🇵 日本 (Japan) 79 - mqgg5630-cyber
+  type: vless
+  server: 103.137.215.121
+  port: 443
+  uuid: 7d68db13-75fc-4b2f-a2c6-e4923dc3d308
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: Nc7wIydanjj4LtDZvMI6UKR5Tbt1Tl2RmCTPFVbR3EA
+    short-id: 9de0781494911ff3
+  servername: www.apple.com
+  client-fingerprint: firefox
+- name: 🇯🇵 日本 (Japan) 80 - mqgg5630-cyber
+  type: vless
+  server: 103.137.215.121
+  port: 443
+  uuid: 7d68db13-75fc-4b2f-a2c6-e4923dc3d308
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: Nc7wIydanjj4LtDZvMI6UKR5Tbt1Tl2RmCTPFVbR3EA
+    short-id: 9de0781494911ff3
+  servername: www.apple.com
+  client-fingerprint: safari
+- name: 🇯🇵 日本 (Japan) 81 - mqgg5630-cyber
+  type: vless
+  server: 72.249.202.27
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: jp3.yohototo.top
+  network: ws
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
+- name: 🇯🇵 日本 (Japan) 82 - mqgg5630-cyber
+  type: ss
+  server: 8.209.222.150
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇯🇵 日本 (Japan) 83 - mqgg5630-cyber
+  type: vless
+  server: jp.075661.xyz
+  port: 46935
+  uuid: 7a87d516-058e-495a-bc09-e527178639b4
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: MmzrzoNr4muOhgi1ZAmzHbuciiKTWeu3hoi66Rp8Ai4
+    short-id: e582410c5e3ccd68
+  servername: yahoo.com
+  client-fingerprint: chrome
+- name: 🇯🇵 日本 (Japan) 84 - mqgg5630-cyber
+  type: ss
+  server: 8.209.245.25
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇯🇵 日本 (Japan) 85 - mqgg5630-cyber
+  type: vless
+  server: storage.plumstatic.com
+  port: 443
+  uuid: eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: storage.plumstatic.com
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: storage.plumstatic.com
+- name: 🇯🇵 日本 (Japan) 86 - mqgg5630-cyber
+  type: ss
+  server: 8.216.18.167
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇯🇵 日本 (Japan) 87 - mqgg5630-cyber
+  type: ss
+  server: 8.216.7.10
+  port: 6666
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇯🇵 日本 (Japan) 88 - mqgg5630-cyber
+  type: vless
+  server: 104.16.244.34
+  port: 2053
+  uuid: 97514cec-cf70-42b1-9743-3f89122adc8e
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: cffq.pages.dev
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: cffq.pages.dev
+- name: 🇯🇵 日本 (Japan) 89 - mqgg5630-cyber
+  type: ss
+  server: 8.209.253.213
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇯🇵 日本 (Japan) 90 - mqgg5630-cyber
+  type: vmess
+  server: 161.33.20.255
+  port: 8880
+  uuid: e0856508-d693-450a-a099-455091dc4f25
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: e0856508-d693-450a-a099-455091dc4f25-vm
+    headers:
+      Host: ''
+- name: 🇯🇵 日本 (Japan) 91 - mqgg5630-cyber
+  type: ss
+  server: 47.91.18.202
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇯🇵 日本 (Japan) 92 - mqgg5630-cyber
+  type: ss
+  server: 8.216.7.248
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇯🇵 日本 (Japan) 93 - mqgg5630-cyber
+  type: ss
+  server: 168.138.205.100
+  port: 53758
+  cipher: aes-128-gcm
+  password: Bwlqh7GcFB
+  udp: true
+- name: 🇯🇵 日本 (Japan) 94 - mqgg5630-cyber
+  type: vmess
+  server: 168.110.63.247
+  port: 8081
+  uuid: c3bde296-8e44-4b8c-a325-577d5b3cc7c8
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /vless
+    headers:
+      Host: ''
+- name: 🇯🇵 日本 (Japan) 95 - mqgg5630-cyber
+  type: vless
+  server: 103.137.215.121
+  port: 443
+  uuid: 7d68db13-75fc-4b2f-a2c6-e4923dc3d308
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: Nc7wIydanjj4LtDZvMI6UKR5Tbt1Tl2RmCTPFVbR3EA
+    short-id: 9de0781494911ff3
+  servername: www.apple.com
+  client-fingerprint: safari
 proxy-groups:
 - name: PROXIES
   type: select
@@ -1378,22 +1091,6 @@ proxy-groups:
   - 🇯🇵 日本 (Japan) 93 - mqgg5630-cyber
   - 🇯🇵 日本 (Japan) 94 - mqgg5630-cyber
   - 🇯🇵 日本 (Japan) 95 - mqgg5630-cyber
-  - 🇯🇵 日本 (Japan) 96 - mqgg5630-cyber
-  - 🇯🇵 日本 (Japan) 97 - mqgg5630-cyber
-  - 🇯🇵 日本 (Japan) 98 - mqgg5630-cyber
-  - 🇯🇵 日本 (Japan) 99 - mqgg5630-cyber
-  - 🇯🇵 日本 (Japan) 100 - mqgg5630-cyber
-  - 🇯🇵 日本 (Japan) 101 - mqgg5630-cyber
-  - 🇯🇵 日本 (Japan) 102 - mqgg5630-cyber
-  - 🇯🇵 日本 (Japan) 103 - mqgg5630-cyber
-  - 🇯🇵 日本 (Japan) 104 - mqgg5630-cyber
-  - 🇯🇵 日本 (Japan) 105 - mqgg5630-cyber
-  - 🇯🇵 日本 (Japan) 106 - mqgg5630-cyber
-  - 🇯🇵 日本 (Japan) 107 - mqgg5630-cyber
-  - 🇯🇵 日本 (Japan) 108 - mqgg5630-cyber
-  - 🇯🇵 日本 (Japan) 109 - mqgg5630-cyber
-  - 🇯🇵 日本 (Japan) 110 - mqgg5630-cyber
-  - 🇯🇵 日本 (Japan) 111 - mqgg5630-cyber
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -1494,21 +1191,5 @@ proxy-groups:
   - 🇯🇵 日本 (Japan) 93 - mqgg5630-cyber
   - 🇯🇵 日本 (Japan) 94 - mqgg5630-cyber
   - 🇯🇵 日本 (Japan) 95 - mqgg5630-cyber
-  - 🇯🇵 日本 (Japan) 96 - mqgg5630-cyber
-  - 🇯🇵 日本 (Japan) 97 - mqgg5630-cyber
-  - 🇯🇵 日本 (Japan) 98 - mqgg5630-cyber
-  - 🇯🇵 日本 (Japan) 99 - mqgg5630-cyber
-  - 🇯🇵 日本 (Japan) 100 - mqgg5630-cyber
-  - 🇯🇵 日本 (Japan) 101 - mqgg5630-cyber
-  - 🇯🇵 日本 (Japan) 102 - mqgg5630-cyber
-  - 🇯🇵 日本 (Japan) 103 - mqgg5630-cyber
-  - 🇯🇵 日本 (Japan) 104 - mqgg5630-cyber
-  - 🇯🇵 日本 (Japan) 105 - mqgg5630-cyber
-  - 🇯🇵 日本 (Japan) 106 - mqgg5630-cyber
-  - 🇯🇵 日本 (Japan) 107 - mqgg5630-cyber
-  - 🇯🇵 日本 (Japan) 108 - mqgg5630-cyber
-  - 🇯🇵 日本 (Japan) 109 - mqgg5630-cyber
-  - 🇯🇵 日本 (Japan) 110 - mqgg5630-cyber
-  - 🇯🇵 日本 (Japan) 111 - mqgg5630-cyber
 rules:
 - MATCH,PROXIES
