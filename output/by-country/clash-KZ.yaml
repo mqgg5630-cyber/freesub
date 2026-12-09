@@ -1,0 +1,54 @@
+port: 7890
+socks-port: 7891
+allow-lan: true
+mode: rule
+log-level: info
+proxies:
+- name: 🇰🇿 KZ 01 - mqgg5630-cyber
+  type: vless
+  server: 196.198.111.222
+  port: 8443
+  uuid: adef9c8a-7d40-45c6-86a5-83aa26990e25
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  flow: xtls-rprx-vision
+  servername: 6b128932-v4.cervantes.org.uk
+- name: 🇰🇿 KZ 02 - mqgg5630-cyber
+  type: vless
+  server: 196.198.111.230
+  port: 8443
+  uuid: adef9c8a-7d40-45c6-86a5-83aa26990e25
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  flow: xtls-rprx-vision
+  servername: 6b128932-v4.cervantes.org.uk
+- name: 🇰🇿 KZ 03 - mqgg5630-cyber
+  type: vless
+  server: 196.198.111.237
+  port: 8443
+  uuid: adef9c8a-7d40-45c6-86a5-83aa26990e25
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  flow: xtls-rprx-vision
+  servername: 6b128932-v4.cervantes.org.uk
+proxy-groups:
+- name: PROXIES
+  type: select
+  proxies:
+  - AUTO
+  - 🇰🇿 KZ 01 - mqgg5630-cyber
+  - 🇰🇿 KZ 02 - mqgg5630-cyber
+  - 🇰🇿 KZ 03 - mqgg5630-cyber
+- name: AUTO
+  type: url-test
+  url: https://www.google.com/generate_204
+  interval: 300
+  proxies:
+  - 🇰🇿 KZ 01 - mqgg5630-cyber
+  - 🇰🇿 KZ 02 - mqgg5630-cyber
+  - 🇰🇿 KZ 03 - mqgg5630-cyber
+rules:
+- MATCH,PROXIES

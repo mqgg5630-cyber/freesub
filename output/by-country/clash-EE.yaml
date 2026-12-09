@@ -6,7 +6,7 @@ log-level: info
 proxies:
 - name: 🇪🇪 EE 01 - mqgg5630-cyber
   type: vless
-  server: 196.198.111.197
+  server: 196.198.111.198
   port: 8443
   uuid: adef9c8a-7d40-45c6-86a5-83aa26990e25
   udp: true
@@ -26,7 +26,7 @@ proxies:
   servername: 6b128932-v4.cervantes.org.uk
 - name: 🇪🇪 EE 03 - mqgg5630-cyber
   type: vless
-  server: 196.198.111.197
+  server: 196.198.111.198
   port: 8443
   uuid: adef9c8a-7d40-45c6-86a5-83aa26990e25
   udp: true
@@ -36,7 +36,7 @@ proxies:
   servername: 6b128932-v4.cervantes.org.uk
 - name: 🇪🇪 EE 04 - mqgg5630-cyber
   type: vless
-  server: 196.198.111.206
+  server: 196.198.111.205
   port: 8443
   uuid: adef9c8a-7d40-45c6-86a5-83aa26990e25
   udp: true
@@ -46,17 +46,7 @@ proxies:
   servername: 6b128932-v4.cervantes.org.uk
 - name: 🇪🇪 EE 05 - mqgg5630-cyber
   type: vless
-  server: 196.198.111.205
-  port: 8443
-  uuid: adef9c8a-7d40-45c6-86a5-83aa26990e25
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  flow: xtls-rprx-vision
-  servername: 6b128932-v4.cervantes.org.uk
-- name: 🇪🇪 EE 06 - mqgg5630-cyber
-  type: vless
-  server: 196.198.111.198
+  server: 196.198.111.197
   port: 8443
   uuid: adef9c8a-7d40-45c6-86a5-83aa26990e25
   udp: true
@@ -74,7 +64,6 @@ proxy-groups:
   - 🇪🇪 EE 03 - mqgg5630-cyber
   - 🇪🇪 EE 04 - mqgg5630-cyber
   - 🇪🇪 EE 05 - mqgg5630-cyber
-  - 🇪🇪 EE 06 - mqgg5630-cyber
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -85,6 +74,5 @@ proxy-groups:
   - 🇪🇪 EE 03 - mqgg5630-cyber
   - 🇪🇪 EE 04 - mqgg5630-cyber
   - 🇪🇪 EE 05 - mqgg5630-cyber
-  - 🇪🇪 EE 06 - mqgg5630-cyber
 rules:
 - MATCH,PROXIES
