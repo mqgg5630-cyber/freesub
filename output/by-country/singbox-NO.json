@@ -8,29 +8,38 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇰🇿 KZ 01 - mqgg5630-cyber"
+        "🇳🇴 NO 01 - mqgg5630-cyber"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇰🇿 KZ 01 - mqgg5630-cyber"
+        "🇳🇴 NO 01 - mqgg5630-cyber"
       ],
       "url": "https://www.google.com/generate_204",
       "interval": "5m"
     },
     {
       "type": "vless",
-      "tag": "🇰🇿 KZ 01 - mqgg5630-cyber",
-      "server": "196.198.111.212",
+      "tag": "🇳🇴 NO 01 - mqgg5630-cyber",
+      "server": "185.181.61.35",
       "server_port": 8443,
-      "uuid": "adef9c8a-7d40-45c6-86a5-83aa26990e25",
+      "uuid": "4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "6b128932-v4.cervantes.org.uk",
-        "insecure": true
+        "server_name": "no1.nfnpx.online",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "edge"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "0umbNTMuKSeaTCDhINV7qSjDVagQtDcXMt1wXoz9TzQ",
+          "short_id": "80658c8c412c90a1"
+        }
       }
     },
     {

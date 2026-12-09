@@ -5,14 +5,48 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇸🇨 SC 01 - mqgg5630-cyber
-  type: trojan
-  server: 156.226.174.41
-  port: 8773
-  password: afb659e0-ffab-471e-b682-696f8c5b3c47
+  type: vless
+  server: 201.4.100.9
+  port: 443
+  uuid: cc84e386-b814-4cc8-bef1-a0732da9a6b3
   udp: true
-  sni: t21.emnode.top
+  tls: true
   skip-cert-verify: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: D2vgGR7KojsxONEWfX5P-zLnM_wNuYx0eeI5s3wjcHA
+    short-id: 29ec2393169cc890
+  servername: betmenvpn.store
+  client-fingerprint: chrome
 - name: 🇸🇨 SC 02 - mqgg5630-cyber
+  type: vless
+  server: 201.4.100.9
+  port: 443
+  uuid: cc84e386-b814-4cc8-bef1-a0732da9a6b3
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: D2vgGR7KojsxONEWfX5P-zLnM_wNuYx0eeI5s3wjcHA
+    short-id: 29ec2393169cc890
+  servername: betmenvpn.store
+  client-fingerprint: firefox
+- name: 🇸🇨 SC 03 - mqgg5630-cyber
+  type: vless
+  server: 154.211.8.227
+  port: 2087
+  uuid: 40af9131-d540-448a-bc56-5bba147a1dc3
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: proxy-34l.pages.dev
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: proxy-34l.pages.dev
+- name: 🇸🇨 SC 04 - mqgg5630-cyber
   type: vless
   server: 45.145.56.45
   port: 443
@@ -21,6 +55,83 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 45.145.56.78
+- name: 🇸🇨 SC 05 - mqgg5630-cyber
+  type: vless
+  server: 45.145.56.45
+  port: 443
+  uuid: c23c9520-ae93-4380-8328-921fd7bedc5f
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 45.145.56.78
+- name: 🇸🇨 SC 06 - mqgg5630-cyber
+  type: vless
+  server: leviko-de0840.shopingggg.ir
+  port: 443
+  uuid: c23c9520-ae93-4380-8328-921fd7bedc5f
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 45.145.56.78
+- name: 🇸🇨 SC 07 - mqgg5630-cyber
+  type: vless
+  server: 45.145.56.45
+  port: 443
+  uuid: c23c9520-ae93-4380-8328-921fd7bedc5f
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 45.145.56.78
+- name: 🇸🇨 SC 08 - mqgg5630-cyber
+  type: vless
+  server: 199.19.77.70
+  port: 443
+  uuid: 55bd4521-3f45-4749-9855-6f37d0140984
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: DvIWL_JHH5bv-kBzbR9S6J64hzTmYDg78FsxklNqJlQ
+    short-id: 495b02e4ce9bacd3
+  servername: da1c91t.es2.hopnode.icu
+  client-fingerprint: firefox
+- name: 🇸🇨 SC 09 - mqgg5630-cyber
+  type: vless
+  server: 154.218.15.250
+  port: 2083
+  uuid: 40af9131-d540-448a-bc56-5bba147a1dc3
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: proxy-1cu.pages.dev
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: proxy-1cu.pages.dev
+- name: 🇸🇨 SC 10 - mqgg5630-cyber
+  type: vless
+  server: 45.145.56.45
+  port: 443
+  uuid: c23c9520-ae93-4380-8328-921fd7bedc5f
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 45.145.56.78
+- name: 🇸🇨 SC 11 - mqgg5630-cyber
+  type: vless
+  server: 196.196.148.85
+  port: 443
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
+    short-id: 361d0dd59c70516f
+  servername: 5d0319t.nl7.h1clayd.click
+  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
@@ -28,6 +139,15 @@ proxy-groups:
   - AUTO
   - 🇸🇨 SC 01 - mqgg5630-cyber
   - 🇸🇨 SC 02 - mqgg5630-cyber
+  - 🇸🇨 SC 03 - mqgg5630-cyber
+  - 🇸🇨 SC 04 - mqgg5630-cyber
+  - 🇸🇨 SC 05 - mqgg5630-cyber
+  - 🇸🇨 SC 06 - mqgg5630-cyber
+  - 🇸🇨 SC 07 - mqgg5630-cyber
+  - 🇸🇨 SC 08 - mqgg5630-cyber
+  - 🇸🇨 SC 09 - mqgg5630-cyber
+  - 🇸🇨 SC 10 - mqgg5630-cyber
+  - 🇸🇨 SC 11 - mqgg5630-cyber
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -35,5 +155,14 @@ proxy-groups:
   proxies:
   - 🇸🇨 SC 01 - mqgg5630-cyber
   - 🇸🇨 SC 02 - mqgg5630-cyber
+  - 🇸🇨 SC 03 - mqgg5630-cyber
+  - 🇸🇨 SC 04 - mqgg5630-cyber
+  - 🇸🇨 SC 05 - mqgg5630-cyber
+  - 🇸🇨 SC 06 - mqgg5630-cyber
+  - 🇸🇨 SC 07 - mqgg5630-cyber
+  - 🇸🇨 SC 08 - mqgg5630-cyber
+  - 🇸🇨 SC 09 - mqgg5630-cyber
+  - 🇸🇨 SC 10 - mqgg5630-cyber
+  - 🇸🇨 SC 11 - mqgg5630-cyber
 rules:
 - MATCH,PROXIES
