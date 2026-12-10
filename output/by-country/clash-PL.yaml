@@ -8,20 +8,11 @@ proxies:
   type: trojan
   server: 151.115.101.137
   port: 443
-  password: B-70cy1QP1N_4kLM9gmHoJH6_9Ab4dmg
+  password: 2wVh7zEyoTHQ6VXyzWq_2spKGsGaXhKh
   udp: true
   sni: static.24ip.me
   skip-cert-verify: true
 - name: 🇵🇱 PL 02 - mqgg5630-cyber
-  type: vless
-  server: 144.31.171.20
-  port: 443
-  uuid: 743064d5-f1d6-4c04-bc2d-280eb047a750
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: pl2.omgcloud.ru
-- name: 🇵🇱 PL 03 - mqgg5630-cyber
   type: vless
   server: 45.92.143.22
   port: 443
@@ -34,15 +25,20 @@ proxies:
     short-id: 1463e3da6fb051f8
   servername: 95e489t.pl17.hopnode.icu
   client-fingerprint: chrome
-- name: 🇵🇱 PL 04 - mqgg5630-cyber
-  type: trojan
-  server: 151.115.101.137
+- name: 🇵🇱 PL 03 - mqgg5630-cyber
+  type: vless
+  server: 84.75.64.244
   port: 443
-  password: h8dhLh-35rDZgGLgWpDQsZXQ1FUR0vHR
+  uuid: ae727302-8491-4887-b1c5-559cf7e348bf
   udp: true
-  sni: static.24ip.me
+  tls: true
   skip-cert-verify: true
-- name: 🇵🇱 PL 05 - mqgg5630-cyber
+  reality-opts:
+    public-key: CXF1K5dmtTlM-8FlEmfwBf8dPAI2LeLiNVSEVbYWID8
+    short-id: 3931b14844ada3ca
+  servername: 619d4dt.pl12.safetunn.shop
+  client-fingerprint: firefox
+- name: 🇵🇱 PL 04 - mqgg5630-cyber
   type: vless
   server: 144.31.171.12
   port: 443
@@ -51,15 +47,37 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: pl2.omgcloud.ru
-- name: 🇵🇱 PL 06 - mqgg5630-cyber
-  type: trojan
-  server: 151.115.101.137
+- name: 🇵🇱 PL 05 - mqgg5630-cyber
+  type: vless
+  server: 82.22.41.62
   port: 443
-  password: B-70cy1QP1N_4kLM9gmHoJH6_9Ab4dmg
+  uuid: 06285b43-b428-4512-9e49-715154406d4a
   udp: true
-  sni: static.24ip.me
+  tls: true
   skip-cert-verify: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: HceWPISvmIXkrF7LdkHgBvnTP2wScV7veWbEpODRTQM
+    short-id: db6c5ea1b87e1f59
+  servername: usher.ttvnw.net
+  client-fingerprint: firefox
+- name: 🇵🇱 PL 06 - mqgg5630-cyber
+  type: vless
+  server: 144.31.171.12
+  port: 443
+  uuid: 9c26c094-b48e-4be7-9c91-f960daace09a
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: pl2.omgcloud.ru
 - name: 🇵🇱 PL 07 - mqgg5630-cyber
+  type: ss
+  server: 16.192.160.83
+  port: 21652
+  cipher: 2022-blake3-aes-256-gcm
+  password: adgmxvCMpQrseAKMNL4jpL46M9go7CjHvvrdVuRy5Fg=:0iv4j7EdPy80EPDNTH1phHEr7nFGA3Ciuw2di1+FURw=
+  udp: true
+- name: 🇵🇱 PL 08 - mqgg5630-cyber
   type: vless
   server: 144.31.171.20
   port: 443
@@ -68,17 +86,16 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: pl2.omgcloud.ru
-- name: 🇵🇱 PL 08 - mqgg5630-cyber
+- name: 🇵🇱 PL 09 - mqgg5630-cyber
   type: vless
-  server: 45.194.66.177
+  server: 144.31.171.20
   port: 443
-  uuid: 352a250d-080b-47b5-b7db-f9f8fa31c551
+  uuid: 743064d5-f1d6-4c04-bc2d-280eb047a750
   udp: true
   tls: true
   skip-cert-verify: true
-  flow: xtls-rprx-vision
-  servername: 31tawwo0.virtual-network.lol
-- name: 🇵🇱 PL 09 - mqgg5630-cyber
+  servername: pl2.omgcloud.ru
+- name: 🇵🇱 PL 10 - mqgg5630-cyber
   type: vless
   server: 144.31.171.20
   port: 443
@@ -101,6 +118,7 @@ proxy-groups:
   - 🇵🇱 PL 07 - mqgg5630-cyber
   - 🇵🇱 PL 08 - mqgg5630-cyber
   - 🇵🇱 PL 09 - mqgg5630-cyber
+  - 🇵🇱 PL 10 - mqgg5630-cyber
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -115,5 +133,6 @@ proxy-groups:
   - 🇵🇱 PL 07 - mqgg5630-cyber
   - 🇵🇱 PL 08 - mqgg5630-cyber
   - 🇵🇱 PL 09 - mqgg5630-cyber
+  - 🇵🇱 PL 10 - mqgg5630-cyber
 rules:
 - MATCH,PROXIES

@@ -9,8 +9,7 @@
       "outbounds": [
         "auto",
         "🇰🇿 KZ 01 - mqgg5630-cyber",
-        "🇰🇿 KZ 02 - mqgg5630-cyber",
-        "🇰🇿 KZ 03 - mqgg5630-cyber"
+        "🇰🇿 KZ 02 - mqgg5630-cyber"
       ]
     },
     {
@@ -18,49 +17,41 @@
       "tag": "auto",
       "outbounds": [
         "🇰🇿 KZ 01 - mqgg5630-cyber",
-        "🇰🇿 KZ 02 - mqgg5630-cyber",
-        "🇰🇿 KZ 03 - mqgg5630-cyber"
+        "🇰🇿 KZ 02 - mqgg5630-cyber"
       ],
       "url": "https://www.google.com/generate_204",
       "interval": "5m"
     },
     {
-      "type": "vless",
+      "type": "vmess",
       "tag": "🇰🇿 KZ 01 - mqgg5630-cyber",
-      "server": "196.198.111.222",
-      "server_port": 8443,
-      "uuid": "adef9c8a-7d40-45c6-86a5-83aa26990e25",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "6b128932-v4.cervantes.org.uk",
-        "insecure": true
+      "server": "38.107.234.57",
+      "server_port": 80,
+      "uuid": "567f4be5-12ab-42e1-b8d9-db6fd1fdd31c",
+      "security": "auto",
+      "alter_id": 0,
+      "transport": {
+        "type": "ws",
+        "path": "/vmess/",
+        "headers": {
+          "Host": "3h-kazakhstan1.09vpn.com"
+        }
       }
     },
     {
-      "type": "vless",
+      "type": "vmess",
       "tag": "🇰🇿 KZ 02 - mqgg5630-cyber",
-      "server": "196.198.111.230",
-      "server_port": 8443,
-      "uuid": "adef9c8a-7d40-45c6-86a5-83aa26990e25",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "6b128932-v4.cervantes.org.uk",
-        "insecure": true
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇰🇿 KZ 03 - mqgg5630-cyber",
-      "server": "196.198.111.237",
-      "server_port": 8443,
-      "uuid": "adef9c8a-7d40-45c6-86a5-83aa26990e25",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "6b128932-v4.cervantes.org.uk",
-        "insecure": true
+      "server": "38.107.234.57",
+      "server_port": 80,
+      "uuid": "567f4be5-12ab-42e1-b8d9-db6fd1fdd31c",
+      "security": "auto",
+      "alter_id": 0,
+      "transport": {
+        "type": "ws",
+        "path": "/vmess/",
+        "headers": {
+          "Host": ""
+        }
       }
     },
     {

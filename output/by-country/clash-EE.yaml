@@ -16,17 +16,21 @@ proxies:
   servername: 6b128932-v4.cervantes.org.uk
 - name: 🇪🇪 EE 02 - mqgg5630-cyber
   type: vless
-  server: 196.198.111.198
-  port: 8443
-  uuid: adef9c8a-7d40-45c6-86a5-83aa26990e25
+  server: 84.75.64.201
+  port: 443
+  uuid: 0c68b325-5c39-4b0d-b528-cdab82fc767e
   udp: true
   tls: true
   skip-cert-verify: true
   flow: xtls-rprx-vision
-  servername: 6b128932-v4.cervantes.org.uk
+  reality-opts:
+    public-key: 8qiB_dtt6ydzp1NL6gz5lv5fhqD3ETXara54NDCUsTU
+    short-id: 83ccdf1a74af46f1
+  servername: 6afe6ft.ee1.hopnode.icu
+  client-fingerprint: firefox
 - name: 🇪🇪 EE 03 - mqgg5630-cyber
   type: vless
-  server: 196.198.111.198
+  server: 196.198.111.197
   port: 8443
   uuid: adef9c8a-7d40-45c6-86a5-83aa26990e25
   udp: true
@@ -36,7 +40,7 @@ proxies:
   servername: 6b128932-v4.cervantes.org.uk
 - name: 🇪🇪 EE 04 - mqgg5630-cyber
   type: vless
-  server: 196.198.111.205
+  server: 196.198.111.198
   port: 8443
   uuid: adef9c8a-7d40-45c6-86a5-83aa26990e25
   udp: true
@@ -46,7 +50,17 @@ proxies:
   servername: 6b128932-v4.cervantes.org.uk
 - name: 🇪🇪 EE 05 - mqgg5630-cyber
   type: vless
-  server: 196.198.111.197
+  server: 196.198.111.198
+  port: 8443
+  uuid: adef9c8a-7d40-45c6-86a5-83aa26990e25
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  flow: xtls-rprx-vision
+  servername: 6b128932-v4.cervantes.org.uk
+- name: 🇪🇪 EE 06 - mqgg5630-cyber
+  type: vless
+  server: 196.198.111.205
   port: 8443
   uuid: adef9c8a-7d40-45c6-86a5-83aa26990e25
   udp: true
@@ -64,6 +78,7 @@ proxy-groups:
   - 🇪🇪 EE 03 - mqgg5630-cyber
   - 🇪🇪 EE 04 - mqgg5630-cyber
   - 🇪🇪 EE 05 - mqgg5630-cyber
+  - 🇪🇪 EE 06 - mqgg5630-cyber
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -74,5 +89,6 @@ proxy-groups:
   - 🇪🇪 EE 03 - mqgg5630-cyber
   - 🇪🇪 EE 04 - mqgg5630-cyber
   - 🇪🇪 EE 05 - mqgg5630-cyber
+  - 🇪🇪 EE 06 - mqgg5630-cyber
 rules:
 - MATCH,PROXIES
