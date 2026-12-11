@@ -4,31 +4,31 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇨🇿 CZ 01 - mqgg5630-cyber
+- name: 🇹🇼 中国台湾 (Taiwan) 01 (家宽) - mqgg5630-cyber
   type: vless
-  server: 95.182.89.112
+  server: 154.9.247.40
   port: 443
-  uuid: 5cc1ab60-c507-4dc8-ab31-83b5c2ee5a92
+  uuid: 3963f2bd-4aea-4461-b8e5-d485c76de9ce
   udp: true
   tls: true
   skip-cert-verify: true
   flow: xtls-rprx-vision
   reality-opts:
-    public-key: kIHkTkaKAznnPmIJvJsyyNmGQTWGC4_PctHYIhOmN24
-    short-id: 29455a3a790acbd0
-  servername: mcus.67resserv67.info
+    public-key: 5m097eI1NG5Dp1moupuIcsLaBKUJt9EQfk_nW0Qn51I
+    short-id: 67e88077ab331caa
+  servername: www.cloudflare.com
   client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇨🇿 CZ 01 - mqgg5630-cyber
+  - 🇹🇼 中国台湾 (Taiwan) 01 (家宽) - mqgg5630-cyber
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
-  - 🇨🇿 CZ 01 - mqgg5630-cyber
+  - 🇹🇼 中国台湾 (Taiwan) 01 (家宽) - mqgg5630-cyber
 rules:
 - MATCH,PROXIES

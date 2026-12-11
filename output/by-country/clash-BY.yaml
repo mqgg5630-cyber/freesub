@@ -4,31 +4,31 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇳🇱 荷兰 (Netherlands) 01 (家宽) - mqgg5630-cyber
+- name: 🇧🇾 BY 01 - mqgg5630-cyber
   type: vless
-  server: swi-mws.msemse.ru
+  server: by1.nfnpx.online
   port: 443
-  uuid: 06285b43-b428-4512-9e49-715154406d4a
+  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
   udp: true
   tls: true
   skip-cert-verify: true
   flow: xtls-rprx-vision
   reality-opts:
-    public-key: nwdK4xjPOyzJol-WvLA1IxL9hdXmOJp7W6KOXWY2yyw
-    short-id: eb13cdb2a5bce514
-  servername: swi-mws.msemse.ru
+    public-key: jDJepHUL5sNTG9eiCtsWLZPrkTPDsMZUj_Yguscl0S8
+    short-id: 9169314a19131b2f
+  servername: by1.nfnpx.online
   client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇳🇱 荷兰 (Netherlands) 01 (家宽) - mqgg5630-cyber
+  - 🇧🇾 BY 01 - mqgg5630-cyber
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
-  - 🇳🇱 荷兰 (Netherlands) 01 (家宽) - mqgg5630-cyber
+  - 🇧🇾 BY 01 - mqgg5630-cyber
 rules:
 - MATCH,PROXIES

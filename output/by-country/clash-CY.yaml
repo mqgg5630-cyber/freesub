@@ -1,0 +1,98 @@
+port: 7890
+socks-port: 7891
+allow-lan: true
+mode: rule
+log-level: info
+proxies:
+- name: 🇨🇾 CY 01 - mqgg5630-cyber
+  type: vless
+  server: 185.177.73.146
+  port: 443
+  uuid: d5e99617-9ced-4ce6-b245-b29fbde535da
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: 1lERL4boE60Mi0KCBiv-awcVb46_n_n1ksO7wSZhPGg
+    short-id: 288eaa92
+  servername: www.apple.com
+  client-fingerprint: firefox
+- name: 🇨🇾 CY 02 - mqgg5630-cyber
+  type: vless
+  server: 185.177.73.146
+  port: 443
+  uuid: d5e99617-9ced-4ce6-b245-b29fbde535da
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: 1lERL4boE60Mi0KCBiv-awcVb46_n_n1ksO7wSZhPGg
+    short-id: 288eaa92
+  servername: www.apple.com
+  client-fingerprint: chrome
+- name: 🇨🇾 CY 03 - mqgg5630-cyber
+  type: vless
+  server: 5.253.29.229
+  port: 443
+  uuid: d01b768d-3ff0-48ab-b909-f921fcf22efb
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: rVDF5pgLmqJLIG8ZbUkTsaB28xhlsP92VeCFrMZoMxY
+    short-id: daa59e852a868c82
+  servername: www.samsung.com
+  client-fingerprint: firefox
+- name: 🇨🇾 CY 04 - mqgg5630-cyber
+  type: vless
+  server: 185.177.73.146
+  port: 443
+  uuid: d5e99617-9ced-4ce6-b245-b29fbde535da
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: 1lERL4boE60Mi0KCBiv-awcVb46_n_n1ksO7wSZhPGg
+    short-id: 288eaa92
+  servername: www.apple.com
+  client-fingerprint: chrome
+- name: 🇨🇾 CY 05 - mqgg5630-cyber
+  type: vless
+  server: 132.243.242.246
+  port: 9543
+  uuid: 3d8554fe-5048-49cb-851c-b5f7074dd83b
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc
+    short-id: 123abcdf
+  servername: storage.yandexcloud.net
+  client-fingerprint: firefox
+proxy-groups:
+- name: PROXIES
+  type: select
+  proxies:
+  - AUTO
+  - 🇨🇾 CY 01 - mqgg5630-cyber
+  - 🇨🇾 CY 02 - mqgg5630-cyber
+  - 🇨🇾 CY 03 - mqgg5630-cyber
+  - 🇨🇾 CY 04 - mqgg5630-cyber
+  - 🇨🇾 CY 05 - mqgg5630-cyber
+- name: AUTO
+  type: url-test
+  url: https://www.google.com/generate_204
+  interval: 300
+  proxies:
+  - 🇨🇾 CY 01 - mqgg5630-cyber
+  - 🇨🇾 CY 02 - mqgg5630-cyber
+  - 🇨🇾 CY 03 - mqgg5630-cyber
+  - 🇨🇾 CY 04 - mqgg5630-cyber
+  - 🇨🇾 CY 05 - mqgg5630-cyber
+rules:
+- MATCH,PROXIES

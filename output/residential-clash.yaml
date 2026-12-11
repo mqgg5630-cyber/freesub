@@ -4,29 +4,7 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇳🇱 荷兰 (Netherlands) 01 (家宽) - mqgg5630-cyber
-  type: vless
-  server: swi-mws.msemse.ru
-  port: 443
-  uuid: 06285b43-b428-4512-9e49-715154406d4a
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: nwdK4xjPOyzJol-WvLA1IxL9hdXmOJp7W6KOXWY2yyw
-    short-id: eb13cdb2a5bce514
-  servername: swi-mws.msemse.ru
-  client-fingerprint: firefox
-- name: 🇰🇷 韩国 (South Korea) 02 (家宽) - mqgg5630-cyber
-  type: trojan
-  server: ddrr2.tube-cat.com
-  port: 25476
-  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
-  udp: true
-  sni: r.KR3.cat.bilibili.com
-  skip-cert-verify: true
-- name: 🇺🇸 美国 (United States) 03 (家宽) - mqgg5630-cyber
+- name: 🇺🇸 美国 (United States) 01 (家宽) - mqgg5630-cyber
   type: vless
   server: 2.27.243.120
   port: 443
@@ -35,21 +13,33 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: germanyhetz.onlineblog.ir
+- name: 🇹🇼 中国台湾 (Taiwan) 02 (家宽) - mqgg5630-cyber
+  type: vless
+  server: 154.9.247.40
+  port: 443
+  uuid: 3963f2bd-4aea-4461-b8e5-d485c76de9ce
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: 5m097eI1NG5Dp1moupuIcsLaBKUJt9EQfk_nW0Qn51I
+    short-id: 67e88077ab331caa
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇳🇱 荷兰 (Netherlands) 01 (家宽) - mqgg5630-cyber
-  - 🇰🇷 韩国 (South Korea) 02 (家宽) - mqgg5630-cyber
-  - 🇺🇸 美国 (United States) 03 (家宽) - mqgg5630-cyber
+  - 🇺🇸 美国 (United States) 01 (家宽) - mqgg5630-cyber
+  - 🇹🇼 中国台湾 (Taiwan) 02 (家宽) - mqgg5630-cyber
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
-  - 🇳🇱 荷兰 (Netherlands) 01 (家宽) - mqgg5630-cyber
-  - 🇰🇷 韩国 (South Korea) 02 (家宽) - mqgg5630-cyber
-  - 🇺🇸 美国 (United States) 03 (家宽) - mqgg5630-cyber
+  - 🇺🇸 美国 (United States) 01 (家宽) - mqgg5630-cyber
+  - 🇹🇼 中国台湾 (Taiwan) 02 (家宽) - mqgg5630-cyber
 rules:
 - MATCH,PROXIES
