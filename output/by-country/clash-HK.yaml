@@ -5,28 +5,6 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇭🇰 中国香港 (Hong Kong) 01 - mqgg5630-cyber
-  type: trojan
-  server: peaceful-lamprey.otter826.click
-  port: 443
-  password: UX82473651
-  udp: true
-  sni: peaceful-lamprey.otter826.click
-  skip-cert-verify: true
-- name: 🇭🇰 中国香港 (Hong Kong) 02 - mqgg5630-cyber
-  type: vless
-  server: 8.217.1.203
-  port: 8443
-  uuid: 8b17beac-b143-447d-aa68-14cbb121a602
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: 74P0QFvaK6B13rHsxR_t0lqRlg4YLuORD4VaHr5Jd38
-    short-id: 0bf55f64
-  servername: www.apple.com
-  client-fingerprint: random
-- name: 🇭🇰 中国香港 (Hong Kong) 03 - mqgg5630-cyber
   type: vmess
   server: 156.245.232.239
   port: 35043
@@ -40,24 +18,65 @@ proxies:
   ws-opts:
     path: ''
     headers:
-      Host: ''
+      Host: www.pubgmobile.com
+- name: 🇭🇰 中国香港 (Hong Kong) 02 - mqgg5630-cyber
+  type: trojan
+  server: 185.14.47.138
+  port: 443
+  password: UX82473651
+  udp: true
+  sni: peaceful-lamprey.otter826.click
+  skip-cert-verify: true
+- name: 🇭🇰 中国香港 (Hong Kong) 03 - mqgg5630-cyber
+  type: trojan
+  server: 185.14.47.138
+  port: 443
+  password: UX82473651
+  udp: true
+  sni: peaceful-lamprey.otter826.click
+  skip-cert-verify: true
 - name: 🇭🇰 中国香港 (Hong Kong) 04 - mqgg5630-cyber
-  type: trojan
-  server: 91.199.84.180
-  port: 443
-  password: UX82473651
+  type: ss
+  server: 47.242.116.137
+  port: 10612
+  cipher: aes-256-gcm
+  password: DdJqjGAQ8QZzgSOn4rU/KG3zsNm+SVrDE3wMWxVlHt8=
   udp: true
-  sni: still-goose.otter826.click
-  skip-cert-verify: true
 - name: 🇭🇰 中国香港 (Hong Kong) 05 - mqgg5630-cyber
-  type: trojan
-  server: still-goose.otter826.click
-  port: 443
-  password: UX82473651
+  type: ss
+  server: 47.242.116.137
+  port: 10612
+  cipher: aes-256-gcm
+  password: DdJqjGAQ8QZzgSOn4rU/KG3zsNm+SVrDE3wMWxVlHt8=
   udp: true
-  sni: still-goose.otter826.click
-  skip-cert-verify: true
 - name: 🇭🇰 中国香港 (Hong Kong) 06 - mqgg5630-cyber
+  type: vless
+  server: 8.217.1.203
+  port: 8443
+  uuid: 8b17beac-b143-447d-aa68-14cbb121a602
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: 74P0QFvaK6B13rHsxR_t0lqRlg4YLuORD4VaHr5Jd38
+    short-id: 0bf55f64
+  servername: www.apple.com
+  client-fingerprint: firefox
+- name: 🇭🇰 中国香港 (Hong Kong) 07 - mqgg5630-cyber
+  type: vless
+  server: hk01.nube.mirrorspeed.com
+  port: 443
+  uuid: bc4f0c67-f53b-579f-b555-43fdcc192f00
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: Oq1HPX278bBu6j5AQIcWnz8HH5K1Nb4xievD9pauGzI
+    short-id: 644b6810b537edec
+  servername: hk01.nube.mirrorspeed.com
+  client-fingerprint: chrome
+- name: 🇭🇰 中国香港 (Hong Kong) 08 - mqgg5630-cyber
   type: vless
   server: 156.226.168.221
   port: 35193
@@ -71,21 +90,7 @@ proxies:
     short-id: e8daed2d
   servername: www.apple.com
   client-fingerprint: chrome
-- name: 🇭🇰 中国香港 (Hong Kong) 07 - mqgg5630-cyber
-  type: vless
-  server: 8.217.1.203
-  port: 8443
-  uuid: 8b17beac-b143-447d-aa68-14cbb121a602
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: 74P0QFvaK6B13rHsxR_t0lqRlg4YLuORD4VaHr5Jd38
-    short-id: 0bf55f64
-  servername: www.apple.com
-  client-fingerprint: firefox
-- name: 🇭🇰 中国香港 (Hong Kong) 08 - mqgg5630-cyber
+- name: 🇭🇰 中国香港 (Hong Kong) 09 - mqgg5630-cyber
   type: vmess
   server: 156.245.232.239
   port: 35043
@@ -100,158 +105,14 @@ proxies:
     path: ''
     headers:
       Host: ''
-- name: 🇭🇰 中国香港 (Hong Kong) 09 - mqgg5630-cyber
-  type: trojan
-  server: still-goose.otter826.click
-  port: 443
-  password: UX82473651
-  udp: true
-  sni: still-goose.otter826.click
-  skip-cert-verify: true
 - name: 🇭🇰 中国香港 (Hong Kong) 10 - mqgg5630-cyber
   type: trojan
-  server: peaceful-lamprey.otter826.click
+  server: 185.14.47.138
   port: 443
   password: UX82473651
   udp: true
   sni: peaceful-lamprey.otter826.click
   skip-cert-verify: true
-- name: 🇭🇰 中国香港 (Hong Kong) 11 - mqgg5630-cyber
-  type: trojan
-  server: dear-cockatoo.otter826.click
-  port: 443
-  password: UX82473651
-  udp: true
-  sni: dear-cockatoo.otter826.click
-  skip-cert-verify: true
-- name: 🇭🇰 中国香港 (Hong Kong) 12 - mqgg5630-cyber
-  type: trojan
-  server: still-goose.otter826.click
-  port: 443
-  password: UX82473651
-  udp: true
-  sni: still-goose.otter826.click
-  skip-cert-verify: true
-- name: 🇭🇰 中国香港 (Hong Kong) 13 - mqgg5630-cyber
-  type: vless
-  server: 8.210.92.38
-  port: 443
-  uuid: 4fc9dc3d-0d57-49e7-9bc0-e323165241bf
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: vhu6gifBQ8-hRzW1gqKFkEXDlQbf6Ex8kKj1FcxhmzA
-    short-id: d78318845237d9a9
-  servername: www.ebay.com
-  client-fingerprint: firefox
-- name: 🇭🇰 中国香港 (Hong Kong) 14 - mqgg5630-cyber
-  type: vless
-  server: 156.226.168.221
-  port: 35193
-  uuid: 35cbae61-ee10-4cb9-abb8-4950b35e9851
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: d_pn_DMaIxhCkNh80h0Mc7nP94hrlN--I8liOIREDxE
-    short-id: e8daed2d
-  servername: www.apple.com
-  client-fingerprint: firefox
-- name: 🇭🇰 中国香港 (Hong Kong) 15 - mqgg5630-cyber
-  type: vmess
-  server: 156.245.232.239
-  port: 35043
-  uuid: b15e481d-17e4-41a8-84c2-23d4f0514d9a
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: ''
-    headers:
-      Host: ''
-- name: 🇭🇰 中国香港 (Hong Kong) 16 - mqgg5630-cyber
-  type: trojan
-  server: peaceful-lamprey.otter826.click
-  port: 443
-  password: UX82473651
-  udp: true
-  sni: peaceful-lamprey.otter826.click
-  skip-cert-verify: true
-- name: 🇭🇰 中国香港 (Hong Kong) 17 - mqgg5630-cyber
-  type: vmess
-  server: 156.245.232.239
-  port: 35043
-  uuid: b15e481d-17e4-41a8-84c2-23d4f0514d9a
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: ''
-    headers:
-      Host: ''
-- name: 🇭🇰 中国香港 (Hong Kong) 18 - mqgg5630-cyber
-  type: vmess
-  server: 156.245.232.239
-  port: 35043
-  uuid: b15e481d-17e4-41a8-84c2-23d4f0514d9a
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: ''
-    headers:
-      Host: ''
-- name: 🇭🇰 中国香港 (Hong Kong) 19 - mqgg5630-cyber
-  type: trojan
-  server: dear-cockatoo.otter826.click
-  port: 443
-  password: UX82473651
-  udp: true
-  sni: dear-cockatoo.otter826.click
-  skip-cert-verify: true
-- name: 🇭🇰 中国香港 (Hong Kong) 20 - mqgg5630-cyber
-  type: trojan
-  server: peaceful-lamprey.otter826.click
-  port: 443
-  password: UX82473651
-  udp: true
-  sni: peaceful-lamprey.otter826.click
-  skip-cert-verify: true
-- name: 🇭🇰 中国香港 (Hong Kong) 21 - mqgg5630-cyber
-  type: vless
-  server: 8.217.1.203
-  port: 8443
-  uuid: 8b17beac-b143-447d-aa68-14cbb121a602
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: 74P0QFvaK6B13rHsxR_t0lqRlg4YLuORD4VaHr5Jd38
-    short-id: 0bf55f64
-  servername: www.apple.com
-  client-fingerprint: firefox
-- name: 🇭🇰 中国香港 (Hong Kong) 22 - mqgg5630-cyber
-  type: vless
-  server: 91.199.84.134
-  port: 443
-  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: speedtest.net
 proxy-groups:
 - name: PROXIES
   type: select
@@ -267,18 +128,6 @@ proxy-groups:
   - 🇭🇰 中国香港 (Hong Kong) 08 - mqgg5630-cyber
   - 🇭🇰 中国香港 (Hong Kong) 09 - mqgg5630-cyber
   - 🇭🇰 中国香港 (Hong Kong) 10 - mqgg5630-cyber
-  - 🇭🇰 中国香港 (Hong Kong) 11 - mqgg5630-cyber
-  - 🇭🇰 中国香港 (Hong Kong) 12 - mqgg5630-cyber
-  - 🇭🇰 中国香港 (Hong Kong) 13 - mqgg5630-cyber
-  - 🇭🇰 中国香港 (Hong Kong) 14 - mqgg5630-cyber
-  - 🇭🇰 中国香港 (Hong Kong) 15 - mqgg5630-cyber
-  - 🇭🇰 中国香港 (Hong Kong) 16 - mqgg5630-cyber
-  - 🇭🇰 中国香港 (Hong Kong) 17 - mqgg5630-cyber
-  - 🇭🇰 中国香港 (Hong Kong) 18 - mqgg5630-cyber
-  - 🇭🇰 中国香港 (Hong Kong) 19 - mqgg5630-cyber
-  - 🇭🇰 中国香港 (Hong Kong) 20 - mqgg5630-cyber
-  - 🇭🇰 中国香港 (Hong Kong) 21 - mqgg5630-cyber
-  - 🇭🇰 中国香港 (Hong Kong) 22 - mqgg5630-cyber
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -294,17 +143,5 @@ proxy-groups:
   - 🇭🇰 中国香港 (Hong Kong) 08 - mqgg5630-cyber
   - 🇭🇰 中国香港 (Hong Kong) 09 - mqgg5630-cyber
   - 🇭🇰 中国香港 (Hong Kong) 10 - mqgg5630-cyber
-  - 🇭🇰 中国香港 (Hong Kong) 11 - mqgg5630-cyber
-  - 🇭🇰 中国香港 (Hong Kong) 12 - mqgg5630-cyber
-  - 🇭🇰 中国香港 (Hong Kong) 13 - mqgg5630-cyber
-  - 🇭🇰 中国香港 (Hong Kong) 14 - mqgg5630-cyber
-  - 🇭🇰 中国香港 (Hong Kong) 15 - mqgg5630-cyber
-  - 🇭🇰 中国香港 (Hong Kong) 16 - mqgg5630-cyber
-  - 🇭🇰 中国香港 (Hong Kong) 17 - mqgg5630-cyber
-  - 🇭🇰 中国香港 (Hong Kong) 18 - mqgg5630-cyber
-  - 🇭🇰 中国香港 (Hong Kong) 19 - mqgg5630-cyber
-  - 🇭🇰 中国香港 (Hong Kong) 20 - mqgg5630-cyber
-  - 🇭🇰 中国香港 (Hong Kong) 21 - mqgg5630-cyber
-  - 🇭🇰 中国香港 (Hong Kong) 22 - mqgg5630-cyber
 rules:
 - MATCH,PROXIES

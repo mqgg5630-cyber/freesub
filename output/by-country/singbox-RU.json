@@ -8,21 +8,78 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇷🇺 俄罗斯 (Russia) 01 - mqgg5630-cyber"
+        "🇷🇺 俄罗斯 (Russia) 01 - mqgg5630-cyber",
+        "🇷🇺 俄罗斯 (Russia) 02 - mqgg5630-cyber",
+        "🇷🇺 俄罗斯 (Russia) 03 - mqgg5630-cyber",
+        "🇷🇺 俄罗斯 (Russia) 04 - mqgg5630-cyber",
+        "🇷🇺 俄罗斯 (Russia) 05 - mqgg5630-cyber"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇷🇺 俄罗斯 (Russia) 01 - mqgg5630-cyber"
+        "🇷🇺 俄罗斯 (Russia) 01 - mqgg5630-cyber",
+        "🇷🇺 俄罗斯 (Russia) 02 - mqgg5630-cyber",
+        "🇷🇺 俄罗斯 (Russia) 03 - mqgg5630-cyber",
+        "🇷🇺 俄罗斯 (Russia) 04 - mqgg5630-cyber",
+        "🇷🇺 俄罗斯 (Russia) 05 - mqgg5630-cyber"
       ],
       "url": "https://www.google.com/generate_204",
       "interval": "5m"
     },
     {
-      "type": "vless",
+      "type": "shadowsocks",
       "tag": "🇷🇺 俄罗斯 (Russia) 01 - mqgg5630-cyber",
+      "server": "130.49.189.158",
+      "server_port": 43558,
+      "method": "chacha20-ietf-poly1305",
+      "password": "0SxLXFtomY9ypO4o8rrNWEpNSZEFzsMnfhBETUd3oOw="
+    },
+    {
+      "type": "vless",
+      "tag": "🇷🇺 俄罗斯 (Russia) 02 - mqgg5630-cyber",
+      "server": "109.248.59.57",
+      "server_port": 9444,
+      "uuid": "7ac9ebfc-2c32-4087-ab11-8728d2b004f9",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.samsung.com",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "safari"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "htINA4Zb6S3P27PI8IJDwIm9FvB9ooasZY7sKLFdmRY",
+          "short_id": "4d5a8177213c0979"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇷🇺 俄罗斯 (Russia) 03 - mqgg5630-cyber",
+      "server": "46.243.234.230",
+      "server_port": 2053,
+      "uuid": "ecf8ecaa-2a11-43ac-93fb-8b02a11f4668",
+      "tls": {
+        "enabled": true,
+        "server_name": "burstwe.net",
+        "insecure": true
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/api/v2/events",
+        "headers": {
+          "Host": "burstwe.net"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇷🇺 俄罗斯 (Russia) 04 - mqgg5630-cyber",
       "server": "185.178.208.167",
       "server_port": 443,
       "uuid": "22d00afb-5cfd-0001-b0f1-f5905bd9b6af",
@@ -38,6 +95,14 @@
           "Host": "fade.api.14887277.xyz"
         }
       }
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇷🇺 俄罗斯 (Russia) 05 - mqgg5630-cyber",
+      "server": "130.49.189.158",
+      "server_port": 43558,
+      "method": "chacha20-ietf-poly1305",
+      "password": "yZiPrr484OdSYcivDUv+UIygwvyW+HQYytKsIgTw9tU="
     },
     {
       "type": "direct",

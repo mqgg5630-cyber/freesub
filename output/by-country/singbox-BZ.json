@@ -8,31 +8,34 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇨🇱 CL 01 - mqgg5630-cyber"
+        "🇧🇿 BZ 01 - mqgg5630-cyber"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇨🇱 CL 01 - mqgg5630-cyber"
+        "🇧🇿 BZ 01 - mqgg5630-cyber"
       ],
       "url": "https://www.google.com/generate_204",
       "interval": "5m"
     },
     {
-      "type": "vmess",
-      "tag": "🇨🇱 CL 01 - mqgg5630-cyber",
-      "server": "170.239.86.176",
-      "server_port": 40708,
-      "uuid": "53005ac8-eed1-4e32-8183-7152e099877a",
-      "security": "auto",
-      "alter_id": 0,
+      "type": "vless",
+      "tag": "🇧🇿 BZ 01 - mqgg5630-cyber",
+      "server": "45.135.235.255",
+      "server_port": 443,
+      "uuid": "a3942a63-819f-4a68-bbbd-ffccedb0abd9",
+      "tls": {
+        "enabled": true,
+        "server_name": "worker3.wimat94374.workers.dev",
+        "insecure": true
+      },
       "transport": {
         "type": "ws",
-        "path": "/arki",
+        "path": "/NxEvrDKOG7eWhZ20?ed=2560",
         "headers": {
-          "Host": ""
+          "Host": "worker3.wimat94374.workers.dev"
         }
       }
     },
