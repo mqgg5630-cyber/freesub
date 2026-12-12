@@ -13,17 +13,67 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: germanyhetz.onlineblog.ir
+- name: 🇭🇰 中国香港 (Hong Kong) 02 (家宽) - mqgg5630-cyber
+  type: trojan
+  server: f01.fzvip1.com
+  port: 27100
+  password: 13ad57a3-0db2-417d-9da3-85c6842c2534
+  udp: true
+  sni: www.biliimg.com
+  skip-cert-verify: true
+- name: 🇰🇷 韩国 (South Korea) 03 (家宽) - mqgg5630-cyber
+  type: trojan
+  server: f01.fzvip1.com
+  port: 27190
+  password: 13ad57a3-0db2-417d-9da3-85c6842c2534
+  udp: true
+  sni: www.biliimg.com
+  skip-cert-verify: true
+- name: 🇭🇰 中国香港 (Hong Kong) 04 (家宽) - mqgg5630-cyber
+  type: trojan
+  server: f01.fzvip1.com
+  port: 27110
+  password: 13ad57a3-0db2-417d-9da3-85c6842c2534
+  udp: true
+  sni: www.biliimg.com
+  skip-cert-verify: true
+- name: 🇵🇭 PH 05 (家宽) - mqgg5630-cyber
+  type: trojan
+  server: f01.fzvip1.com
+  port: 27305
+  password: 13ad57a3-0db2-417d-9da3-85c6842c2534
+  udp: true
+  sni: www.biliimg.com
+  skip-cert-verify: true
+- name: 🇨🇦 加拿大 (Canada) 06 (家宽) - mqgg5630-cyber
+  type: trojan
+  server: f01.fzvip1.com
+  port: 27300
+  password: 13ad57a3-0db2-417d-9da3-85c6842c2534
+  udp: true
+  sni: www.biliimg.com
+  skip-cert-verify: true
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇺🇸 美国 (United States) 01 (家宽) - mqgg5630-cyber
+  - 🇭🇰 中国香港 (Hong Kong) 02 (家宽) - mqgg5630-cyber
+  - 🇰🇷 韩国 (South Korea) 03 (家宽) - mqgg5630-cyber
+  - 🇭🇰 中国香港 (Hong Kong) 04 (家宽) - mqgg5630-cyber
+  - 🇵🇭 PH 05 (家宽) - mqgg5630-cyber
+  - 🇨🇦 加拿大 (Canada) 06 (家宽) - mqgg5630-cyber
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
   - 🇺🇸 美国 (United States) 01 (家宽) - mqgg5630-cyber
+  - 🇭🇰 中国香港 (Hong Kong) 02 (家宽) - mqgg5630-cyber
+  - 🇰🇷 韩国 (South Korea) 03 (家宽) - mqgg5630-cyber
+  - 🇭🇰 中国香港 (Hong Kong) 04 (家宽) - mqgg5630-cyber
+  - 🇵🇭 PH 05 (家宽) - mqgg5630-cyber
+  - 🇨🇦 加拿大 (Canada) 06 (家宽) - mqgg5630-cyber
 rules:
 - MATCH,PROXIES

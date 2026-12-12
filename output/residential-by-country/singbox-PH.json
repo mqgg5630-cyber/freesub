@@ -8,25 +8,29 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇷🇴 RO 01 - mqgg5630-cyber"
+        "🇵🇭 PH 01 (家宽) - mqgg5630-cyber"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇷🇴 RO 01 - mqgg5630-cyber"
+        "🇵🇭 PH 01 (家宽) - mqgg5630-cyber"
       ],
       "url": "https://www.google.com/generate_204",
       "interval": "5m"
     },
     {
-      "type": "shadowsocks",
-      "tag": "🇷🇴 RO 01 - mqgg5630-cyber",
-      "server": "82.152.132.211",
-      "server_port": 8044,
-      "method": "chacha20-ietf-poly1305",
-      "password": "iRQmIkswFo5Mf1IcqDHeL3gyB0ZYL49f"
+      "type": "trojan",
+      "tag": "🇵🇭 PH 01 (家宽) - mqgg5630-cyber",
+      "server": "f01.fzvip1.com",
+      "server_port": 27305,
+      "password": "13ad57a3-0db2-417d-9da3-85c6842c2534",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.biliimg.com",
+        "insecure": true
+      }
     },
     {
       "type": "direct",

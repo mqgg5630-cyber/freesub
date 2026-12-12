@@ -6,21 +6,51 @@ log-level: info
 proxies:
 - name: 🇫🇮 FI 01 - mqgg5630-cyber
   type: vless
-  server: fin6.starmy.store
+  server: 77.83.247.149
   port: 443
-  uuid: 2c503dae-01ce-48f3-9cca-2bfd360d0e5a
+  uuid: 22ddd10f-c3c9-5f31-a315-1b8928b4a38c
   udp: true
   tls: true
   skip-cert-verify: true
   flow: xtls-rprx-vision
   reality-opts:
-    public-key: 2ps91pazzkPu0OEsaBfxc6HRrYGQyBc3xiSyIWWkDVw
-    short-id: a1de153fb7a7709c
-  servername: fin6.starmy.store
-  client-fingerprint: edge
+    public-key: RBmcBDC4gj5zS6ow-9FruHxjNWY1oGDymnROUusT_AA
+    short-id: 1b430b2d
+  servername: www.cloudflare.com
+  client-fingerprint: firefox
 - name: 🇫🇮 FI 02 - mqgg5630-cyber
   type: vless
-  server: leviko-fi6572.shopingggg.ir
+  server: 143.246.200.115
+  port: 443
+  uuid: cb04595a-ca2d-4414-a137-70c8d001c87a
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  flow: xtls-rprx-vision
+  servername: fi3.yndx-game.com
+- name: 🇫🇮 FI 03 - mqgg5630-cyber
+  type: vless
+  server: fi3.yndx-game.com
+  port: 443
+  uuid: cb04595a-ca2d-4414-a137-70c8d001c87a
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  flow: xtls-rprx-vision
+  servername: fi3.yndx-game.com
+- name: 🇫🇮 FI 04 - mqgg5630-cyber
+  type: vless
+  server: fi3.yndx-game.com
+  port: 443
+  uuid: cb04595a-ca2d-4414-a137-70c8d001c87a
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  flow: xtls-rprx-vision
+  servername: fi3.yndx-game.com
+- name: 🇫🇮 FI 05 - mqgg5630-cyber
+  type: vless
+  server: 45.15.165.61
   port: 443
   uuid: fab71197-5598-4a76-bbae-2fa987aee399
   udp: true
@@ -32,7 +62,7 @@ proxies:
     short-id: 2d68a3ea032368b8
   servername: fi.nepulsed.org
   client-fingerprint: firefox
-- name: 🇫🇮 FI 03 - mqgg5630-cyber
+- name: 🇫🇮 FI 06 - mqgg5630-cyber
   type: vless
   server: 77.83.247.149
   port: 443
@@ -46,33 +76,19 @@ proxies:
     short-id: 1b430b2d
   servername: www.cloudflare.com
   client-fingerprint: chrome
-- name: 🇫🇮 FI 04 - mqgg5630-cyber
+- name: 🇫🇮 FI 07 - mqgg5630-cyber
   type: vless
-  server: 77.83.247.149
+  server: 45.15.165.61
   port: 443
-  uuid: 22ddd10f-c3c9-5f31-a315-1b8928b4a38c
+  uuid: fab71197-5598-4a76-bbae-2fa987aee399
   udp: true
   tls: true
   skip-cert-verify: true
   flow: xtls-rprx-vision
   reality-opts:
-    public-key: RBmcBDC4gj5zS6ow-9FruHxjNWY1oGDymnROUusT_AA
-    short-id: 1b430b2d
-  servername: www.cloudflare.com
-  client-fingerprint: chrome
-- name: 🇫🇮 FI 05 - mqgg5630-cyber
-  type: vless
-  server: 77.83.247.149
-  port: 443
-  uuid: 22ddd10f-c3c9-5f31-a315-1b8928b4a38c
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: RBmcBDC4gj5zS6ow-9FruHxjNWY1oGDymnROUusT_AA
-    short-id: 1b430b2d
-  servername: www.cloudflare.com
+    public-key: vihCsS0IvXMalJr3bUn2f85Y598_IVXfYSV7OFG6Pz0
+    short-id: 2d68a3ea032368b8
+  servername: fi.nepulsed.org
   client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
@@ -84,6 +100,8 @@ proxy-groups:
   - 🇫🇮 FI 03 - mqgg5630-cyber
   - 🇫🇮 FI 04 - mqgg5630-cyber
   - 🇫🇮 FI 05 - mqgg5630-cyber
+  - 🇫🇮 FI 06 - mqgg5630-cyber
+  - 🇫🇮 FI 07 - mqgg5630-cyber
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -94,5 +112,7 @@ proxy-groups:
   - 🇫🇮 FI 03 - mqgg5630-cyber
   - 🇫🇮 FI 04 - mqgg5630-cyber
   - 🇫🇮 FI 05 - mqgg5630-cyber
+  - 🇫🇮 FI 06 - mqgg5630-cyber
+  - 🇫🇮 FI 07 - mqgg5630-cyber
 rules:
 - MATCH,PROXIES
