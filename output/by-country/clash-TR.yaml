@@ -6,7 +6,7 @@ log-level: info
 proxies:
 - name: 🇹🇷 土耳其 (Turkey) 01 - mqgg5630-cyber
   type: vless
-  server: 79.182.72.146
+  server: 188.132.174.106
   port: 443
   uuid: 45e66283-51ea-4184-8104-bef27b73b989
   udp: true
@@ -19,35 +19,19 @@ proxies:
   servername: 6eceedt.tr2.safetunn.shop
   client-fingerprint: firefox
 - name: 🇹🇷 土耳其 (Turkey) 02 - mqgg5630-cyber
-  type: vmess
-  server: 155.103.70.195
-  port: 26779
-  uuid: 82648b5b-b01f-4bee-b9dd-260144fe6be4
-  alterId: 0
-  cipher: auto
+  type: vless
+  server: 144.31.130.96
+  port: 443
+  uuid: 2c503dae-01ce-48f3-9cca-2bfd360d0e5a
   udp: true
-  tls: false
+  tls: true
   skip-cert-verify: true
-- name: 🇹🇷 土耳其 (Turkey) 03 - mqgg5630-cyber
-  type: vmess
-  server: 155.103.70.195
-  port: 26779
-  uuid: 82648b5b-b01f-4bee-b9dd-260144fe6be4
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: 🇹🇷 土耳其 (Turkey) 04 - mqgg5630-cyber
-  type: vmess
-  server: 155.103.70.195
-  port: 26779
-  uuid: 82648b5b-b01f-4bee-b9dd-260144fe6be4
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: dWUKzsWndrLpQtQo70Nm55KblSYTC2GEYWFYGPFn60I
+    short-id: 76fcb5564b425e62
+  servername: tr1.nfnpx.online
+  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
@@ -55,8 +39,6 @@ proxy-groups:
   - AUTO
   - 🇹🇷 土耳其 (Turkey) 01 - mqgg5630-cyber
   - 🇹🇷 土耳其 (Turkey) 02 - mqgg5630-cyber
-  - 🇹🇷 土耳其 (Turkey) 03 - mqgg5630-cyber
-  - 🇹🇷 土耳其 (Turkey) 04 - mqgg5630-cyber
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -64,7 +46,5 @@ proxy-groups:
   proxies:
   - 🇹🇷 土耳其 (Turkey) 01 - mqgg5630-cyber
   - 🇹🇷 土耳其 (Turkey) 02 - mqgg5630-cyber
-  - 🇹🇷 土耳其 (Turkey) 03 - mqgg5630-cyber
-  - 🇹🇷 土耳其 (Turkey) 04 - mqgg5630-cyber
 rules:
 - MATCH,PROXIES

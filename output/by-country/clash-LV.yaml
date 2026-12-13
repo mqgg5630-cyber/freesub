@@ -1,0 +1,114 @@
+port: 7890
+socks-port: 7891
+allow-lan: true
+mode: rule
+log-level: info
+proxies:
+- name: 🇱🇻 LV 01 - mqgg5630-cyber
+  type: vless
+  server: 193.42.127.33
+  port: 443
+  uuid: 7e9a9dd8-6ae1-419d-b5dc-2533a5fb19ff
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: ebtj4RktRyAGr3GQt2OpMHusd58C9R6fjqqsf83rjRc
+    short-id: 4523f6666f8f0588
+  servername: media.leadsyn.space
+  client-fingerprint: firefox
+- name: 🇱🇻 LV 02 - mqgg5630-cyber
+  type: vless
+  server: media.leadsyn.space
+  port: 443
+  uuid: 7e9a9dd8-6ae1-419d-b5dc-2533a5fb19ff
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: ebtj4RktRyAGr3GQt2OpMHusd58C9R6fjqqsf83rjRc
+    short-id: 4523f6666f8f0588
+  servername: media.leadsyn.space
+  client-fingerprint: firefox
+- name: 🇱🇻 LV 03 - mqgg5630-cyber
+  type: vless
+  server: 188.225.73.34
+  port: 443
+  uuid: 7e9a9dd8-6ae1-419d-b5dc-2533a5fb19ff
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: ebtj4RktRyAGr3GQt2OpMHusd58C9R6fjqqsf83rjRc
+    short-id: 7a7d1701b0c6b8f5
+  servername: lit-sport.ru
+  client-fingerprint: firefox
+- name: 🇱🇻 LV 04 - mqgg5630-cyber
+  type: vless
+  server: 193.42.127.33
+  port: 443
+  uuid: 7e9a9dd8-6ae1-419d-b5dc-2533a5fb19ff
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: SZUmb0PTCN-kbPe-OWXlhqWj5u3JHTRsnGIOCevF5Bo
+    short-id: b6e3a73df4979b0c
+  servername: uploads.leadsyn.space
+  client-fingerprint: firefox
+- name: 🇱🇻 LV 05 - mqgg5630-cyber
+  type: vless
+  server: 188.225.45.157
+  port: 443
+  uuid: 7e9a9dd8-6ae1-419d-b5dc-2533a5fb19ff
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: ebtj4RktRyAGr3GQt2OpMHusd58C9R6fjqqsf83rjRc
+    short-id: 7a7d1701b0c6b8f5
+  servername: cummit.ru
+  client-fingerprint: firefox
+- name: 🇱🇻 LV 06 - mqgg5630-cyber
+  type: vless
+  server: 109.73.201.148
+  port: 8443
+  uuid: 7e9a9dd8-6ae1-419d-b5dc-2533a5fb19ff
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: ebtj4RktRyAGr3GQt2OpMHusd58C9R6fjqqsf83rjRc
+    short-id: 7a7d1701b0c6b8f5
+  servername: cocoon-ai.ru
+  client-fingerprint: firefox
+proxy-groups:
+- name: PROXIES
+  type: select
+  proxies:
+  - AUTO
+  - 🇱🇻 LV 01 - mqgg5630-cyber
+  - 🇱🇻 LV 02 - mqgg5630-cyber
+  - 🇱🇻 LV 03 - mqgg5630-cyber
+  - 🇱🇻 LV 04 - mqgg5630-cyber
+  - 🇱🇻 LV 05 - mqgg5630-cyber
+  - 🇱🇻 LV 06 - mqgg5630-cyber
+- name: AUTO
+  type: url-test
+  url: https://www.google.com/generate_204
+  interval: 300
+  proxies:
+  - 🇱🇻 LV 01 - mqgg5630-cyber
+  - 🇱🇻 LV 02 - mqgg5630-cyber
+  - 🇱🇻 LV 03 - mqgg5630-cyber
+  - 🇱🇻 LV 04 - mqgg5630-cyber
+  - 🇱🇻 LV 05 - mqgg5630-cyber
+  - 🇱🇻 LV 06 - mqgg5630-cyber
+rules:
+- MATCH,PROXIES

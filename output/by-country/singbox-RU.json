@@ -1,0 +1,114 @@
+{
+  "log": {
+    "level": "info"
+  },
+  "outbounds": [
+    {
+      "type": "selector",
+      "tag": "select",
+      "outbounds": [
+        "auto",
+        "🇷🇺 俄罗斯 (Russia) 01 - mqgg5630-cyber",
+        "🇷🇺 俄罗斯 (Russia) 02 - mqgg5630-cyber",
+        "🇷🇺 俄罗斯 (Russia) 03 - mqgg5630-cyber",
+        "🇷🇺 俄罗斯 (Russia) 04 - mqgg5630-cyber"
+      ]
+    },
+    {
+      "type": "urltest",
+      "tag": "auto",
+      "outbounds": [
+        "🇷🇺 俄罗斯 (Russia) 01 - mqgg5630-cyber",
+        "🇷🇺 俄罗斯 (Russia) 02 - mqgg5630-cyber",
+        "🇷🇺 俄罗斯 (Russia) 03 - mqgg5630-cyber",
+        "🇷🇺 俄罗斯 (Russia) 04 - mqgg5630-cyber"
+      ],
+      "url": "https://www.google.com/generate_204",
+      "interval": "5m"
+    },
+    {
+      "type": "vless",
+      "tag": "🇷🇺 俄罗斯 (Russia) 01 - mqgg5630-cyber",
+      "server": "ridge79.nookandladle.xyz",
+      "server_port": 443,
+      "uuid": "ac1b4994-a9db-4b34-a5d6-70fcd0591b0a",
+      "tls": {
+        "enabled": true,
+        "server_name": "ridge79.nookandladle.xyz",
+        "insecure": true
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/api/ridge/r79-nl",
+        "headers": {
+          "Host": "ridge79.nookandladle.xyz"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇷🇺 俄罗斯 (Russia) 02 - mqgg5630-cyber",
+      "server": "frame47.northcreek.top",
+      "server_port": 443,
+      "uuid": "ffa07fbb-a027-40ce-a857-a73a1c2ead8b",
+      "tls": {
+        "enabled": true,
+        "server_name": "frame47.northcreek.top",
+        "insecure": true
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/api/frame/f47-nl",
+        "headers": {
+          "Host": "frame47.northcreek.top"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇷🇺 俄罗斯 (Russia) 03 - mqgg5630-cyber",
+      "server": "168.113.137.79",
+      "server_port": 443,
+      "uuid": "ac1b4994-a9db-4b34-a5d6-70fcd0591b0a",
+      "tls": {
+        "enabled": true,
+        "server_name": "ridge79.nookandladle.xyz",
+        "insecure": true
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/api/ridge/r79-nl",
+        "headers": {
+          "Host": "168.113.137.79"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇷🇺 俄罗斯 (Russia) 04 - mqgg5630-cyber",
+      "server": "journal14.pocketfern.top",
+      "server_port": 443,
+      "uuid": "7f7246a7-10f6-443e-8d2b-91a84403d257",
+      "tls": {
+        "enabled": true,
+        "server_name": "journal14.pocketfern.top",
+        "insecure": true
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/api/editions/j14-de",
+        "headers": {
+          "Host": "journal14.pocketfern.top"
+        }
+      }
+    },
+    {
+      "type": "direct",
+      "tag": "direct"
+    },
+    {
+      "type": "block",
+      "tag": "block"
+    }
+  ]
+}
