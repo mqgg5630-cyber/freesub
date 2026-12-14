@@ -17,17 +17,29 @@ proxies:
     short-id: 0b7a02ad3ef5b4e3
   servername: bdc5a0t.lt4.h1clayd.click
   client-fingerprint: firefox
+- name: 🇱🇹 LT 02 - mqgg5630-cyber
+  type: vless
+  server: 88.216.127.89
+  port: 443
+  uuid: 72bbc413-5e5a-4ccc-900e-6be220b0de03
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  flow: xtls-rprx-vision
+  servername: app.streamru19.net
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇱🇹 LT 01 - mqgg5630-cyber
+  - 🇱🇹 LT 02 - mqgg5630-cyber
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
   - 🇱🇹 LT 01 - mqgg5630-cyber
+  - 🇱🇹 LT 02 - mqgg5630-cyber
 rules:
 - MATCH,PROXIES

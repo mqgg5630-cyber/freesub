@@ -5,33 +5,13 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇫🇮 FI 01 - mqgg5630-cyber
-  type: vless
-  server: 95.216.27.15
-  port: 2054
-  uuid: 68015e8f-7a89-458d-88e0-fb31d607c3e0
+  type: ss
+  server: 213.176.92.148
+  port: 40647
+  cipher: aes-256-gcm
+  password: DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: Tkkg6_NdththGNMt1e0fPoXL7Fp4N2EvZQST4yarBCM
-    short-id: abc0f18b2c98bc7e
-  servername: www.google.com
-  client-fingerprint: chrome
 - name: 🇫🇮 FI 02 - mqgg5630-cyber
-  type: vless
-  server: 77.83.247.149
-  port: 443
-  uuid: 22ddd10f-c3c9-5f31-a315-1b8928b4a38c
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: RBmcBDC4gj5zS6ow-9FruHxjNWY1oGDymnROUusT_AA
-    short-id: 1b430b2d
-  servername: www.cloudflare.com
-  client-fingerprint: chrome
-- name: 🇫🇮 FI 03 - mqgg5630-cyber
   type: vless
   server: 178.17.53.51
   port: 8443
@@ -45,35 +25,15 @@ proxies:
     short-id: ''
   servername: www.nokia.com
   client-fingerprint: chrome
+- name: 🇫🇮 FI 03 - mqgg5630-cyber
+  type: vless
+  server: 65.109.182.74
+  port: 8585
+  uuid: c57dfe75-f85d-45db-a59a-56ec1563ea84
+  udp: true
+  tls: false
+  skip-cert-verify: true
 - name: 🇫🇮 FI 04 - mqgg5630-cyber
-  type: vless
-  server: 177.202.79.39
-  port: 443
-  uuid: 4bb44798-b7a3-4f82-92ad-8ac811dc7f7e
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: TuehOJjWdODQ0h3rFi7h1MHENl2SeiswlauIQIkNIgg
-    short-id: da4d87fa
-  servername: hshdb.pashalloh.org
-  client-fingerprint: firefox
-- name: 🇫🇮 FI 05 - mqgg5630-cyber
-  type: vless
-  server: 85.192.48.101
-  port: 443
-  uuid: 2c503dae-01ce-139b-9cca-2bfd360d0e5a
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: LsesLwq7kI3X91a5oygEXLOyWQwEDSSHltrCppMWCH4
-    short-id: c47eebaddf019503
-  servername: fin1.nfnpx.online
-  client-fingerprint: firefox
-- name: 🇫🇮 FI 06 - mqgg5630-cyber
   type: vless
   server: 77.83.247.149
   port: 443
@@ -87,41 +47,6 @@ proxies:
     short-id: 1b430b2d
   servername: www.cloudflare.com
   client-fingerprint: firefox
-- name: 🇫🇮 FI 07 - mqgg5630-cyber
-  type: vless
-  server: 177.202.79.39
-  port: 443
-  uuid: 4bb44798-b7a3-4f82-92ad-8ac811dc7f7e
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: TuehOJjWdODQ0h3rFi7h1MHENl2SeiswlauIQIkNIgg
-    short-id: da4d87fa
-  servername: hshdb.pashalloh.org
-  client-fingerprint: firefox
-- name: 🇫🇮 FI 08 - mqgg5630-cyber
-  type: vless
-  server: 85.192.48.101
-  port: 443
-  uuid: 2c503dae-01ce-48f3-9cca-2bfd360d0e5a
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: LsesLwq7kI3X91a5oygEXLOyWQwEDSSHltrCppMWCH4
-    short-id: c47eebaddf019503
-  servername: fin1.nfnpx.online
-  client-fingerprint: firefox
-- name: 🇫🇮 FI 09 - mqgg5630-cyber
-  type: ss
-  server: 213.176.92.148
-  port: 40647
-  cipher: aes-256-gcm
-  password: DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY=
-  udp: true
 proxy-groups:
 - name: PROXIES
   type: select
@@ -131,11 +56,6 @@ proxy-groups:
   - 🇫🇮 FI 02 - mqgg5630-cyber
   - 🇫🇮 FI 03 - mqgg5630-cyber
   - 🇫🇮 FI 04 - mqgg5630-cyber
-  - 🇫🇮 FI 05 - mqgg5630-cyber
-  - 🇫🇮 FI 06 - mqgg5630-cyber
-  - 🇫🇮 FI 07 - mqgg5630-cyber
-  - 🇫🇮 FI 08 - mqgg5630-cyber
-  - 🇫🇮 FI 09 - mqgg5630-cyber
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -145,10 +65,5 @@ proxy-groups:
   - 🇫🇮 FI 02 - mqgg5630-cyber
   - 🇫🇮 FI 03 - mqgg5630-cyber
   - 🇫🇮 FI 04 - mqgg5630-cyber
-  - 🇫🇮 FI 05 - mqgg5630-cyber
-  - 🇫🇮 FI 06 - mqgg5630-cyber
-  - 🇫🇮 FI 07 - mqgg5630-cyber
-  - 🇫🇮 FI 08 - mqgg5630-cyber
-  - 🇫🇮 FI 09 - mqgg5630-cyber
 rules:
 - MATCH,PROXIES
