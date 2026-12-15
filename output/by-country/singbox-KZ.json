@@ -8,14 +8,18 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇰🇿 KZ 01 - mqgg5630-cyber"
+        "🇰🇿 KZ 01 - mqgg5630-cyber",
+        "🇰🇿 KZ 02 - mqgg5630-cyber",
+        "🇰🇿 KZ 03 - mqgg5630-cyber"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇰🇿 KZ 01 - mqgg5630-cyber"
+        "🇰🇿 KZ 01 - mqgg5630-cyber",
+        "🇰🇿 KZ 02 - mqgg5630-cyber",
+        "🇰🇿 KZ 03 - mqgg5630-cyber"
       ],
       "url": "https://www.google.com/generate_204",
       "interval": "5m"
@@ -23,6 +27,19 @@
     {
       "type": "vless",
       "tag": "🇰🇿 KZ 01 - mqgg5630-cyber",
+      "server": "196.198.111.238",
+      "server_port": 8443,
+      "uuid": "adef9c8a-7d40-45c6-86a5-83aa26990e25",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "6b128932-v4.cervantes.org.uk",
+        "insecure": true
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇰🇿 KZ 02 - mqgg5630-cyber",
       "server": "38.107.234.57",
       "server_port": 8443,
       "uuid": "2424febb-43cb-488d-bdd1-401e923c8e48",
@@ -37,6 +54,19 @@
         "headers": {
           "Host": "38.107.234.57"
         }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇰🇿 KZ 03 - mqgg5630-cyber",
+      "server": "196.198.111.222",
+      "server_port": 8443,
+      "uuid": "adef9c8a-7d40-45c6-86a5-83aa26990e25",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "6b128932-v4.cervantes.org.uk",
+        "insecure": true
       }
     },
     {

@@ -5,6 +5,20 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇲🇾 MY 01 - mqgg5630-cyber
+  type: vless
+  server: 104.233.251.223
+  port: 443
+  uuid: 2ff1811e-b948-43c4-8f43-2f0f004ced75
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: v9ps4FHYtHJtJTYOdiNHhtUvllNkLVLKOnGidDvvlh4
+    short-id: 8bf0455972fa9141
+  servername: www.17173.com
+  client-fingerprint: firefox
+- name: 🇲🇾 MY 02 - mqgg5630-cyber
   type: trojan
   server: 47.250.84.25
   port: 443
@@ -18,11 +32,13 @@ proxy-groups:
   proxies:
   - AUTO
   - 🇲🇾 MY 01 - mqgg5630-cyber
+  - 🇲🇾 MY 02 - mqgg5630-cyber
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
   - 🇲🇾 MY 01 - mqgg5630-cyber
+  - 🇲🇾 MY 02 - mqgg5630-cyber
 rules:
 - MATCH,PROXIES

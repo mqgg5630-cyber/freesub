@@ -24,7 +24,8 @@
         "🇰🇷 韩国 (South Korea) 14 - mqgg5630-cyber",
         "🇰🇷 韩国 (South Korea) 15 - mqgg5630-cyber",
         "🇰🇷 韩国 (South Korea) 16 - mqgg5630-cyber",
-        "🇰🇷 韩国 (South Korea) 17 - mqgg5630-cyber"
+        "🇰🇷 韩国 (South Korea) 17 - mqgg5630-cyber",
+        "🇰🇷 韩国 (South Korea) 18 - mqgg5630-cyber"
       ]
     },
     {
@@ -47,7 +48,8 @@
         "🇰🇷 韩国 (South Korea) 14 - mqgg5630-cyber",
         "🇰🇷 韩国 (South Korea) 15 - mqgg5630-cyber",
         "🇰🇷 韩国 (South Korea) 16 - mqgg5630-cyber",
-        "🇰🇷 韩国 (South Korea) 17 - mqgg5630-cyber"
+        "🇰🇷 韩国 (South Korea) 17 - mqgg5630-cyber",
+        "🇰🇷 韩国 (South Korea) 18 - mqgg5630-cyber"
       ],
       "url": "https://www.google.com/generate_204",
       "interval": "5m"
@@ -55,14 +57,22 @@
     {
       "type": "vless",
       "tag": "🇰🇷 韩国 (South Korea) 01 - mqgg5630-cyber",
-      "server": "152.69.226.63",
-      "server_port": 25555,
-      "uuid": "27c5483f-17f4-48ae-9a04-def53d88440d",
-      "transport": {
-        "type": "ws",
-        "path": "/",
-        "headers": {
-          "Host": "152.69.226.63"
+      "server": "141.164.34.105",
+      "server_port": 8443,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "adfstat.yandex.ru",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "random"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
         }
       }
     },
@@ -95,8 +105,31 @@
       }
     },
     {
-      "type": "vless",
+      "type": "vmess",
       "tag": "🇰🇷 韩国 (South Korea) 04 - mqgg5630-cyber",
+      "server": "141.164.34.105",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "alter_id": 0,
+      "tls": {
+        "enabled": true,
+        "server_name": "141.164.34.105",
+        "insecure": true
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇰🇷 韩国 (South Korea) 05 - mqgg5630-cyber",
+      "server": "129.154.61.196",
+      "server_port": 800,
+      "uuid": "a915b1d6-cf28-4dc8-e4b4-e09c48c37ec0",
+      "security": "auto",
+      "alter_id": 0
+    },
+    {
+      "type": "vless",
+      "tag": "🇰🇷 韩国 (South Korea) 06 - mqgg5630-cyber",
       "server": "152.69.226.63",
       "server_port": 25555,
       "uuid": "27c5483f-17f4-48ae-9a04-def53d88440d",
@@ -110,7 +143,21 @@
     },
     {
       "type": "vless",
-      "tag": "🇰🇷 韩国 (South Korea) 05 - mqgg5630-cyber",
+      "tag": "🇰🇷 韩国 (South Korea) 07 - mqgg5630-cyber",
+      "server": "152.69.226.63",
+      "server_port": 25555,
+      "uuid": "27c5483f-17f4-48ae-9a04-def53d88440d",
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "152.69.226.63"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇰🇷 韩国 (South Korea) 08 - mqgg5630-cyber",
       "server": "203.227.191.97",
       "server_port": 443,
       "uuid": "a816c16c-e49c-4504-b57c-8b984ba79c65",
@@ -121,57 +168,12 @@
         "insecure": true,
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
           "public_key": "Q_N-kqitydYrE6X3Z4luYHH2YFpE1aIK8sd9hcOP03w",
           "short_id": "48a23b8e56c6a285"
-        }
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇰🇷 韩国 (South Korea) 06 - mqgg5630-cyber",
-      "server": "129.154.61.196",
-      "server_port": 800,
-      "uuid": "a915b1d6-cf28-4dc8-e4b4-e09c48c37ec0",
-      "security": "auto",
-      "alter_id": 0
-    },
-    {
-      "type": "vless",
-      "tag": "🇰🇷 韩国 (South Korea) 07 - mqgg5630-cyber",
-      "server": "43.155.208.90",
-      "server_port": 443,
-      "uuid": "21096a6d-88df-49c7-8882-d09e73b4da95",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "w.fugui.us",
-        "insecure": true,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "J2yp_4F_8h4hHTntLf3URZRrdScOhOPOt1ct9LZJ5n4",
-          "short_id": "9cab9354c40d5f68"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇰🇷 韩国 (South Korea) 08 - mqgg5630-cyber",
-      "server": "152.69.226.63",
-      "server_port": 25555,
-      "uuid": "27c5483f-17f4-48ae-9a04-def53d88440d",
-      "transport": {
-        "type": "ws",
-        "path": "/",
-        "headers": {
-          "Host": "152.69.226.63"
         }
       }
     },
@@ -190,8 +192,17 @@
       }
     },
     {
-      "type": "vless",
+      "type": "vmess",
       "tag": "🇰🇷 韩国 (South Korea) 10 - mqgg5630-cyber",
+      "server": "146.56.112.110",
+      "server_port": 8888,
+      "uuid": "e7c302f3-90d6-42dd-9d7d-94a3683a3707",
+      "security": "auto",
+      "alter_id": 0
+    },
+    {
+      "type": "vless",
+      "tag": "🇰🇷 韩国 (South Korea) 11 - mqgg5630-cyber",
       "server": "152.69.226.63",
       "server_port": 25555,
       "uuid": "27c5483f-17f4-48ae-9a04-def53d88440d",
@@ -205,29 +216,37 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "🇰🇷 韩国 (South Korea) 11 - mqgg5630-cyber",
-      "server": "203.236.144.48",
-      "server_port": 8388,
+      "tag": "🇰🇷 韩国 (South Korea) 12 - mqgg5630-cyber",
+      "server": "141.164.34.105",
+      "server_port": 19999,
       "method": "aes-256-gcm",
-      "password": "NekoClaudeKorean2026!"
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
       "type": "vless",
-      "tag": "🇰🇷 韩国 (South Korea) 12 - mqgg5630-cyber",
-      "server": "152.69.226.63",
-      "server_port": 25555,
-      "uuid": "27c5483f-17f4-48ae-9a04-def53d88440d",
-      "transport": {
-        "type": "ws",
-        "path": "/",
-        "headers": {
-          "Host": "152.69.226.63"
+      "tag": "🇰🇷 韩国 (South Korea) 13 - mqgg5630-cyber",
+      "server": "141.164.34.105",
+      "server_port": 8443,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "adfstat.yandex.ru",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "random"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
         }
       }
     },
     {
       "type": "vmess",
-      "tag": "🇰🇷 韩国 (South Korea) 13 - mqgg5630-cyber",
+      "tag": "🇰🇷 韩国 (South Korea) 14 - mqgg5630-cyber",
       "server": "129.154.61.196",
       "server_port": 800,
       "uuid": "a915b1d6-cf28-4dc8-e4b4-e09c48c37ec0",
@@ -235,46 +254,30 @@
       "alter_id": 0
     },
     {
-      "type": "vless",
-      "tag": "🇰🇷 韩国 (South Korea) 14 - mqgg5630-cyber",
-      "server": "152.69.226.63",
-      "server_port": 25555,
-      "uuid": "27c5483f-17f4-48ae-9a04-def53d88440d",
-      "transport": {
-        "type": "ws",
-        "path": "/",
-        "headers": {
-          "Host": "152.69.226.63"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇰🇷 韩国 (South Korea) 15 - mqgg5630-cyber",
-      "server": "152.69.226.63",
-      "server_port": 25555,
-      "uuid": "27c5483f-17f4-48ae-9a04-def53d88440d",
-      "transport": {
-        "type": "ws",
-        "path": "/",
-        "headers": {
-          "Host": "152.69.226.63"
-        }
-      }
-    },
-    {
       "type": "vmess",
-      "tag": "🇰🇷 韩国 (South Korea) 16 - mqgg5630-cyber",
-      "server": "132.145.80.230",
-      "server_port": 80,
-      "uuid": "5155860e-d07d-46c3-9128-3afbd84626c7",
+      "tag": "🇰🇷 韩国 (South Korea) 15 - mqgg5630-cyber",
+      "server": "141.164.34.105",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
       "alter_id": 0,
+      "tls": {
+        "enabled": true,
+        "server_name": "141.164.34.105",
+        "insecure": true
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇰🇷 韩国 (South Korea) 16 - mqgg5630-cyber",
+      "server": "152.69.226.63",
+      "server_port": 25555,
+      "uuid": "27c5483f-17f4-48ae-9a04-def53d88440d",
       "transport": {
         "type": "ws",
-        "path": "/cctv13.m3u8",
+        "path": "/",
         "headers": {
-          "Host": "132.145.80.230"
+          "Host": "152.69.226.63"
         }
       }
     },
@@ -298,6 +301,20 @@
           "public_key": "Q_N-kqitydYrE6X3Z4luYHH2YFpE1aIK8sd9hcOP03w",
           "short_id": "48a23b8e56c6a285"
         }
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇰🇷 韩国 (South Korea) 18 - mqgg5630-cyber",
+      "server": "141.164.34.105",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "alter_id": 0,
+      "tls": {
+        "enabled": true,
+        "server_name": "141.164.34.105",
+        "insecure": true
       }
     },
     {

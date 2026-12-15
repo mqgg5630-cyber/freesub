@@ -12,17 +12,66 @@ proxies:
   udp: true
   sni: www.biliimg.com
   skip-cert-verify: true
+- name: 🇵🇭 PH 02 - mqgg5630-cyber
+  type: vmess
+  server: 217.119.143.10
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇵🇭 PH 03 - mqgg5630-cyber
+  type: vmess
+  server: 217.119.143.10
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇵🇭 PH 04 - mqgg5630-cyber
+  type: trojan
+  server: op.bcv1.com
+  port: 11000
+  password: 38208e6f-9957-403d-a363-ab64e9664262
+  udp: true
+  sni: www.biliimg.com
+  skip-cert-verify: true
+- name: 🇵🇭 PH 05 - mqgg5630-cyber
+  type: vmess
+  server: 217.119.143.10
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇵🇭 PH 01 - mqgg5630-cyber
+  - 🇵🇭 PH 02 - mqgg5630-cyber
+  - 🇵🇭 PH 03 - mqgg5630-cyber
+  - 🇵🇭 PH 04 - mqgg5630-cyber
+  - 🇵🇭 PH 05 - mqgg5630-cyber
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
   - 🇵🇭 PH 01 - mqgg5630-cyber
+  - 🇵🇭 PH 02 - mqgg5630-cyber
+  - 🇵🇭 PH 03 - mqgg5630-cyber
+  - 🇵🇭 PH 04 - mqgg5630-cyber
+  - 🇵🇭 PH 05 - mqgg5630-cyber
 rules:
 - MATCH,PROXIES

@@ -8,14 +8,22 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇵🇭 PH 01 - mqgg5630-cyber"
+        "🇵🇭 PH 01 - mqgg5630-cyber",
+        "🇵🇭 PH 02 - mqgg5630-cyber",
+        "🇵🇭 PH 03 - mqgg5630-cyber",
+        "🇵🇭 PH 04 - mqgg5630-cyber",
+        "🇵🇭 PH 05 - mqgg5630-cyber"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇵🇭 PH 01 - mqgg5630-cyber"
+        "🇵🇭 PH 01 - mqgg5630-cyber",
+        "🇵🇭 PH 02 - mqgg5630-cyber",
+        "🇵🇭 PH 03 - mqgg5630-cyber",
+        "🇵🇭 PH 04 - mqgg5630-cyber",
+        "🇵🇭 PH 05 - mqgg5630-cyber"
       ],
       "url": "https://www.google.com/generate_204",
       "interval": "5m"
@@ -29,6 +37,60 @@
       "tls": {
         "enabled": true,
         "server_name": "www.biliimg.com",
+        "insecure": true
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇵🇭 PH 02 - mqgg5630-cyber",
+      "server": "217.119.143.10",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "alter_id": 0,
+      "tls": {
+        "enabled": true,
+        "server_name": "217.119.143.10",
+        "insecure": true
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇵🇭 PH 03 - mqgg5630-cyber",
+      "server": "217.119.143.10",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "alter_id": 0,
+      "tls": {
+        "enabled": true,
+        "server_name": "217.119.143.10",
+        "insecure": true
+      }
+    },
+    {
+      "type": "trojan",
+      "tag": "🇵🇭 PH 04 - mqgg5630-cyber",
+      "server": "op.bcv1.com",
+      "server_port": 11000,
+      "password": "38208e6f-9957-403d-a363-ab64e9664262",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.biliimg.com",
+        "insecure": true
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇵🇭 PH 05 - mqgg5630-cyber",
+      "server": "217.119.143.10",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "alter_id": 0,
+      "tls": {
+        "enabled": true,
+        "server_name": "217.119.143.10",
         "insecure": true
       }
     },

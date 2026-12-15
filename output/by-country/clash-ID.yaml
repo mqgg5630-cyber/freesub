@@ -12,17 +12,27 @@ proxies:
   udp: true
   sni: www.biliimg.com
   skip-cert-verify: true
+- name: 🇮🇩 ID 02 - mqgg5630-cyber
+  type: trojan
+  server: op.bcv1.com
+  port: 11000
+  password: da2ba9e8-dccd-44a5-ac80-dacbe128609c
+  udp: true
+  sni: www.biliimg.com
+  skip-cert-verify: true
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇮🇩 ID 01 - mqgg5630-cyber
+  - 🇮🇩 ID 02 - mqgg5630-cyber
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
   - 🇮🇩 ID 01 - mqgg5630-cyber
+  - 🇮🇩 ID 02 - mqgg5630-cyber
 rules:
 - MATCH,PROXIES
