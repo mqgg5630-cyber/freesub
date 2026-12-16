@@ -6,6 +6,20 @@ log-level: info
 proxies:
 - name: 🇦🇪 阿联酋 (UAE) 01 - mqgg5630-cyber
   type: vless
+  server: 31.58.212.162
+  port: 443
+  uuid: 95967c4e-f3ed-441c-b593-1b1e70f6154a
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: DoZSKLwNQjogQMlE7oEEuB8TqpNa-umXzG-2Q6dTTEY
+    short-id: 4fa44664f6a566d3
+  servername: eng.milas.top
+  client-fingerprint: firefox
+- name: 🇦🇪 阿联酋 (UAE) 02 - mqgg5630-cyber
+  type: vless
   server: 31.58.212.10
   port: 443
   uuid: 95967c4e-f3ed-441c-b593-1b1e70f6154a
@@ -18,189 +32,20 @@ proxies:
     short-id: 4fa44664f6a566d3
   servername: eng.milas.top
   client-fingerprint: chrome
-- name: 🇦🇪 阿联酋 (UAE) 02 - mqgg5630-cyber
-  type: ss
-  server: 151.241.19.36
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
 - name: 🇦🇪 阿联酋 (UAE) 03 - mqgg5630-cyber
   type: vless
-  server: 217.60.132.11
-  port: 443
-  uuid: 95967c4e-f3ed-441c-b593-1b1e70f6154a
+  server: 95.174.68.188
+  port: 14430
+  uuid: 965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0
   udp: true
-  tls: true
+  tls: false
   skip-cert-verify: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: aWaA6-GFKPXkYr9S6_wKIJxgznaU_Czmokv1lTswVxg
-    short-id: c787e06189a11366
-  servername: fra.milas.top
-  client-fingerprint: firefox
+  network: ws
+  ws-opts:
+    path: /vless
+    headers:
+      Host: 95.174.68.188
 - name: 🇦🇪 阿联酋 (UAE) 04 - mqgg5630-cyber
-  type: vless
-  server: 217.60.132.11
-  port: 443
-  uuid: 95967c4e-f3ed-441c-b593-1b1e70f6154a
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: aWaA6-GFKPXkYr9S6_wKIJxgznaU_Czmokv1lTswVxg
-    short-id: c787e06189a11366
-  servername: fra.milas.top
-  client-fingerprint: chrome
-- name: 🇦🇪 阿联酋 (UAE) 05 - mqgg5630-cyber
-  type: vless
-  server: 95.174.68.188
-  port: 14430
-  uuid: 965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /vless
-    headers:
-      Host: 95.174.68.188
-- name: 🇦🇪 阿联酋 (UAE) 06 - mqgg5630-cyber
-  type: vless
-  server: 31.58.212.10
-  port: 443
-  uuid: 95967c4e-f3ed-441c-b593-1b1e70f6154a
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: DoZSKLwNQjogQMlE7oEEuB8TqpNa-umXzG-2Q6dTTEY
-    short-id: 4fa44664f6a566d3
-  servername: eng.milas.top
-  client-fingerprint: firefox
-- name: 🇦🇪 阿联酋 (UAE) 07 - mqgg5630-cyber
-  type: vless
-  server: 95.174.68.188
-  port: 14430
-  uuid: 965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /vless
-    headers:
-      Host: 95.174.68.188
-- name: 🇦🇪 阿联酋 (UAE) 08 - mqgg5630-cyber
-  type: vless
-  server: 217.60.132.11
-  port: 443
-  uuid: 95967c4e-f3ed-441c-b593-1b1e70f6154a
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: aWaA6-GFKPXkYr9S6_wKIJxgznaU_Czmokv1lTswVxg
-    short-id: c787e06189a11366
-  servername: fra.milas.top
-  client-fingerprint: firefox
-- name: 🇦🇪 阿联酋 (UAE) 09 - mqgg5630-cyber
-  type: vless
-  server: 95.174.68.188
-  port: 14430
-  uuid: 965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /vless
-    headers:
-      Host: 95.174.68.188
-- name: 🇦🇪 阿联酋 (UAE) 10 - mqgg5630-cyber
-  type: vless
-  server: 95.174.68.188
-  port: 14430
-  uuid: 965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /vless
-    headers:
-      Host: 95.174.68.188
-- name: 🇦🇪 阿联酋 (UAE) 11 - mqgg5630-cyber
-  type: ss
-  server: 151.241.19.36
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇦🇪 阿联酋 (UAE) 12 - mqgg5630-cyber
-  type: vless
-  server: 95.174.68.188
-  port: 14430
-  uuid: 965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /vless
-    headers:
-      Host: 95.174.68.188
-- name: 🇦🇪 阿联酋 (UAE) 13 - mqgg5630-cyber
-  type: vless
-  server: 95.174.68.188
-  port: 14430
-  uuid: 965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /vless
-    headers:
-      Host: 95.174.68.188
-- name: 🇦🇪 阿联酋 (UAE) 14 - mqgg5630-cyber
-  type: vless
-  server: 31.58.212.10
-  port: 443
-  uuid: 95967c4e-f3ed-441c-b593-1b1e70f6154a
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: DoZSKLwNQjogQMlE7oEEuB8TqpNa-umXzG-2Q6dTTEY
-    short-id: 4fa44664f6a566d3
-  servername: eng.milas.top
-  client-fingerprint: firefox
-- name: 🇦🇪 阿联酋 (UAE) 15 - mqgg5630-cyber
-  type: ss
-  server: 151.241.19.29
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇦🇪 阿联酋 (UAE) 16 - mqgg5630-cyber
-  type: vless
-  server: 95.174.68.188
-  port: 14430
-  uuid: 965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /vless
-    headers:
-      Host: 95.174.68.188
-- name: 🇦🇪 阿联酋 (UAE) 17 - mqgg5630-cyber
   type: vless
   server: 31.58.212.162
   port: 443
@@ -213,6 +58,76 @@ proxies:
     public-key: DoZSKLwNQjogQMlE7oEEuB8TqpNa-umXzG-2Q6dTTEY
     short-id: 4fa44664f6a566d3
   servername: eng.milas.top
+  client-fingerprint: chrome
+- name: 🇦🇪 阿联酋 (UAE) 05 - mqgg5630-cyber
+  type: vless
+  server: 31.58.212.10
+  port: 443
+  uuid: 95967c4e-f3ed-441c-b593-1b1e70f6154a
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: DoZSKLwNQjogQMlE7oEEuB8TqpNa-umXzG-2Q6dTTEY
+    short-id: 4fa44664f6a566d3
+  servername: eng.milas.top
+  client-fingerprint: firefox
+- name: 🇦🇪 阿联酋 (UAE) 06 - mqgg5630-cyber
+  type: ss
+  server: 151.241.19.29
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇦🇪 阿联酋 (UAE) 07 - mqgg5630-cyber
+  type: vless
+  server: 31.58.212.10
+  port: 443
+  uuid: 95967c4e-f3ed-441c-b593-1b1e70f6154a
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: DoZSKLwNQjogQMlE7oEEuB8TqpNa-umXzG-2Q6dTTEY
+    short-id: 4fa44664f6a566d3
+  servername: eng.milas.top
+  client-fingerprint: chrome
+- name: 🇦🇪 阿联酋 (UAE) 08 - mqgg5630-cyber
+  type: ss
+  server: 151.241.19.36
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇦🇪 阿联酋 (UAE) 09 - mqgg5630-cyber
+  type: vless
+  server: 217.60.132.11
+  port: 443
+  uuid: 95967c4e-f3ed-441c-b593-1b1e70f6154a
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: aWaA6-GFKPXkYr9S6_wKIJxgznaU_Czmokv1lTswVxg
+    short-id: c787e06189a11366
+  servername: fra.milas.top
+  client-fingerprint: chrome
+- name: 🇦🇪 阿联酋 (UAE) 10 - mqgg5630-cyber
+  type: vless
+  server: 217.60.132.11
+  port: 443
+  uuid: 95967c4e-f3ed-441c-b593-1b1e70f6154a
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: aWaA6-GFKPXkYr9S6_wKIJxgznaU_Czmokv1lTswVxg
+    short-id: c787e06189a11366
+  servername: fra.milas.top
   client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
@@ -229,13 +144,6 @@ proxy-groups:
   - 🇦🇪 阿联酋 (UAE) 08 - mqgg5630-cyber
   - 🇦🇪 阿联酋 (UAE) 09 - mqgg5630-cyber
   - 🇦🇪 阿联酋 (UAE) 10 - mqgg5630-cyber
-  - 🇦🇪 阿联酋 (UAE) 11 - mqgg5630-cyber
-  - 🇦🇪 阿联酋 (UAE) 12 - mqgg5630-cyber
-  - 🇦🇪 阿联酋 (UAE) 13 - mqgg5630-cyber
-  - 🇦🇪 阿联酋 (UAE) 14 - mqgg5630-cyber
-  - 🇦🇪 阿联酋 (UAE) 15 - mqgg5630-cyber
-  - 🇦🇪 阿联酋 (UAE) 16 - mqgg5630-cyber
-  - 🇦🇪 阿联酋 (UAE) 17 - mqgg5630-cyber
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -251,12 +159,5 @@ proxy-groups:
   - 🇦🇪 阿联酋 (UAE) 08 - mqgg5630-cyber
   - 🇦🇪 阿联酋 (UAE) 09 - mqgg5630-cyber
   - 🇦🇪 阿联酋 (UAE) 10 - mqgg5630-cyber
-  - 🇦🇪 阿联酋 (UAE) 11 - mqgg5630-cyber
-  - 🇦🇪 阿联酋 (UAE) 12 - mqgg5630-cyber
-  - 🇦🇪 阿联酋 (UAE) 13 - mqgg5630-cyber
-  - 🇦🇪 阿联酋 (UAE) 14 - mqgg5630-cyber
-  - 🇦🇪 阿联酋 (UAE) 15 - mqgg5630-cyber
-  - 🇦🇪 阿联酋 (UAE) 16 - mqgg5630-cyber
-  - 🇦🇪 阿联酋 (UAE) 17 - mqgg5630-cyber
 rules:
 - MATCH,PROXIES

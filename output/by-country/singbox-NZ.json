@@ -8,25 +8,31 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇮🇪 IE 01 - mqgg5630-cyber"
+        "🇳🇿 NZ 01 - mqgg5630-cyber"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇮🇪 IE 01 - mqgg5630-cyber"
+        "🇳🇿 NZ 01 - mqgg5630-cyber"
       ],
       "url": "https://www.google.com/generate_204",
       "interval": "5m"
     },
     {
-      "type": "shadowsocks",
-      "tag": "🇮🇪 IE 01 - mqgg5630-cyber",
-      "server": "20.166.17.41",
-      "server_port": 443,
-      "method": "chacha20-ietf-poly1305",
-      "password": "Sq9ujgU0tneWYNpy"
+      "type": "vmess",
+      "tag": "🇳🇿 NZ 01 - mqgg5630-cyber",
+      "server": "62.93.164.113",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "alter_id": 0,
+      "tls": {
+        "enabled": true,
+        "server_name": "62.93.164.113",
+        "insecure": true
+      }
     },
     {
       "type": "direct",

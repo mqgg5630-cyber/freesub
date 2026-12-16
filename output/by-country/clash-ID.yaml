@@ -5,21 +5,71 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇮🇩 ID 01 - mqgg5630-cyber
-  type: trojan
-  server: op.bcv1.com
-  port: 11000
-  password: da2ba9e8-dccd-44a5-ac80-dacbe128609c
+  type: vmess
+  server: 87.229.48.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
-  sni: www.biliimg.com
+  tls: true
   skip-cert-verify: true
+  servername: ''
 - name: 🇮🇩 ID 02 - mqgg5630-cyber
-  type: trojan
-  server: op.bcv1.com
-  port: 11000
-  password: da2ba9e8-dccd-44a5-ac80-dacbe128609c
+  type: vmess
+  server: 87.229.48.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
-  sni: www.biliimg.com
+  tls: true
   skip-cert-verify: true
+  servername: ''
+- name: 🇮🇩 ID 03 - mqgg5630-cyber
+  type: vmess
+  server: 87.229.48.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇮🇩 ID 04 - mqgg5630-cyber
+  type: vmess
+  server: 87.229.48.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇮🇩 ID 05 - mqgg5630-cyber
+  type: vmess
+  server: 87.229.48.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇮🇩 ID 06 - mqgg5630-cyber
+  type: vmess
+  server: 87.229.48.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 proxy-groups:
 - name: PROXIES
   type: select
@@ -27,6 +77,10 @@ proxy-groups:
   - AUTO
   - 🇮🇩 ID 01 - mqgg5630-cyber
   - 🇮🇩 ID 02 - mqgg5630-cyber
+  - 🇮🇩 ID 03 - mqgg5630-cyber
+  - 🇮🇩 ID 04 - mqgg5630-cyber
+  - 🇮🇩 ID 05 - mqgg5630-cyber
+  - 🇮🇩 ID 06 - mqgg5630-cyber
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -34,5 +88,9 @@ proxy-groups:
   proxies:
   - 🇮🇩 ID 01 - mqgg5630-cyber
   - 🇮🇩 ID 02 - mqgg5630-cyber
+  - 🇮🇩 ID 03 - mqgg5630-cyber
+  - 🇮🇩 ID 04 - mqgg5630-cyber
+  - 🇮🇩 ID 05 - mqgg5630-cyber
+  - 🇮🇩 ID 06 - mqgg5630-cyber
 rules:
 - MATCH,PROXIES

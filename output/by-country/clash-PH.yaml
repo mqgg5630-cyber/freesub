@@ -5,13 +5,16 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇵🇭 PH 01 - mqgg5630-cyber
-  type: trojan
-  server: op.bcv1.com
-  port: 11000
-  password: 38208e6f-9957-403d-a363-ab64e9664262
+  type: vmess
+  server: 217.119.143.10
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
-  sni: www.biliimg.com
+  tls: true
   skip-cert-verify: true
+  servername: ''
 - name: 🇵🇭 PH 02 - mqgg5630-cyber
   type: vmess
   server: 217.119.143.10
@@ -33,15 +36,18 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 - name: 🇵🇭 PH 04 - mqgg5630-cyber
-  type: trojan
-  server: op.bcv1.com
-  port: 11000
-  password: 38208e6f-9957-403d-a363-ab64e9664262
+  type: vmess
+  server: 217.119.143.10
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
-  sni: www.biliimg.com
+  tls: true
   skip-cert-verify: true
+  servername: 217.119.143.10
 - name: 🇵🇭 PH 05 - mqgg5630-cyber
   type: vmess
   server: 217.119.143.10
@@ -52,7 +58,73 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
+  servername: 217.119.143.10
+- name: 🇵🇭 PH 06 - mqgg5630-cyber
+  type: vmess
+  server: 217.119.143.10
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
   servername: ''
+- name: 🇵🇭 PH 07 - mqgg5630-cyber
+  type: vmess
+  server: 217.119.143.10
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇵🇭 PH 08 - mqgg5630-cyber
+  type: vmess
+  server: 217.119.143.10
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇵🇭 PH 09 - mqgg5630-cyber
+  type: vmess
+  server: 217.119.143.10
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇵🇭 PH 10 - mqgg5630-cyber
+  type: vmess
+  server: 217.119.143.10
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 217.119.143.10
+- name: 🇵🇭 PH 11 - mqgg5630-cyber
+  type: vmess
+  server: 217.119.143.10
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
 proxy-groups:
 - name: PROXIES
   type: select
@@ -63,6 +135,12 @@ proxy-groups:
   - 🇵🇭 PH 03 - mqgg5630-cyber
   - 🇵🇭 PH 04 - mqgg5630-cyber
   - 🇵🇭 PH 05 - mqgg5630-cyber
+  - 🇵🇭 PH 06 - mqgg5630-cyber
+  - 🇵🇭 PH 07 - mqgg5630-cyber
+  - 🇵🇭 PH 08 - mqgg5630-cyber
+  - 🇵🇭 PH 09 - mqgg5630-cyber
+  - 🇵🇭 PH 10 - mqgg5630-cyber
+  - 🇵🇭 PH 11 - mqgg5630-cyber
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -73,5 +151,11 @@ proxy-groups:
   - 🇵🇭 PH 03 - mqgg5630-cyber
   - 🇵🇭 PH 04 - mqgg5630-cyber
   - 🇵🇭 PH 05 - mqgg5630-cyber
+  - 🇵🇭 PH 06 - mqgg5630-cyber
+  - 🇵🇭 PH 07 - mqgg5630-cyber
+  - 🇵🇭 PH 08 - mqgg5630-cyber
+  - 🇵🇭 PH 09 - mqgg5630-cyber
+  - 🇵🇭 PH 10 - mqgg5630-cyber
+  - 🇵🇭 PH 11 - mqgg5630-cyber
 rules:
 - MATCH,PROXIES

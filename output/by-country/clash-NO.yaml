@@ -5,6 +5,17 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇳🇴 NO 01 - mqgg5630-cyber
+  type: vmess
+  server: 82.40.51.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇳🇴 NO 02 - mqgg5630-cyber
   type: vless
   server: 82.40.51.16
   port: 52014
@@ -18,7 +29,18 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: random
-- name: 🇳🇴 NO 02 - mqgg5630-cyber
+- name: 🇳🇴 NO 03 - mqgg5630-cyber
+  type: vmess
+  server: 82.40.51.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇳🇴 NO 04 - mqgg5630-cyber
   type: vless
   server: 82.40.51.16
   port: 52014
@@ -39,6 +61,8 @@ proxy-groups:
   - AUTO
   - 🇳🇴 NO 01 - mqgg5630-cyber
   - 🇳🇴 NO 02 - mqgg5630-cyber
+  - 🇳🇴 NO 03 - mqgg5630-cyber
+  - 🇳🇴 NO 04 - mqgg5630-cyber
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -46,5 +70,7 @@ proxy-groups:
   proxies:
   - 🇳🇴 NO 01 - mqgg5630-cyber
   - 🇳🇴 NO 02 - mqgg5630-cyber
+  - 🇳🇴 NO 03 - mqgg5630-cyber
+  - 🇳🇴 NO 04 - mqgg5630-cyber
 rules:
 - MATCH,PROXIES
