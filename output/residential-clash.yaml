@@ -17,17 +17,28 @@ proxies:
     short-id: ca82ffe0b09674f2
   servername: cloudflare.com
   client-fingerprint: chrome
+- name: 🇺🇸 美国 (United States) 02 (家宽) - mqgg5630-cyber
+  type: vless
+  server: 2.27.243.120
+  port: 443
+  uuid: 05b8bddf-ff28-4504-b12a-33df21f52319
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: germanyhetz.onlineblog.ir
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇭🇰 中国香港 (Hong Kong) 01 (家宽) - mqgg5630-cyber
+  - 🇺🇸 美国 (United States) 02 (家宽) - mqgg5630-cyber
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
   - 🇭🇰 中国香港 (Hong Kong) 01 (家宽) - mqgg5630-cyber
+  - 🇺🇸 美国 (United States) 02 (家宽) - mqgg5630-cyber
 rules:
 - MATCH,PROXIES

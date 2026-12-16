@@ -36,7 +36,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 - name: 🇳🇵 NP 04 - mqgg5630-cyber
   type: vmess
   server: 147.136.86.6
@@ -47,7 +47,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 147.136.86.6
+  servername: ''
 - name: 🇳🇵 NP 05 - mqgg5630-cyber
   type: vmess
   server: 147.136.86.6
@@ -58,7 +58,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 147.136.86.6
+  servername: xmfhlpy.com
 - name: 🇳🇵 NP 06 - mqgg5630-cyber
   type: vmess
   server: 147.136.86.6
@@ -103,6 +103,28 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
+- name: 🇳🇵 NP 10 - mqgg5630-cyber
+  type: vmess
+  server: 147.136.86.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇳🇵 NP 11 - mqgg5630-cyber
+  type: vmess
+  server: 147.136.86.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 proxy-groups:
 - name: PROXIES
   type: select
@@ -117,6 +139,8 @@ proxy-groups:
   - 🇳🇵 NP 07 - mqgg5630-cyber
   - 🇳🇵 NP 08 - mqgg5630-cyber
   - 🇳🇵 NP 09 - mqgg5630-cyber
+  - 🇳🇵 NP 10 - mqgg5630-cyber
+  - 🇳🇵 NP 11 - mqgg5630-cyber
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -131,5 +155,7 @@ proxy-groups:
   - 🇳🇵 NP 07 - mqgg5630-cyber
   - 🇳🇵 NP 08 - mqgg5630-cyber
   - 🇳🇵 NP 09 - mqgg5630-cyber
+  - 🇳🇵 NP 10 - mqgg5630-cyber
+  - 🇳🇵 NP 11 - mqgg5630-cyber
 rules:
 - MATCH,PROXIES

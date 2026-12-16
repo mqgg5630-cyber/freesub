@@ -69,6 +69,28 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
+  servername: 87.229.48.6
+- name: 🇮🇩 ID 07 - mqgg5630-cyber
+  type: vmess
+  server: 87.229.48.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇮🇩 ID 08 - mqgg5630-cyber
+  type: vmess
+  server: 87.229.48.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
   servername: ''
 proxy-groups:
 - name: PROXIES
@@ -81,6 +103,8 @@ proxy-groups:
   - 🇮🇩 ID 04 - mqgg5630-cyber
   - 🇮🇩 ID 05 - mqgg5630-cyber
   - 🇮🇩 ID 06 - mqgg5630-cyber
+  - 🇮🇩 ID 07 - mqgg5630-cyber
+  - 🇮🇩 ID 08 - mqgg5630-cyber
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -92,5 +116,7 @@ proxy-groups:
   - 🇮🇩 ID 04 - mqgg5630-cyber
   - 🇮🇩 ID 05 - mqgg5630-cyber
   - 🇮🇩 ID 06 - mqgg5630-cyber
+  - 🇮🇩 ID 07 - mqgg5630-cyber
+  - 🇮🇩 ID 08 - mqgg5630-cyber
 rules:
 - MATCH,PROXIES

@@ -8,14 +8,18 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇺🇦 UA 01 - mqgg5630-cyber"
+        "🇺🇦 UA 01 - mqgg5630-cyber",
+        "🇺🇦 UA 02 - mqgg5630-cyber",
+        "🇺🇦 UA 03 - mqgg5630-cyber"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇺🇦 UA 01 - mqgg5630-cyber"
+        "🇺🇦 UA 01 - mqgg5630-cyber",
+        "🇺🇦 UA 02 - mqgg5630-cyber",
+        "🇺🇦 UA 03 - mqgg5630-cyber"
       ],
       "url": "https://www.google.com/generate_204",
       "interval": "5m"
@@ -23,6 +27,22 @@
     {
       "type": "shadowsocks",
       "tag": "🇺🇦 UA 01 - mqgg5630-cyber",
+      "server": "185.164.175.81",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇺🇦 UA 02 - mqgg5630-cyber",
+      "server": "194.38.23.137",
+      "server_port": 51348,
+      "method": "chacha20-ietf-poly1305",
+      "password": "QYJcu51mjvGy20DYyGj9RPWcXKw0FNYTDWNU3e"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇺🇦 UA 03 - mqgg5630-cyber",
       "server": "178.94.237.9",
       "server_port": 19999,
       "method": "aes-256-gcm",
