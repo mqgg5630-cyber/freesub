@@ -17,33 +17,17 @@ proxies:
     short-id: c7f3a060
   servername: www.tesla.com
   client-fingerprint: firefox
-- name: 🇯🇵 日本 (Japan) 02 (家宽) - mqgg5630-cyber
-  type: vless
-  server: 216.144.233.50
-  port: 23103
-  uuid: 1b777abb-e104-408e-b2a0-db3a38f433e4
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: 8DXCULqdASe-VnpQUvrlqiHUg6O272H0Xj3NUxmk1Qw
-    short-id: 68fe8b46be07cec2
-  servername: www.bing.com
-  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇯🇵 日本 (Japan) 01 (家宽) - mqgg5630-cyber
-  - 🇯🇵 日本 (Japan) 02 (家宽) - mqgg5630-cyber
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
   - 🇯🇵 日本 (Japan) 01 (家宽) - mqgg5630-cyber
-  - 🇯🇵 日本 (Japan) 02 (家宽) - mqgg5630-cyber
 rules:
 - MATCH,PROXIES

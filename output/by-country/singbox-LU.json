@@ -12,8 +12,7 @@
         "🇱🇺 LU 02 - mqgg5630-cyber",
         "🇱🇺 LU 03 - mqgg5630-cyber",
         "🇱🇺 LU 04 - mqgg5630-cyber",
-        "🇱🇺 LU 05 - mqgg5630-cyber",
-        "🇱🇺 LU 06 - mqgg5630-cyber"
+        "🇱🇺 LU 05 - mqgg5630-cyber"
       ]
     },
     {
@@ -24,24 +23,31 @@
         "🇱🇺 LU 02 - mqgg5630-cyber",
         "🇱🇺 LU 03 - mqgg5630-cyber",
         "🇱🇺 LU 04 - mqgg5630-cyber",
-        "🇱🇺 LU 05 - mqgg5630-cyber",
-        "🇱🇺 LU 06 - mqgg5630-cyber"
+        "🇱🇺 LU 05 - mqgg5630-cyber"
       ],
       "url": "https://www.google.com/generate_204",
       "interval": "5m"
     },
     {
-      "type": "vmess",
+      "type": "vless",
       "tag": "🇱🇺 LU 01 - mqgg5630-cyber",
-      "server": "158.173.198.6",
-      "server_port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "alter_id": 0,
+      "server": "fi-pool-rw.hpdata.click",
+      "server_port": 443,
+      "uuid": "12755d63-ea77-4c60-ad26-0d83ae7a2fed",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "158.173.198.6",
-        "insecure": true
+        "server_name": "wargaming.net",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "Mxaw6zfHftkK1NBLqLKGTQ9NQjCcWSY4eHLSJGzI3Xc",
+          "short_id": "c28fef206ef396db"
+        }
       }
     },
     {
@@ -67,25 +73,17 @@
       }
     },
     {
-      "type": "vless",
+      "type": "vmess",
       "tag": "🇱🇺 LU 03 - mqgg5630-cyber",
-      "server": "158.173.198.7",
-      "server_port": 52014,
-      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-      "flow": "xtls-rprx-vision",
+      "server": "158.173.198.6",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "alter_id": 0,
       "tls": {
         "enabled": true,
-        "server_name": "cloudflare.com",
-        "insecure": true,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "random"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-          "short_id": "d4b7e8c1a9f2b3e5"
-        }
+        "server_name": "158.173.198.6",
+        "insecure": true
       }
     },
     {
@@ -101,7 +99,7 @@
         "insecure": true,
         "utls": {
           "enabled": true,
-          "fingerprint": "random"
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
@@ -111,22 +109,8 @@
       }
     },
     {
-      "type": "vmess",
-      "tag": "🇱🇺 LU 05 - mqgg5630-cyber",
-      "server": "158.173.198.6",
-      "server_port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "alter_id": 0,
-      "tls": {
-        "enabled": true,
-        "server_name": "158.173.198.6",
-        "insecure": true
-      }
-    },
-    {
       "type": "vless",
-      "tag": "🇱🇺 LU 06 - mqgg5630-cyber",
+      "tag": "🇱🇺 LU 05 - mqgg5630-cyber",
       "server": "158.173.198.7",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
@@ -137,7 +121,7 @@
         "insecure": true,
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "random"
         },
         "reality": {
           "enabled": true,

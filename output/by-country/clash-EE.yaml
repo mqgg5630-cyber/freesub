@@ -31,8 +31,22 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: chrome
+  client-fingerprint: firefox
 - name: 🇪🇪 EE 03 - mqgg5630-cyber
+  type: vless
+  server: 158.173.197.7
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: chrome
+- name: 🇪🇪 EE 04 - mqgg5630-cyber
   type: vless
   server: 158.173.197.7
   port: 52014
@@ -54,6 +68,7 @@ proxy-groups:
   - 🇪🇪 EE 01 - mqgg5630-cyber
   - 🇪🇪 EE 02 - mqgg5630-cyber
   - 🇪🇪 EE 03 - mqgg5630-cyber
+  - 🇪🇪 EE 04 - mqgg5630-cyber
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -62,5 +77,6 @@ proxy-groups:
   - 🇪🇪 EE 01 - mqgg5630-cyber
   - 🇪🇪 EE 02 - mqgg5630-cyber
   - 🇪🇪 EE 03 - mqgg5630-cyber
+  - 🇪🇪 EE 04 - mqgg5630-cyber
 rules:
 - MATCH,PROXIES

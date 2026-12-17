@@ -6,7 +6,7 @@ log-level: info
 proxies:
 - name: 🇱🇰 LK 01 - mqgg5630-cyber
   type: vless
-  server: 104.16.148.244
+  server: support.zoom.us
   port: 8080
   uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   udp: true
@@ -18,34 +18,30 @@ proxies:
     headers:
       Host: free.nadun.store
 - name: 🇱🇰 LK 02 - mqgg5630-cyber
-  type: vless
-  server: 104.24.196.20
-  port: 8080
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  type: vmess
+  server: 158.173.246.98
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
-  tls: false
+  tls: true
   skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: free.nadun.store
+  servername: ''
 - name: 🇱🇰 LK 03 - mqgg5630-cyber
-  type: vless
-  server: 172.67.75.172
-  port: 8080
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  type: vmess
+  server: 158.173.246.98
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
-  tls: false
+  tls: true
   skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: free.nadun.store
+  servername: ''
 - name: 🇱🇰 LK 04 - mqgg5630-cyber
   type: vless
-  server: support.zoom.us
+  server: 104.18.20.69
   port: 8080
   uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   udp: true
@@ -68,18 +64,16 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇱🇰 LK 06 - mqgg5630-cyber
-  type: vless
-  server: 104.26.12.54
-  port: 8080
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  type: vmess
+  server: 158.173.246.98
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
-  tls: false
+  tls: true
   skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: free.nadun.store
+  servername: ''
 - name: 🇱🇰 LK 07 - mqgg5630-cyber
   type: vmess
   server: 158.173.246.98
@@ -103,27 +97,31 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇱🇰 LK 09 - mqgg5630-cyber
-  type: vmess
-  server: 158.173.246.98
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: vless
+  server: 104.26.12.54
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   udp: true
-  tls: true
+  tls: false
   skip-cert-verify: true
-  servername: ''
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
 - name: 🇱🇰 LK 10 - mqgg5630-cyber
-  type: vmess
-  server: 158.173.246.98
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: vless
+  server: 104.16.148.244
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   udp: true
-  tls: true
+  tls: false
   skip-cert-verify: true
-  servername: ''
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
 - name: 🇱🇰 LK 11 - mqgg5630-cyber
   type: vmess
   server: 158.173.246.98
@@ -137,7 +135,7 @@ proxies:
   servername: ''
 - name: 🇱🇰 LK 12 - mqgg5630-cyber
   type: vless
-  server: 104.18.20.69
+  server: 104.24.196.20
   port: 8080
   uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   udp: true
@@ -149,6 +147,43 @@ proxies:
     headers:
       Host: free.nadun.store
 - name: 🇱🇰 LK 13 - mqgg5630-cyber
+  type: vless
+  server: 172.67.75.172
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: 🇱🇰 LK 14 - mqgg5630-cyber
+  type: vless
+  server: 172.67.75.172
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: 🇱🇰 LK 15 - mqgg5630-cyber
+  type: vmess
+  server: 158.173.246.98
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇱🇰 LK 16 - mqgg5630-cyber
   type: vmess
   server: 158.173.246.98
   port: 11371
@@ -177,6 +212,9 @@ proxy-groups:
   - 🇱🇰 LK 11 - mqgg5630-cyber
   - 🇱🇰 LK 12 - mqgg5630-cyber
   - 🇱🇰 LK 13 - mqgg5630-cyber
+  - 🇱🇰 LK 14 - mqgg5630-cyber
+  - 🇱🇰 LK 15 - mqgg5630-cyber
+  - 🇱🇰 LK 16 - mqgg5630-cyber
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -195,5 +233,8 @@ proxy-groups:
   - 🇱🇰 LK 11 - mqgg5630-cyber
   - 🇱🇰 LK 12 - mqgg5630-cyber
   - 🇱🇰 LK 13 - mqgg5630-cyber
+  - 🇱🇰 LK 14 - mqgg5630-cyber
+  - 🇱🇰 LK 15 - mqgg5630-cyber
+  - 🇱🇰 LK 16 - mqgg5630-cyber
 rules:
 - MATCH,PROXIES

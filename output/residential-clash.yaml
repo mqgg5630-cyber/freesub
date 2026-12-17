@@ -4,20 +4,7 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇭🇰 中国香港 (Hong Kong) 01 (家宽) - mqgg5630-cyber
-  type: vless
-  server: 210.0.244.253
-  port: 443
-  uuid: 29bd7fe5-59dd-4f34-becf-36b2f8527c52
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: sHpcftFhtFlGhECuIQAzBTu2Cu2mrKF2Gs6rpSKIsUE
-    short-id: ca82ffe0b09674f2
-  servername: cloudflare.com
-  client-fingerprint: chrome
-- name: 🇺🇸 美国 (United States) 02 (家宽) - mqgg5630-cyber
+- name: 🇺🇸 美国 (United States) 01 (家宽) - mqgg5630-cyber
   type: vless
   server: 2.27.243.120
   port: 443
@@ -26,7 +13,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: germanyhetz.onlineblog.ir
-- name: 🇯🇵 日本 (Japan) 03 (家宽) - mqgg5630-cyber
+- name: 🇯🇵 日本 (Japan) 02 (家宽) - mqgg5630-cyber
   type: vless
   server: 35.212.159.236
   port: 59098
@@ -39,53 +26,34 @@ proxies:
     short-id: c7f3a060
   servername: www.tesla.com
   client-fingerprint: firefox
-- name: 🇳🇱 荷兰 (Netherlands) 04 (家宽) - mqgg5630-cyber
+- name: 🇭🇰 中国香港 (Hong Kong) 03 (家宽) - mqgg5630-cyber
   type: vless
-  server: 162.159.153.4
+  server: 210.0.244.253
   port: 443
-  uuid: f2a73750-3087-48ff-a763-1348c15dce68
+  uuid: 29bd7fe5-59dd-4f34-becf-36b2f8527c52
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: rayan-007.maxima.dpdns.org
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: rayan-007.maxima.dpdns.org
-- name: 🇯🇵 日本 (Japan) 05 (家宽) - mqgg5630-cyber
-  type: vless
-  server: 216.144.233.50
-  port: 23103
-  uuid: 1b777abb-e104-408e-b2a0-db3a38f433e4
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  flow: xtls-rprx-vision
   reality-opts:
-    public-key: 8DXCULqdASe-VnpQUvrlqiHUg6O272H0Xj3NUxmk1Qw
-    short-id: 68fe8b46be07cec2
-  servername: www.bing.com
-  client-fingerprint: chrome
+    public-key: sHpcftFhtFlGhECuIQAzBTu2Cu2mrKF2Gs6rpSKIsUE
+    short-id: ca82ffe0b09674f2
+  servername: cloudflare.com
+  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇭🇰 中国香港 (Hong Kong) 01 (家宽) - mqgg5630-cyber
-  - 🇺🇸 美国 (United States) 02 (家宽) - mqgg5630-cyber
-  - 🇯🇵 日本 (Japan) 03 (家宽) - mqgg5630-cyber
-  - 🇳🇱 荷兰 (Netherlands) 04 (家宽) - mqgg5630-cyber
-  - 🇯🇵 日本 (Japan) 05 (家宽) - mqgg5630-cyber
+  - 🇺🇸 美国 (United States) 01 (家宽) - mqgg5630-cyber
+  - 🇯🇵 日本 (Japan) 02 (家宽) - mqgg5630-cyber
+  - 🇭🇰 中国香港 (Hong Kong) 03 (家宽) - mqgg5630-cyber
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
-  - 🇭🇰 中国香港 (Hong Kong) 01 (家宽) - mqgg5630-cyber
-  - 🇺🇸 美国 (United States) 02 (家宽) - mqgg5630-cyber
-  - 🇯🇵 日本 (Japan) 03 (家宽) - mqgg5630-cyber
-  - 🇳🇱 荷兰 (Netherlands) 04 (家宽) - mqgg5630-cyber
-  - 🇯🇵 日本 (Japan) 05 (家宽) - mqgg5630-cyber
+  - 🇺🇸 美国 (United States) 01 (家宽) - mqgg5630-cyber
+  - 🇯🇵 日本 (Japan) 02 (家宽) - mqgg5630-cyber
+  - 🇭🇰 中国香港 (Hong Kong) 03 (家宽) - mqgg5630-cyber
 rules:
 - MATCH,PROXIES
