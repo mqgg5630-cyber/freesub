@@ -11,29 +11,17 @@ proxies:
   cipher: chacha20-ietf-poly1305
   password: LNc9h/4NA9Q6ZHNeYHoT5X/fR9aoE9KQR1SWhVDHBog=
   udp: true
-- name: 🇷🇺 俄罗斯 (Russia) 02 - mqgg5630-cyber
-  type: vless
-  server: 188.130.139.13
-  port: 8506
-  uuid: 878df5a3-3743-433b-b8cf-8120fc62000b
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  flow: xtls-rprx-vision
-  servername: figuno.karzino-connected.com
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇷🇺 俄罗斯 (Russia) 01 - mqgg5630-cyber
-  - 🇷🇺 俄罗斯 (Russia) 02 - mqgg5630-cyber
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
   - 🇷🇺 俄罗斯 (Russia) 01 - mqgg5630-cyber
-  - 🇷🇺 俄罗斯 (Russia) 02 - mqgg5630-cyber
 rules:
 - MATCH,PROXIES

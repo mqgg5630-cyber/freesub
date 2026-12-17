@@ -5,23 +5,9 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇸🇪 SE 01 - mqgg5630-cyber
-  type: vless
-  server: 62.93.166.132
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: random
-- name: 🇸🇪 SE 02 - mqgg5630-cyber
   type: vmess
-  server: 151.247.88.87
-  port: 11371
+  server: 62.93.166.184
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -29,6 +15,20 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
+- name: 🇸🇪 SE 02 - mqgg5630-cyber
+  type: vless
+  server: 89.22.224.146
+  port: 43788
+  uuid: 6fbd9bd1-ccd4-4e2f-a918-a0f871965763
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ke859ch2gse1iery3hiz.e3q4a5mjld11kpj0zj8dq.workers.dev
+  network: ws
+  ws-opts:
+    path: /@Marisa_kristi
+    headers:
+      Host: ke859ch2gse1iery3hiz.e3q4a5mjld11kpj0zj8dq.workers.dev
 - name: 🇸🇪 SE 03 - mqgg5630-cyber
   type: vless
   server: 62.93.166.155
@@ -44,16 +44,19 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: chrome
 - name: 🇸🇪 SE 04 - mqgg5630-cyber
-  type: vmess
-  server: 45.159.13.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: vless
+  server: 62.93.166.132
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
 - name: 🇸🇪 SE 05 - mqgg5630-cyber
   type: vmess
   server: 62.93.166.184
@@ -66,29 +69,8 @@ proxies:
   skip-cert-verify: true
   servername: xmfhlpy.com
 - name: 🇸🇪 SE 06 - mqgg5630-cyber
-  type: vless
-  server: 109.66.98.59
-  port: 443
-  uuid: 6f5d3854-6509-4f10-8518-5df553058f2c
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: I3ALv4oChZj_wthG7-kTV7kwT8E2pvWen0mDgdRXFhc
-    short-id: 174f04d72624a174
-  servername: e9cc2et.se-p1.hopnode.icu
-  client-fingerprint: firefox
-- name: 🇸🇪 SE 07 - mqgg5630-cyber
-  type: ss
-  server: 138.199.55.243
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇸🇪 SE 08 - mqgg5630-cyber
   type: vmess
-  server: 151.247.88.44
+  server: 62.93.166.184
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -96,8 +78,22 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 151.247.88.44
-- name: 🇸🇪 SE 09 - mqgg5630-cyber
+  servername: xmfhlpy.com
+- name: 🇸🇪 SE 07 - mqgg5630-cyber
+  type: vless
+  server: 62.93.166.168
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: chrome
+- name: 🇸🇪 SE 08 - mqgg5630-cyber
   type: vless
   server: 138.199.55.246
   port: 52014
@@ -111,79 +107,7 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: edge
-- name: 🇸🇪 SE 10 - mqgg5630-cyber
-  type: ss
-  server: 45.159.13.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇸🇪 SE 11 - mqgg5630-cyber
-  type: vmess
-  server: 151.247.88.87
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇸🇪 SE 12 - mqgg5630-cyber
-  type: vmess
-  server: 151.247.88.87
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇸🇪 SE 13 - mqgg5630-cyber
-  type: vmess
-  server: 151.247.88.44
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇸🇪 SE 14 - mqgg5630-cyber
-  type: vmess
-  server: 151.247.88.44
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇸🇪 SE 15 - mqgg5630-cyber
-  type: ss
-  server: 45.159.13.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇸🇪 SE 16 - mqgg5630-cyber
-  type: vless
-  server: 62.93.166.132
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: random
-- name: 🇸🇪 SE 17 - mqgg5630-cyber
+- name: 🇸🇪 SE 09 - mqgg5630-cyber
   type: vmess
   server: 151.247.88.8
   port: 1270
@@ -193,19 +117,54 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
-- name: 🇸🇪 SE 18 - mqgg5630-cyber
+  servername: 151.247.88.8
+- name: 🇸🇪 SE 10 - mqgg5630-cyber
+  type: vless
+  server: 62.93.166.168
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: chrome
+- name: 🇸🇪 SE 11 - mqgg5630-cyber
+  type: ss
+  server: 138.199.55.243
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇸🇪 SE 12 - mqgg5630-cyber
   type: vmess
-  server: 62.93.166.180
-  port: 11371
+  server: 151.247.88.44
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
-- name: 🇸🇪 SE 19 - mqgg5630-cyber
+  servername: 151.247.88.44
+- name: 🇸🇪 SE 13 - mqgg5630-cyber
+  type: vless
+  server: 51.20.160.11
+  port: 443
+  uuid: fda89998-7e9a-4494-857a-cd0d00661b58
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: uk1.connectsuite.org
+  network: ws
+  ws-opts:
+    path: /cdn-cgi/ws
+    headers:
+      Host: uk1.connectsuite.org
+- name: 🇸🇪 SE 14 - mqgg5630-cyber
   type: vless
   server: 62.93.166.132
   port: 52014
@@ -219,7 +178,32 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: random
-- name: 🇸🇪 SE 20 - mqgg5630-cyber
+- name: 🇸🇪 SE 15 - mqgg5630-cyber
+  type: vless
+  server: 62.93.166.132
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+- name: 🇸🇪 SE 16 - mqgg5630-cyber
+  type: vmess
+  server: 151.247.88.44
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇸🇪 SE 17 - mqgg5630-cyber
   type: vmess
   server: 138.199.55.230
   port: 1270
@@ -230,6 +214,13 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
+- name: 🇸🇪 SE 18 - mqgg5630-cyber
+  type: ss
+  server: 45.159.13.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 proxy-groups:
 - name: PROXIES
   type: select
@@ -253,8 +244,6 @@ proxy-groups:
   - 🇸🇪 SE 16 - mqgg5630-cyber
   - 🇸🇪 SE 17 - mqgg5630-cyber
   - 🇸🇪 SE 18 - mqgg5630-cyber
-  - 🇸🇪 SE 19 - mqgg5630-cyber
-  - 🇸🇪 SE 20 - mqgg5630-cyber
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -278,7 +267,5 @@ proxy-groups:
   - 🇸🇪 SE 16 - mqgg5630-cyber
   - 🇸🇪 SE 17 - mqgg5630-cyber
   - 🇸🇪 SE 18 - mqgg5630-cyber
-  - 🇸🇪 SE 19 - mqgg5630-cyber
-  - 🇸🇪 SE 20 - mqgg5630-cyber
 rules:
 - MATCH,PROXIES
