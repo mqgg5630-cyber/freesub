@@ -5,56 +5,13 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇰🇷 韩国 (South Korea) 01 - mqgg5630-cyber
-  type: vless
-  server: 152.69.226.63
-  port: 25555
-  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
+  type: ss
+  server: 141.164.34.105
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: 152.69.226.63
 - name: 🇰🇷 韩国 (South Korea) 02 - mqgg5630-cyber
-  type: vless
-  server: 152.69.226.63
-  port: 25555
-  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: 152.69.226.63
-- name: 🇰🇷 韩国 (South Korea) 03 - mqgg5630-cyber
-  type: vmess
-  server: 141.164.37.134
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇰🇷 韩国 (South Korea) 04 - mqgg5630-cyber
-  type: vless
-  server: 152.69.226.63
-  port: 25555
-  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: 152.69.226.63
-- name: 🇰🇷 韩国 (South Korea) 05 - mqgg5630-cyber
   type: vmess
   server: 141.164.34.105
   port: 1270
@@ -65,16 +22,55 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
-- name: 🇰🇷 韩国 (South Korea) 06 - mqgg5630-cyber
-  type: ss
-  server: 158.247.233.85
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇰🇷 韩国 (South Korea) 03 - mqgg5630-cyber
+  type: vmess
+  server: 158.247.225.206
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
-- name: 🇰🇷 韩国 (South Korea) 07 - mqgg5630-cyber
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇰🇷 韩国 (South Korea) 04 - mqgg5630-cyber
+  type: vmess
+  server: 141.164.54.56
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇰🇷 韩国 (South Korea) 05 - mqgg5630-cyber
   type: vmess
   server: 141.164.34.105
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇰🇷 韩国 (South Korea) 06 - mqgg5630-cyber
+  type: vless
+  server: 152.69.226.63
+  port: 25555
+  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: 152.69.226.63
+- name: 🇰🇷 韩国 (South Korea) 07 - mqgg5630-cyber
+  type: vmess
+  server: 141.164.37.134
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -85,7 +81,7 @@ proxies:
   servername: ''
 - name: 🇰🇷 韩国 (South Korea) 08 - mqgg5630-cyber
   type: vmess
-  server: 158.247.233.85
+  server: 141.164.54.56
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -93,11 +89,11 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: 141.164.54.56
 - name: 🇰🇷 韩国 (South Korea) 09 - mqgg5630-cyber
   type: vmess
-  server: 141.164.34.105
-  port: 1270
+  server: 141.164.54.56
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -121,7 +117,7 @@ proxies:
   client-fingerprint: random
 - name: 🇰🇷 韩国 (South Korea) 11 - mqgg5630-cyber
   type: vmess
-  server: 141.164.34.105
+  server: 141.164.37.134
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -132,7 +128,7 @@ proxies:
   servername: ''
 - name: 🇰🇷 韩国 (South Korea) 12 - mqgg5630-cyber
   type: vmess
-  server: 141.164.34.105
+  server: 141.164.37.134
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -140,10 +136,24 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: 141.164.37.134
 - name: 🇰🇷 韩国 (South Korea) 13 - mqgg5630-cyber
+  type: vless
+  server: 203.227.191.97
+  port: 443
+  uuid: a816c16c-e49c-4504-b57c-8b984ba79c65
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: Q_N-kqitydYrE6X3Z4luYHH2YFpE1aIK8sd9hcOP03w
+    short-id: 48a23b8e56c6a285
+  servername: www.apple.com
+  client-fingerprint: firefox
+- name: 🇰🇷 韩国 (South Korea) 14 - mqgg5630-cyber
   type: vmess
-  server: 141.164.34.105
+  server: 141.164.37.134
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -152,13 +162,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇰🇷 韩国 (South Korea) 14 - mqgg5630-cyber
-  type: ss
-  server: 141.164.34.105
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
 - name: 🇰🇷 韩国 (South Korea) 15 - mqgg5630-cyber
   type: vmess
   server: 141.164.34.105
@@ -172,6 +175,17 @@ proxies:
   servername: ''
 - name: 🇰🇷 韩国 (South Korea) 16 - mqgg5630-cyber
   type: vmess
+  server: 141.164.34.105
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇰🇷 韩国 (South Korea) 17 - mqgg5630-cyber
+  type: vmess
   server: 158.247.233.85
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -181,30 +195,17 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇰🇷 韩国 (South Korea) 17 - mqgg5630-cyber
-  type: vless
-  server: 152.69.226.63
-  port: 25555
-  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: 152.69.226.63
 - name: 🇰🇷 韩国 (South Korea) 18 - mqgg5630-cyber
   type: vmess
-  server: 141.164.54.56
-  port: 11371
+  server: 141.164.34.105
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 - name: 🇰🇷 韩国 (South Korea) 19 - mqgg5630-cyber
   type: vless
   server: 152.69.226.63
@@ -228,24 +229,22 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
 - name: 🇰🇷 韩国 (South Korea) 21 - mqgg5630-cyber
-  type: vless
-  server: 152.69.226.63
-  port: 25555
-  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
+  type: vmess
+  server: 141.164.34.105
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
-  tls: false
+  tls: true
   skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: 152.69.226.63
+  servername: ''
 - name: 🇰🇷 韩国 (South Korea) 22 - mqgg5630-cyber
   type: vmess
-  server: 141.164.54.56
-  port: 11371
+  server: 158.247.225.206
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -265,32 +264,6 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇰🇷 韩国 (South Korea) 24 - mqgg5630-cyber
-  type: vmess
-  server: 141.164.34.105
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇰🇷 韩国 (South Korea) 25 - mqgg5630-cyber
-  type: vmess
-  server: 132.145.80.230
-  port: 80
-  uuid: 5155860e-d07d-46c3-9128-3afbd84626c7
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /cctv13.m3u8
-    headers:
-      Host: 132.145.80.230
-- name: 🇰🇷 韩国 (South Korea) 26 - mqgg5630-cyber
   type: vless
   server: 152.69.226.63
   port: 25555
@@ -303,10 +276,32 @@ proxies:
     path: /
     headers:
       Host: 152.69.226.63
+- name: 🇰🇷 韩国 (South Korea) 25 - mqgg5630-cyber
+  type: vmess
+  server: 158.247.233.85
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇰🇷 韩国 (South Korea) 26 - mqgg5630-cyber
+  type: vmess
+  server: 158.247.233.85
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 - name: 🇰🇷 韩国 (South Korea) 27 - mqgg5630-cyber
   type: vmess
-  server: 141.164.37.134
-  port: 1270
+  server: 141.164.54.56
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -315,19 +310,16 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇰🇷 韩国 (South Korea) 28 - mqgg5630-cyber
-  type: vless
-  server: 141.164.34.105
-  port: 8443
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  type: vmess
+  server: 158.247.225.206
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: adfstat.yandex.ru
-  client-fingerprint: random
+  servername: ''
 - name: 🇰🇷 韩国 (South Korea) 29 - mqgg5630-cyber
   type: vmess
   server: 158.247.225.206
@@ -341,6 +333,94 @@ proxies:
   servername: ''
 - name: 🇰🇷 韩国 (South Korea) 30 - mqgg5630-cyber
   type: vmess
+  server: 141.164.54.56
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇰🇷 韩国 (South Korea) 31 - mqgg5630-cyber
+  type: vmess
+  server: 158.247.225.206
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇰🇷 韩国 (South Korea) 32 - mqgg5630-cyber
+  type: vmess
+  server: 158.247.233.85
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇰🇷 韩国 (South Korea) 33 - mqgg5630-cyber
+  type: vmess
+  server: 141.164.37.134
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇰🇷 韩国 (South Korea) 34 - mqgg5630-cyber
+  type: vmess
+  server: 158.247.225.206
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 158.247.225.206
+- name: 🇰🇷 韩国 (South Korea) 35 - mqgg5630-cyber
+  type: vmess
+  server: 141.164.54.56
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇰🇷 韩国 (South Korea) 36 - mqgg5630-cyber
+  type: vmess
+  server: 141.164.37.134
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇰🇷 韩国 (South Korea) 37 - mqgg5630-cyber
+  type: vmess
+  server: 141.164.37.134
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇰🇷 韩国 (South Korea) 38 - mqgg5630-cyber
+  type: vmess
   server: 141.164.34.105
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -350,13 +430,143 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇰🇷 韩国 (South Korea) 31 - mqgg5630-cyber
-  type: ss
-  server: 115.161.136.145
-  port: 10099
-  cipher: chacha20-ietf-poly1305
-  password: '12242'
+- name: 🇰🇷 韩国 (South Korea) 39 - mqgg5630-cyber
+  type: vmess
+  server: 141.164.34.105
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇰🇷 韩国 (South Korea) 40 - mqgg5630-cyber
+  type: ss
+  server: 141.164.37.134
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇰🇷 韩国 (South Korea) 41 - mqgg5630-cyber
+  type: vmess
+  server: 158.247.225.206
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇰🇷 韩国 (South Korea) 42 - mqgg5630-cyber
+  type: vmess
+  server: 161.118.136.62
+  port: 23620
+  uuid: 6843fee4-fb63-4e90-bda9-039e68aa0c43
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: ''
+    headers:
+      Host: ''
+- name: 🇰🇷 韩国 (South Korea) 43 - mqgg5630-cyber
+  type: vless
+  server: 203.227.191.97
+  port: 443
+  uuid: a816c16c-e49c-4504-b57c-8b984ba79c65
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: Q_N-kqitydYrE6X3Z4luYHH2YFpE1aIK8sd9hcOP03w
+    short-id: 48a23b8e56c6a285
+  servername: www.apple.com
+  client-fingerprint: firefox
+- name: 🇰🇷 韩国 (South Korea) 44 - mqgg5630-cyber
+  type: vmess
+  server: 141.164.54.56
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇰🇷 韩国 (South Korea) 45 - mqgg5630-cyber
+  type: vless
+  server: 141.164.34.105
+  port: 8443
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: adfstat.yandex.ru
+  client-fingerprint: random
+- name: 🇰🇷 韩国 (South Korea) 46 - mqgg5630-cyber
+  type: vmess
+  server: 141.164.34.105
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇰🇷 韩国 (South Korea) 47 - mqgg5630-cyber
+  type: vmess
+  server: 158.247.233.85
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 158.247.233.85
+- name: 🇰🇷 韩国 (South Korea) 48 - mqgg5630-cyber
+  type: ss
+  server: 158.247.233.85
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇰🇷 韩国 (South Korea) 49 - mqgg5630-cyber
+  type: vmess
+  server: 158.247.233.85
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇰🇷 韩国 (South Korea) 50 - mqgg5630-cyber
+  type: vless
+  server: 203.227.191.97
+  port: 443
+  uuid: a816c16c-e49c-4504-b57c-8b984ba79c65
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: Q_N-kqitydYrE6X3Z4luYHH2YFpE1aIK8sd9hcOP03w
+    short-id: 48a23b8e56c6a285
+  servername: www.apple.com
+  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
@@ -393,6 +603,25 @@ proxy-groups:
   - 🇰🇷 韩国 (South Korea) 29 - mqgg5630-cyber
   - 🇰🇷 韩国 (South Korea) 30 - mqgg5630-cyber
   - 🇰🇷 韩国 (South Korea) 31 - mqgg5630-cyber
+  - 🇰🇷 韩国 (South Korea) 32 - mqgg5630-cyber
+  - 🇰🇷 韩国 (South Korea) 33 - mqgg5630-cyber
+  - 🇰🇷 韩国 (South Korea) 34 - mqgg5630-cyber
+  - 🇰🇷 韩国 (South Korea) 35 - mqgg5630-cyber
+  - 🇰🇷 韩国 (South Korea) 36 - mqgg5630-cyber
+  - 🇰🇷 韩国 (South Korea) 37 - mqgg5630-cyber
+  - 🇰🇷 韩国 (South Korea) 38 - mqgg5630-cyber
+  - 🇰🇷 韩国 (South Korea) 39 - mqgg5630-cyber
+  - 🇰🇷 韩国 (South Korea) 40 - mqgg5630-cyber
+  - 🇰🇷 韩国 (South Korea) 41 - mqgg5630-cyber
+  - 🇰🇷 韩国 (South Korea) 42 - mqgg5630-cyber
+  - 🇰🇷 韩国 (South Korea) 43 - mqgg5630-cyber
+  - 🇰🇷 韩国 (South Korea) 44 - mqgg5630-cyber
+  - 🇰🇷 韩国 (South Korea) 45 - mqgg5630-cyber
+  - 🇰🇷 韩国 (South Korea) 46 - mqgg5630-cyber
+  - 🇰🇷 韩国 (South Korea) 47 - mqgg5630-cyber
+  - 🇰🇷 韩国 (South Korea) 48 - mqgg5630-cyber
+  - 🇰🇷 韩国 (South Korea) 49 - mqgg5630-cyber
+  - 🇰🇷 韩国 (South Korea) 50 - mqgg5630-cyber
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -429,5 +658,24 @@ proxy-groups:
   - 🇰🇷 韩国 (South Korea) 29 - mqgg5630-cyber
   - 🇰🇷 韩国 (South Korea) 30 - mqgg5630-cyber
   - 🇰🇷 韩国 (South Korea) 31 - mqgg5630-cyber
+  - 🇰🇷 韩国 (South Korea) 32 - mqgg5630-cyber
+  - 🇰🇷 韩国 (South Korea) 33 - mqgg5630-cyber
+  - 🇰🇷 韩国 (South Korea) 34 - mqgg5630-cyber
+  - 🇰🇷 韩国 (South Korea) 35 - mqgg5630-cyber
+  - 🇰🇷 韩国 (South Korea) 36 - mqgg5630-cyber
+  - 🇰🇷 韩国 (South Korea) 37 - mqgg5630-cyber
+  - 🇰🇷 韩国 (South Korea) 38 - mqgg5630-cyber
+  - 🇰🇷 韩国 (South Korea) 39 - mqgg5630-cyber
+  - 🇰🇷 韩国 (South Korea) 40 - mqgg5630-cyber
+  - 🇰🇷 韩国 (South Korea) 41 - mqgg5630-cyber
+  - 🇰🇷 韩国 (South Korea) 42 - mqgg5630-cyber
+  - 🇰🇷 韩国 (South Korea) 43 - mqgg5630-cyber
+  - 🇰🇷 韩国 (South Korea) 44 - mqgg5630-cyber
+  - 🇰🇷 韩国 (South Korea) 45 - mqgg5630-cyber
+  - 🇰🇷 韩国 (South Korea) 46 - mqgg5630-cyber
+  - 🇰🇷 韩国 (South Korea) 47 - mqgg5630-cyber
+  - 🇰🇷 韩国 (South Korea) 48 - mqgg5630-cyber
+  - 🇰🇷 韩国 (South Korea) 49 - mqgg5630-cyber
+  - 🇰🇷 韩国 (South Korea) 50 - mqgg5630-cyber
 rules:
 - MATCH,PROXIES
