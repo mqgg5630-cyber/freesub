@@ -17,15 +17,7 @@ proxies:
     short-id: ca82ffe0b09674f2
   servername: cloudflare.com
   client-fingerprint: random
-- name: 🇹🇼 中国台湾 (Taiwan) 02 (家宽) - mqgg5630-cyber
-  type: trojan
-  server: iikk.j7qe.47mb.a.rros.cc
-  port: 9444
-  password: V9uirQlKS-ZRd4jw9MbQI9HsMQbyeMo4VHWtfXIj6sk
-  udp: true
-  sni: iikk.j7qe.47mb.a.rros.cc
-  skip-cert-verify: true
-- name: 🇺🇸 美国 (United States) 03 (家宽) - mqgg5630-cyber
+- name: 🇺🇸 美国 (United States) 02 (家宽) - mqgg5630-cyber
   type: vless
   server: 66.132.239.9
   port: 1443
@@ -39,6 +31,14 @@ proxies:
     short-id: c0056ef5
   servername: v1-dy.ixigua.com
   client-fingerprint: firefox
+- name: 🇹🇼 中国台湾 (Taiwan) 03 (家宽) - mqgg5630-cyber
+  type: trojan
+  server: iikk.j7qe.47mb.a.rros.cc
+  port: 9444
+  password: V9uirQlKS-ZRd4jw9MbQI9HsMQbyeMo4VHWtfXIj6sk
+  udp: true
+  sni: iikk.j7qe.47mb.a.rros.cc
+  skip-cert-verify: true
 - name: 🇺🇸 美国 (United States) 04 (家宽) - mqgg5630-cyber
   type: vless
   server: 2.27.243.120
@@ -54,8 +54,8 @@ proxy-groups:
   proxies:
   - AUTO
   - 🇭🇰 中国香港 (Hong Kong) 01 (家宽) - mqgg5630-cyber
-  - 🇹🇼 中国台湾 (Taiwan) 02 (家宽) - mqgg5630-cyber
-  - 🇺🇸 美国 (United States) 03 (家宽) - mqgg5630-cyber
+  - 🇺🇸 美国 (United States) 02 (家宽) - mqgg5630-cyber
+  - 🇹🇼 中国台湾 (Taiwan) 03 (家宽) - mqgg5630-cyber
   - 🇺🇸 美国 (United States) 04 (家宽) - mqgg5630-cyber
 - name: AUTO
   type: url-test
@@ -63,8 +63,8 @@ proxy-groups:
   interval: 300
   proxies:
   - 🇭🇰 中国香港 (Hong Kong) 01 (家宽) - mqgg5630-cyber
-  - 🇹🇼 中国台湾 (Taiwan) 02 (家宽) - mqgg5630-cyber
-  - 🇺🇸 美国 (United States) 03 (家宽) - mqgg5630-cyber
+  - 🇺🇸 美国 (United States) 02 (家宽) - mqgg5630-cyber
+  - 🇹🇼 中国台湾 (Taiwan) 03 (家宽) - mqgg5630-cyber
   - 🇺🇸 美国 (United States) 04 (家宽) - mqgg5630-cyber
 rules:
 - MATCH,PROXIES
