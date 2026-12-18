@@ -13,7 +13,9 @@
         "🇸🇰 SK 03 - mqgg5630-cyber",
         "🇸🇰 SK 04 - mqgg5630-cyber",
         "🇸🇰 SK 05 - mqgg5630-cyber",
-        "🇸🇰 SK 06 - mqgg5630-cyber"
+        "🇸🇰 SK 06 - mqgg5630-cyber",
+        "🇸🇰 SK 07 - mqgg5630-cyber",
+        "🇸🇰 SK 08 - mqgg5630-cyber"
       ]
     },
     {
@@ -25,7 +27,9 @@
         "🇸🇰 SK 03 - mqgg5630-cyber",
         "🇸🇰 SK 04 - mqgg5630-cyber",
         "🇸🇰 SK 05 - mqgg5630-cyber",
-        "🇸🇰 SK 06 - mqgg5630-cyber"
+        "🇸🇰 SK 06 - mqgg5630-cyber",
+        "🇸🇰 SK 07 - mqgg5630-cyber",
+        "🇸🇰 SK 08 - mqgg5630-cyber"
       ],
       "url": "https://www.google.com/generate_204",
       "interval": "5m"
@@ -81,17 +85,25 @@
       }
     },
     {
-      "type": "vmess",
+      "type": "vless",
       "tag": "🇸🇰 SK 04 - mqgg5630-cyber",
-      "server": "178.83.150.8",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "alter_id": 0,
+      "server": "178.83.150.16",
+      "server_port": 52014,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "178.83.150.8",
-        "insecure": true
+        "server_name": "cloudflare.com",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "random"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
+        }
       }
     },
     {
@@ -111,6 +123,34 @@
     {
       "type": "vmess",
       "tag": "🇸🇰 SK 06 - mqgg5630-cyber",
+      "server": "178.83.150.8",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "alter_id": 0,
+      "tls": {
+        "enabled": true,
+        "server_name": "178.83.150.8",
+        "insecure": true
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇸🇰 SK 07 - mqgg5630-cyber",
+      "server": "178.83.150.8",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "alter_id": 0,
+      "tls": {
+        "enabled": true,
+        "server_name": "178.83.150.8",
+        "insecure": true
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇸🇰 SK 08 - mqgg5630-cyber",
       "server": "178.83.150.6",
       "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
