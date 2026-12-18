@@ -6,6 +6,14 @@ log-level: info
 proxies:
 - name: 🇹🇼 中国台湾 (Taiwan) 01 (家宽) - mqgg5630-cyber
   type: trojan
+  server: pqhinet.lajichang.xyz
+  port: 2053
+  password: 847a3355-7d5e-4dc7-a7e4-a0c5ab9b8aa1
+  udp: true
+  sni: bing.com
+  skip-cert-verify: true
+- name: 🇹🇼 中国台湾 (Taiwan) 02 (家宽) - mqgg5630-cyber
+  type: trojan
   server: iikk.j7qe.47mb.a.rros.cc
   port: 9444
   password: V9uirQlKS-ZRd4jw9MbQI9HsMQbyeMo4VHWtfXIj6sk
@@ -18,11 +26,13 @@ proxy-groups:
   proxies:
   - AUTO
   - 🇹🇼 中国台湾 (Taiwan) 01 (家宽) - mqgg5630-cyber
+  - 🇹🇼 中国台湾 (Taiwan) 02 (家宽) - mqgg5630-cyber
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
   - 🇹🇼 中国台湾 (Taiwan) 01 (家宽) - mqgg5630-cyber
+  - 🇹🇼 中国台湾 (Taiwan) 02 (家宽) - mqgg5630-cyber
 rules:
 - MATCH,PROXIES

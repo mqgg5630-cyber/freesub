@@ -5,13 +5,6 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇫🇮 FI 01 - mqgg5630-cyber
-  type: ss
-  server: 107.149.35.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇫🇮 FI 02 - mqgg5630-cyber
   type: vless
   server: 45.15.165.61
   port: 443
@@ -25,6 +18,20 @@ proxies:
     short-id: 2d68a3ea032368b8
   servername: fi.nepulsed.org
   client-fingerprint: chrome
+- name: 🇫🇮 FI 02 - mqgg5630-cyber
+  type: vless
+  server: 109.66.98.89
+  port: 443
+  uuid: e21179eb-07f0-4ca9-85ad-85abb02f5275
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: pRGxN6c1wER3m2BhOVxEO0JCJSOcXzJra5M4JUq2Vgs
+    short-id: e4df9a46ae4246b7
+  servername: f0d6a8t.fi11.hopnode.icu
+  client-fingerprint: chrome
 - name: 🇫🇮 FI 03 - mqgg5630-cyber
   type: ss
   server: 213.176.92.148
@@ -32,6 +39,27 @@ proxies:
   cipher: aes-256-gcm
   password: DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY=
   udp: true
+- name: 🇫🇮 FI 04 - mqgg5630-cyber
+  type: ss
+  server: 107.149.35.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇫🇮 FI 05 - mqgg5630-cyber
+  type: vless
+  server: 45.15.165.61
+  port: 443
+  uuid: fab71197-5598-4a76-bbae-2fa987aee399
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: vihCsS0IvXMalJr3bUn2f85Y598_IVXfYSV7OFG6Pz0
+    short-id: 2d68a3ea032368b8
+  servername: fi.nepulsed.org
+  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
@@ -40,6 +68,8 @@ proxy-groups:
   - 🇫🇮 FI 01 - mqgg5630-cyber
   - 🇫🇮 FI 02 - mqgg5630-cyber
   - 🇫🇮 FI 03 - mqgg5630-cyber
+  - 🇫🇮 FI 04 - mqgg5630-cyber
+  - 🇫🇮 FI 05 - mqgg5630-cyber
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -48,5 +78,7 @@ proxy-groups:
   - 🇫🇮 FI 01 - mqgg5630-cyber
   - 🇫🇮 FI 02 - mqgg5630-cyber
   - 🇫🇮 FI 03 - mqgg5630-cyber
+  - 🇫🇮 FI 04 - mqgg5630-cyber
+  - 🇫🇮 FI 05 - mqgg5630-cyber
 rules:
 - MATCH,PROXIES

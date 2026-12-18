@@ -5,12 +5,13 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇭🇰 中国香港 (Hong Kong) 01 - mqgg5630-cyber
-  type: ss
-  server: 47.242.116.137
-  port: 10612
-  cipher: aes-256-gcm
-  password: DdJqjGAQ8QZzgSOn4rU/KG3zsNm+SVrDE3wMWxVlHt8=
+  type: trojan
+  server: 185.14.47.138
+  port: 443
+  password: UX82473651
   udp: true
+  sni: peaceful-lamprey.otter826.click
+  skip-cert-verify: true
 - name: 🇭🇰 中国香港 (Hong Kong) 02 - mqgg5630-cyber
   type: vmess
   server: 151.247.44.15
@@ -21,10 +22,10 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 - name: 🇭🇰 中国香港 (Hong Kong) 03 - mqgg5630-cyber
   type: vmess
-  server: 151.247.44.15
+  server: 151.247.44.6
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -35,7 +36,7 @@ proxies:
   servername: ''
 - name: 🇭🇰 中国香港 (Hong Kong) 04 - mqgg5630-cyber
   type: vmess
-  server: 151.247.44.17
+  server: 87.83.171.8
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -46,7 +47,7 @@ proxies:
   servername: ''
 - name: 🇭🇰 中国香港 (Hong Kong) 05 - mqgg5630-cyber
   type: vmess
-  server: 87.83.171.8
+  server: 151.247.44.17
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -56,34 +57,17 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇭🇰 中国香港 (Hong Kong) 06 - mqgg5630-cyber
-  type: vless
-  server: 151.247.44.7
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  type: vmess
+  server: 151.247.44.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: random
+  servername: xmfhlpy.com
 - name: 🇭🇰 中国香港 (Hong Kong) 07 - mqgg5630-cyber
-  type: vless
-  server: 151.247.44.7
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: random
-- name: 🇭🇰 中国香港 (Hong Kong) 08 - mqgg5630-cyber
   type: vmess
   server: 87.83.171.8
   port: 1270
@@ -94,7 +78,250 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
+- name: 🇭🇰 中国香港 (Hong Kong) 08 - mqgg5630-cyber
+  type: vmess
+  server: 151.247.44.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
 - name: 🇭🇰 中国香港 (Hong Kong) 09 - mqgg5630-cyber
+  type: vmess
+  server: 87.83.171.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇭🇰 中国香港 (Hong Kong) 10 - mqgg5630-cyber
+  type: vmess
+  server: 151.247.44.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇭🇰 中国香港 (Hong Kong) 11 - mqgg5630-cyber
+  type: vless
+  server: 151.247.44.7
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: chrome
+- name: 🇭🇰 中国香港 (Hong Kong) 12 - mqgg5630-cyber
+  type: vmess
+  server: 151.247.44.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇭🇰 中国香港 (Hong Kong) 13 - mqgg5630-cyber
+  type: vmess
+  server: 151.247.44.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇭🇰 中国香港 (Hong Kong) 14 - mqgg5630-cyber
+  type: ss
+  server: 151.247.44.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇭🇰 中国香港 (Hong Kong) 15 - mqgg5630-cyber
+  type: vmess
+  server: 87.83.171.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇭🇰 中国香港 (Hong Kong) 16 - mqgg5630-cyber
+  type: vmess
+  server: 151.247.44.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇭🇰 中国香港 (Hong Kong) 17 - mqgg5630-cyber
+  type: vmess
+  server: 151.247.44.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇭🇰 中国香港 (Hong Kong) 18 - mqgg5630-cyber
+  type: vmess
+  server: 151.247.44.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇭🇰 中国香港 (Hong Kong) 19 - mqgg5630-cyber
+  type: vmess
+  server: 151.247.44.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇭🇰 中国香港 (Hong Kong) 20 - mqgg5630-cyber
+  type: trojan
+  server: 185.14.47.138
+  port: 443
+  password: UX82473651
+  udp: true
+  sni: peaceful-lamprey.otter826.click
+  skip-cert-verify: true
+- name: 🇭🇰 中国香港 (Hong Kong) 21 - mqgg5630-cyber
+  type: vless
+  server: 151.247.44.16
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: chrome
+- name: 🇭🇰 中国香港 (Hong Kong) 22 - mqgg5630-cyber
+  type: vmess
+  server: 151.247.44.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇭🇰 中国香港 (Hong Kong) 23 - mqgg5630-cyber
+  type: vless
+  server: 151.247.44.7
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+- name: 🇭🇰 中国香港 (Hong Kong) 24 - mqgg5630-cyber
+  type: vless
+  server: 151.247.44.7
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: firefox
+- name: 🇭🇰 中国香港 (Hong Kong) 25 - mqgg5630-cyber
+  type: ss
+  server: 151.247.44.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇭🇰 中国香港 (Hong Kong) 26 - mqgg5630-cyber
+  type: vmess
+  server: 87.83.171.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇭🇰 中国香港 (Hong Kong) 27 - mqgg5630-cyber
+  type: vmess
+  server: 151.247.44.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇭🇰 中国香港 (Hong Kong) 28 - mqgg5630-cyber
+  type: vmess
+  server: 87.83.171.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇭🇰 中国香港 (Hong Kong) 29 - mqgg5630-cyber
+  type: vmess
+  server: 151.247.44.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇭🇰 中国香港 (Hong Kong) 30 - mqgg5630-cyber
   type: vless
   server: 151.247.44.16
   port: 52014
@@ -108,221 +335,9 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: random
-- name: 🇭🇰 中国香港 (Hong Kong) 10 - mqgg5630-cyber
-  type: vmess
-  server: 151.247.44.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇭🇰 中国香港 (Hong Kong) 11 - mqgg5630-cyber
-  type: vmess
-  server: 151.247.44.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇭🇰 中国香港 (Hong Kong) 12 - mqgg5630-cyber
-  type: vmess
-  server: 151.247.44.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇭🇰 中国香港 (Hong Kong) 13 - mqgg5630-cyber
-  type: vless
-  server: 91.199.84.134
-  port: 443
-  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ekb.eg
-- name: 🇭🇰 中国香港 (Hong Kong) 14 - mqgg5630-cyber
-  type: vmess
-  server: 151.247.44.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇭🇰 中国香港 (Hong Kong) 15 - mqgg5630-cyber
-  type: trojan
-  server: 185.14.47.138
-  port: 443
-  password: UX82473651
-  udp: true
-  sni: peaceful-lamprey.otter826.click
-  skip-cert-verify: true
-- name: 🇭🇰 中国香港 (Hong Kong) 16 - mqgg5630-cyber
-  type: vmess
-  server: 151.247.44.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇭🇰 中国香港 (Hong Kong) 17 - mqgg5630-cyber
-  type: trojan
-  server: 185.14.47.138
-  port: 443
-  password: UX82473651
-  udp: true
-  sni: peaceful-lamprey.otter826.click
-  skip-cert-verify: true
-- name: 🇭🇰 中国香港 (Hong Kong) 18 - mqgg5630-cyber
-  type: trojan
-  server: peaceful-lamprey.otter826.click
-  port: 443
-  password: UX82473651
-  udp: true
-  sni: peaceful-lamprey.otter826.click
-  skip-cert-verify: true
-- name: 🇭🇰 中国香港 (Hong Kong) 19 - mqgg5630-cyber
-  type: vmess
-  server: 151.247.44.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇭🇰 中国香港 (Hong Kong) 20 - mqgg5630-cyber
-  type: ss
-  server: 151.247.44.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇭🇰 中国香港 (Hong Kong) 21 - mqgg5630-cyber
-  type: vmess
-  server: 87.83.171.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 87.83.171.8
-- name: 🇭🇰 中国香港 (Hong Kong) 22 - mqgg5630-cyber
-  type: vmess
-  server: 87.83.171.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇭🇰 中国香港 (Hong Kong) 23 - mqgg5630-cyber
-  type: vmess
-  server: 87.83.171.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇭🇰 中国香港 (Hong Kong) 24 - mqgg5630-cyber
-  type: vmess
-  server: 151.247.44.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇭🇰 中国香港 (Hong Kong) 25 - mqgg5630-cyber
-  type: vmess
-  server: 87.83.171.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 87.83.171.8
-- name: 🇭🇰 中国香港 (Hong Kong) 26 - mqgg5630-cyber
-  type: vmess
-  server: 151.247.44.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇭🇰 中国香港 (Hong Kong) 27 - mqgg5630-cyber
-  type: ss
-  server: 151.247.44.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇭🇰 中国香港 (Hong Kong) 28 - mqgg5630-cyber
-  type: vmess
-  server: 151.247.44.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇭🇰 中国香港 (Hong Kong) 29 - mqgg5630-cyber
-  type: vmess
-  server: 87.83.171.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇭🇰 中国香港 (Hong Kong) 30 - mqgg5630-cyber
-  type: vmess
-  server: 151.247.44.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
 - name: 🇭🇰 中国香港 (Hong Kong) 31 - mqgg5630-cyber
   type: vmess
-  server: 151.247.44.15
+  server: 151.247.44.6
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -332,19 +347,16 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇭🇰 中国香港 (Hong Kong) 32 - mqgg5630-cyber
-  type: vless
-  server: 151.247.44.7
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  type: vmess
+  server: 151.247.44.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: chrome
+  servername: ''
 - name: 🇭🇰 中国香港 (Hong Kong) 33 - mqgg5630-cyber
   type: vless
   server: 151.247.44.7
@@ -358,11 +370,11 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: chrome
+  client-fingerprint: firefox
 - name: 🇭🇰 中国香港 (Hong Kong) 34 - mqgg5630-cyber
   type: vmess
-  server: 151.247.44.6
-  port: 11371
+  server: 87.83.171.8
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -372,7 +384,7 @@ proxies:
   servername: ''
 - name: 🇭🇰 中国香港 (Hong Kong) 35 - mqgg5630-cyber
   type: vmess
-  server: 151.247.44.17
+  server: 151.247.44.8
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -394,7 +406,7 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: firefox
+  client-fingerprint: chrome
 - name: 🇭🇰 中国香港 (Hong Kong) 37 - mqgg5630-cyber
   type: vmess
   server: 87.83.171.8
@@ -405,70 +417,30 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 - name: 🇭🇰 中国香港 (Hong Kong) 38 - mqgg5630-cyber
-  type: ss
-  server: 151.247.44.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  type: vmess
+  server: 151.247.44.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 - name: 🇭🇰 中国香港 (Hong Kong) 39 - mqgg5630-cyber
   type: vmess
-  server: 151.247.44.15
-  port: 11371
+  server: 151.247.44.17
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
 - name: 🇭🇰 中国香港 (Hong Kong) 40 - mqgg5630-cyber
-  type: vmess
-  server: 151.247.44.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇭🇰 中国香港 (Hong Kong) 41 - mqgg5630-cyber
-  type: vmess
-  server: 151.247.44.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇭🇰 中国香港 (Hong Kong) 42 - mqgg5630-cyber
-  type: vmess
-  server: 87.83.171.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇭🇰 中国香港 (Hong Kong) 43 - mqgg5630-cyber
-  type: vmess
-  server: 151.247.44.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇭🇰 中国香港 (Hong Kong) 44 - mqgg5630-cyber
   type: vless
   server: 151.247.44.16
   port: 52014
@@ -481,11 +453,53 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: chrome
+  client-fingerprint: firefox
+- name: 🇭🇰 中国香港 (Hong Kong) 41 - mqgg5630-cyber
+  type: vmess
+  server: 151.247.44.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇭🇰 中国香港 (Hong Kong) 42 - mqgg5630-cyber
+  type: vmess
+  server: 151.247.44.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇭🇰 中国香港 (Hong Kong) 43 - mqgg5630-cyber
+  type: vmess
+  server: 151.247.44.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇭🇰 中国香港 (Hong Kong) 44 - mqgg5630-cyber
+  type: vless
+  server: 91.199.84.134
+  port: 443
+  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ekb.eg
 - name: 🇭🇰 中国香港 (Hong Kong) 45 - mqgg5630-cyber
   type: vmess
-  server: 87.83.171.8
-  port: 1270
+  server: 151.247.44.15
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -494,25 +508,6 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇭🇰 中国香港 (Hong Kong) 46 - mqgg5630-cyber
-  type: trojan
-  server: 185.14.47.138
-  port: 443
-  password: UX82473651
-  udp: true
-  sni: peaceful-lamprey.otter826.click
-  skip-cert-verify: true
-- name: 🇭🇰 中国香港 (Hong Kong) 47 - mqgg5630-cyber
-  type: vmess
-  server: 87.83.171.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇭🇰 中国香港 (Hong Kong) 48 - mqgg5630-cyber
   type: vless
   server: 151.247.44.7
   port: 52014
@@ -525,8 +520,19 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: firefox
-- name: 🇭🇰 中国香港 (Hong Kong) 49 - mqgg5630-cyber
+  client-fingerprint: chrome
+- name: 🇭🇰 中国香港 (Hong Kong) 47 - mqgg5630-cyber
+  type: vmess
+  server: 151.247.44.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇭🇰 中国香港 (Hong Kong) 48 - mqgg5630-cyber
   type: vmess
   server: 151.247.44.8
   port: 1270
@@ -536,17 +542,32 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇭🇰 中国香港 (Hong Kong) 50 - mqgg5630-cyber
-  type: ss
-  server: 38.207.142.92
-  port: 3443
-  cipher: chacha20-ietf-poly1305
-  password: woHsND8gRnonokyrw9G0NjfOvmd5IWpsEZZWKfHY2jM
-  udp: true
-- name: 🇭🇰 中国香港 (Hong Kong) 51 - mqgg5630-cyber
+  servername: ''
+- name: 🇭🇰 中国香港 (Hong Kong) 49 - mqgg5630-cyber
   type: vmess
   server: 151.247.44.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇭🇰 中国香港 (Hong Kong) 50 - mqgg5630-cyber
+  type: vmess
+  server: 151.247.44.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇭🇰 中国香港 (Hong Kong) 51 - mqgg5630-cyber
+  type: vmess
+  server: 151.247.44.8
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -565,41 +586,8 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
-- name: 🇭🇰 中国香港 (Hong Kong) 53 - mqgg5630-cyber
-  type: vmess
-  server: 151.247.44.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇭🇰 中国香港 (Hong Kong) 54 - mqgg5630-cyber
-  type: vmess
-  server: 151.247.44.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
   servername: xmfhlpy.com
-- name: 🇭🇰 中国香港 (Hong Kong) 55 - mqgg5630-cyber
-  type: vmess
-  server: 87.83.171.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇭🇰 中国香港 (Hong Kong) 56 - mqgg5630-cyber
+- name: 🇭🇰 中国香港 (Hong Kong) 53 - mqgg5630-cyber
   type: trojan
   server: peaceful-lamprey.otter826.click
   port: 443
@@ -607,166 +595,7 @@ proxies:
   udp: true
   sni: peaceful-lamprey.otter826.click
   skip-cert-verify: true
-- name: 🇭🇰 中国香港 (Hong Kong) 57 - mqgg5630-cyber
-  type: vmess
-  server: 87.83.171.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 87.83.171.8
-- name: 🇭🇰 中国香港 (Hong Kong) 58 - mqgg5630-cyber
-  type: vless
-  server: 151.247.44.16
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: chrome
-- name: 🇭🇰 中国香港 (Hong Kong) 59 - mqgg5630-cyber
-  type: vmess
-  server: 151.247.44.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇭🇰 中国香港 (Hong Kong) 60 - mqgg5630-cyber
-  type: vmess
-  server: 151.247.44.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇭🇰 中国香港 (Hong Kong) 61 - mqgg5630-cyber
-  type: vless
-  server: 87.83.105.68
-  port: 443
-  uuid: 003be168-dcbe-4039-84c3-4af09cf9935e
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: 6xlfoa6iSWENBzvPi1Ia6ye4aPlY0PerAcdYT46GBTM
-    short-id: 25a7c4da
-  servername: v1-dy.ixigua.com
-  client-fingerprint: firefox
-- name: 🇭🇰 中国香港 (Hong Kong) 62 - mqgg5630-cyber
-  type: trojan
-  server: 185.14.47.138
-  port: 443
-  password: UX82473651
-  udp: true
-  sni: peaceful-lamprey.otter826.click
-  skip-cert-verify: true
-- name: 🇭🇰 中国香港 (Hong Kong) 63 - mqgg5630-cyber
-  type: vmess
-  server: 151.247.44.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇭🇰 中国香港 (Hong Kong) 64 - mqgg5630-cyber
-  type: vmess
-  server: 151.247.44.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇭🇰 中国香港 (Hong Kong) 65 - mqgg5630-cyber
-  type: vless
-  server: 210.0.244.253
-  port: 443
-  uuid: 29bd7fe5-59dd-4f34-becf-36b2f8527c52
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: sHpcftFhtFlGhECuIQAzBTu2Cu2mrKF2Gs6rpSKIsUE
-    short-id: ca82ffe0b09674f2
-  servername: cloudflare.com
-  client-fingerprint: chrome
-- name: 🇭🇰 中国香港 (Hong Kong) 66 - mqgg5630-cyber
-  type: vmess
-  server: 151.247.44.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇭🇰 中国香港 (Hong Kong) 67 - mqgg5630-cyber
-  type: vmess
-  server: 87.83.171.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇭🇰 中国香港 (Hong Kong) 68 - mqgg5630-cyber
-  type: vmess
-  server: 151.247.44.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇭🇰 中国香港 (Hong Kong) 69 - mqgg5630-cyber
-  type: vmess
-  server: 87.83.171.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇭🇰 中国香港 (Hong Kong) 70 - mqgg5630-cyber
-  type: vmess
-  server: 151.247.44.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇭🇰 中国香港 (Hong Kong) 71 - mqgg5630-cyber
+- name: 🇭🇰 中国香港 (Hong Kong) 54 - mqgg5630-cyber
   type: vless
   server: 151.247.44.7
   port: 52014
@@ -780,10 +609,21 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: random
-- name: 🇭🇰 中国香港 (Hong Kong) 72 - mqgg5630-cyber
+- name: 🇭🇰 中国香港 (Hong Kong) 55 - mqgg5630-cyber
   type: vmess
-  server: 151.247.44.6
-  port: 11371
+  server: 151.247.44.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇭🇰 中国香港 (Hong Kong) 56 - mqgg5630-cyber
+  type: vmess
+  server: 151.247.44.17
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -791,51 +631,26 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇭🇰 中国香港 (Hong Kong) 73 - mqgg5630-cyber
+- name: 🇭🇰 中国香港 (Hong Kong) 57 - mqgg5630-cyber
+  type: vmess
+  server: 151.247.44.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇭🇰 中国香港 (Hong Kong) 58 - mqgg5630-cyber
   type: trojan
-  server: peaceful-lamprey.otter826.click
+  server: 185.14.47.138
   port: 443
   password: UX82473651
   udp: true
   sni: peaceful-lamprey.otter826.click
   skip-cert-verify: true
-- name: 🇭🇰 中国香港 (Hong Kong) 74 - mqgg5630-cyber
-  type: vless
-  server: 151.247.44.7
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: firefox
-- name: 🇭🇰 中国香港 (Hong Kong) 75 - mqgg5630-cyber
-  type: vmess
-  server: 151.247.44.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇭🇰 中国香港 (Hong Kong) 76 - mqgg5630-cyber
-  type: vmess
-  server: 151.247.44.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇭🇰 中国香港 (Hong Kong) 77 - mqgg5630-cyber
+- name: 🇭🇰 中国香港 (Hong Kong) 59 - mqgg5630-cyber
   type: vmess
   server: 87.83.171.8
   port: 1270
@@ -845,8 +660,129 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 87.83.171.8
-- name: 🇭🇰 中国香港 (Hong Kong) 78 - mqgg5630-cyber
+  servername: ''
+- name: 🇭🇰 中国香港 (Hong Kong) 60 - mqgg5630-cyber
+  type: ss
+  server: 38.207.142.92
+  port: 3443
+  cipher: chacha20-ietf-poly1305
+  password: woHsND8gRnonokyrw9G0NjfOvmd5IWpsEZZWKfHY2jM
+  udp: true
+- name: 🇭🇰 中国香港 (Hong Kong) 61 - mqgg5630-cyber
+  type: vmess
+  server: 87.83.171.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇭🇰 中国香港 (Hong Kong) 62 - mqgg5630-cyber
+  type: trojan
+  server: 185.14.47.138
+  port: 443
+  password: UX82473651
+  udp: true
+  sni: peaceful-lamprey.otter826.click
+  skip-cert-verify: true
+- name: 🇭🇰 中国香港 (Hong Kong) 63 - mqgg5630-cyber
+  type: vless
+  server: 210.0.244.253
+  port: 443
+  uuid: 29bd7fe5-59dd-4f34-becf-36b2f8527c52
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: sHpcftFhtFlGhECuIQAzBTu2Cu2mrKF2Gs6rpSKIsUE
+    short-id: ca82ffe0b09674f2
+  servername: cloudflare.com
+  client-fingerprint: chrome
+- name: 🇭🇰 中国香港 (Hong Kong) 64 - mqgg5630-cyber
+  type: trojan
+  server: peaceful-lamprey.otter826.click
+  port: 443
+  password: UX82473651
+  udp: true
+  sni: peaceful-lamprey.otter826.click
+  skip-cert-verify: true
+- name: 🇭🇰 中国香港 (Hong Kong) 65 - mqgg5630-cyber
+  type: vmess
+  server: 87.83.171.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇭🇰 中国香港 (Hong Kong) 66 - mqgg5630-cyber
+  type: vmess
+  server: 151.247.44.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇭🇰 中国香港 (Hong Kong) 67 - mqgg5630-cyber
+  type: vmess
+  server: 151.247.44.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇭🇰 中国香港 (Hong Kong) 68 - mqgg5630-cyber
+  type: trojan
+  server: 185.14.47.138
+  port: 443
+  password: UX82473651
+  udp: true
+  sni: peaceful-lamprey.otter826.click
+  skip-cert-verify: true
+- name: 🇭🇰 中国香港 (Hong Kong) 69 - mqgg5630-cyber
+  type: vmess
+  server: 151.247.44.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇭🇰 中国香港 (Hong Kong) 70 - mqgg5630-cyber
+  type: vmess
+  server: 87.83.171.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇭🇰 中国香港 (Hong Kong) 71 - mqgg5630-cyber
+  type: vmess
+  server: 151.247.44.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇭🇰 中国香港 (Hong Kong) 72 - mqgg5630-cyber
   type: vmess
   server: 151.247.44.8
   port: 1270
@@ -857,31 +793,9 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇭🇰 中国香港 (Hong Kong) 79 - mqgg5630-cyber
+- name: 🇭🇰 中国香港 (Hong Kong) 73 - mqgg5630-cyber
   type: vmess
-  server: 151.247.44.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇭🇰 中国香港 (Hong Kong) 80 - mqgg5630-cyber
-  type: vmess
-  server: 151.247.44.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇭🇰 中国香港 (Hong Kong) 81 - mqgg5630-cyber
-  type: vmess
-  server: 151.247.44.17
+  server: 151.247.44.8
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -968,14 +882,6 @@ proxy-groups:
   - 🇭🇰 中国香港 (Hong Kong) 71 - mqgg5630-cyber
   - 🇭🇰 中国香港 (Hong Kong) 72 - mqgg5630-cyber
   - 🇭🇰 中国香港 (Hong Kong) 73 - mqgg5630-cyber
-  - 🇭🇰 中国香港 (Hong Kong) 74 - mqgg5630-cyber
-  - 🇭🇰 中国香港 (Hong Kong) 75 - mqgg5630-cyber
-  - 🇭🇰 中国香港 (Hong Kong) 76 - mqgg5630-cyber
-  - 🇭🇰 中国香港 (Hong Kong) 77 - mqgg5630-cyber
-  - 🇭🇰 中国香港 (Hong Kong) 78 - mqgg5630-cyber
-  - 🇭🇰 中国香港 (Hong Kong) 79 - mqgg5630-cyber
-  - 🇭🇰 中国香港 (Hong Kong) 80 - mqgg5630-cyber
-  - 🇭🇰 中国香港 (Hong Kong) 81 - mqgg5630-cyber
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -1054,13 +960,5 @@ proxy-groups:
   - 🇭🇰 中国香港 (Hong Kong) 71 - mqgg5630-cyber
   - 🇭🇰 中国香港 (Hong Kong) 72 - mqgg5630-cyber
   - 🇭🇰 中国香港 (Hong Kong) 73 - mqgg5630-cyber
-  - 🇭🇰 中国香港 (Hong Kong) 74 - mqgg5630-cyber
-  - 🇭🇰 中国香港 (Hong Kong) 75 - mqgg5630-cyber
-  - 🇭🇰 中国香港 (Hong Kong) 76 - mqgg5630-cyber
-  - 🇭🇰 中国香港 (Hong Kong) 77 - mqgg5630-cyber
-  - 🇭🇰 中国香港 (Hong Kong) 78 - mqgg5630-cyber
-  - 🇭🇰 中国香港 (Hong Kong) 79 - mqgg5630-cyber
-  - 🇭🇰 中国香港 (Hong Kong) 80 - mqgg5630-cyber
-  - 🇭🇰 中国香港 (Hong Kong) 81 - mqgg5630-cyber
 rules:
 - MATCH,PROXIES

@@ -16,19 +16,49 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇪🇬 EG 02 - mqgg5630-cyber
-  type: vless
-  server: 87.83.235.7
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  type: vmess
+  server: 87.83.235.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: random
+  servername: ''
+- name: 🇪🇬 EG 03 - mqgg5630-cyber
+  type: vmess
+  server: 87.83.235.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 87.83.235.15
+- name: 🇪🇬 EG 04 - mqgg5630-cyber
+  type: vmess
+  server: 87.83.235.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇪🇬 EG 05 - mqgg5630-cyber
+  type: vmess
+  server: 87.83.235.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 87.83.235.15
 proxy-groups:
 - name: PROXIES
   type: select
@@ -36,6 +66,9 @@ proxy-groups:
   - AUTO
   - 🇪🇬 EG 01 - mqgg5630-cyber
   - 🇪🇬 EG 02 - mqgg5630-cyber
+  - 🇪🇬 EG 03 - mqgg5630-cyber
+  - 🇪🇬 EG 04 - mqgg5630-cyber
+  - 🇪🇬 EG 05 - mqgg5630-cyber
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -43,5 +76,8 @@ proxy-groups:
   proxies:
   - 🇪🇬 EG 01 - mqgg5630-cyber
   - 🇪🇬 EG 02 - mqgg5630-cyber
+  - 🇪🇬 EG 03 - mqgg5630-cyber
+  - 🇪🇬 EG 04 - mqgg5630-cyber
+  - 🇪🇬 EG 05 - mqgg5630-cyber
 rules:
 - MATCH,PROXIES

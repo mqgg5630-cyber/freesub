@@ -10,7 +10,10 @@
         "auto",
         "🇱🇻 LV 01 - mqgg5630-cyber",
         "🇱🇻 LV 02 - mqgg5630-cyber",
-        "🇱🇻 LV 03 - mqgg5630-cyber"
+        "🇱🇻 LV 03 - mqgg5630-cyber",
+        "🇱🇻 LV 04 - mqgg5630-cyber",
+        "🇱🇻 LV 05 - mqgg5630-cyber",
+        "🇱🇻 LV 06 - mqgg5630-cyber"
       ]
     },
     {
@@ -19,7 +22,10 @@
       "outbounds": [
         "🇱🇻 LV 01 - mqgg5630-cyber",
         "🇱🇻 LV 02 - mqgg5630-cyber",
-        "🇱🇻 LV 03 - mqgg5630-cyber"
+        "🇱🇻 LV 03 - mqgg5630-cyber",
+        "🇱🇻 LV 04 - mqgg5630-cyber",
+        "🇱🇻 LV 05 - mqgg5630-cyber",
+        "🇱🇻 LV 06 - mqgg5630-cyber"
       ],
       "url": "https://www.google.com/generate_204",
       "interval": "5m"
@@ -39,17 +45,24 @@
       }
     },
     {
-      "type": "vmess",
+      "type": "vless",
       "tag": "🇱🇻 LV 02 - mqgg5630-cyber",
-      "server": "87.82.206.15",
-      "server_port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "alter_id": 0,
+      "server": "82.24.145.222",
+      "server_port": 443,
+      "uuid": "c9bd36f2-b3a8-4fc7-a3bd-6a4597d8eacd",
       "tls": {
         "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": true
+        "server_name": "e842det.lv1.hopnode.icu",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "7EdAyo2noqBOpvAUkbE8mhYDHUzSmO_d0_tI5VpWbDw",
+          "short_id": "0b33dbeefa773325"
+        }
       }
     },
     {
@@ -62,8 +75,64 @@
       "alter_id": 0,
       "tls": {
         "enabled": true,
+        "server_name": "87.82.206.17",
+        "insecure": true
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇱🇻 LV 04 - mqgg5630-cyber",
+      "server": "87.82.206.17",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "alter_id": 0,
+      "tls": {
+        "enabled": true,
         "server_name": "xmfhlpy.com",
         "insecure": true
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇱🇻 LV 05 - mqgg5630-cyber",
+      "server": "82.24.145.46",
+      "server_port": 443,
+      "uuid": "c9bd36f2-b3a8-4fc7-a3bd-6a4597d8eacd",
+      "tls": {
+        "enabled": true,
+        "server_name": "e842det.lv1.hopnode.icu",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "7EdAyo2noqBOpvAUkbE8mhYDHUzSmO_d0_tI5VpWbDw",
+          "short_id": "0b33dbeefa773325"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇱🇻 LV 06 - mqgg5630-cyber",
+      "server": "e842det.lv1.hopnode.icu",
+      "server_port": 443,
+      "uuid": "c9bd36f2-b3a8-4fc7-a3bd-6a4597d8eacd",
+      "tls": {
+        "enabled": true,
+        "server_name": "e842det.lv1.hopnode.icu",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "7EdAyo2noqBOpvAUkbE8mhYDHUzSmO_d0_tI5VpWbDw",
+          "short_id": "0b33dbeefa773325"
+        }
       }
     },
     {

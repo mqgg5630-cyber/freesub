@@ -16,16 +16,18 @@ proxies:
   skip-cert-verify: true
   servername: xmfhlpy.com
 - name: 🇱🇻 LV 02 - mqgg5630-cyber
-  type: vmess
-  server: 87.82.206.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: vless
+  server: 82.24.145.222
+  port: 443
+  uuid: c9bd36f2-b3a8-4fc7-a3bd-6a4597d8eacd
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  reality-opts:
+    public-key: 7EdAyo2noqBOpvAUkbE8mhYDHUzSmO_d0_tI5VpWbDw
+    short-id: 0b33dbeefa773325
+  servername: e842det.lv1.hopnode.icu
+  client-fingerprint: firefox
 - name: 🇱🇻 LV 03 - mqgg5630-cyber
   type: vmess
   server: 87.82.206.17
@@ -36,7 +38,44 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
+  servername: 87.82.206.17
+- name: 🇱🇻 LV 04 - mqgg5630-cyber
+  type: vmess
+  server: 87.82.206.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
   servername: xmfhlpy.com
+- name: 🇱🇻 LV 05 - mqgg5630-cyber
+  type: vless
+  server: 82.24.145.46
+  port: 443
+  uuid: c9bd36f2-b3a8-4fc7-a3bd-6a4597d8eacd
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: 7EdAyo2noqBOpvAUkbE8mhYDHUzSmO_d0_tI5VpWbDw
+    short-id: 0b33dbeefa773325
+  servername: e842det.lv1.hopnode.icu
+  client-fingerprint: chrome
+- name: 🇱🇻 LV 06 - mqgg5630-cyber
+  type: vless
+  server: e842det.lv1.hopnode.icu
+  port: 443
+  uuid: c9bd36f2-b3a8-4fc7-a3bd-6a4597d8eacd
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: 7EdAyo2noqBOpvAUkbE8mhYDHUzSmO_d0_tI5VpWbDw
+    short-id: 0b33dbeefa773325
+  servername: e842det.lv1.hopnode.icu
+  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
@@ -45,6 +84,9 @@ proxy-groups:
   - 🇱🇻 LV 01 - mqgg5630-cyber
   - 🇱🇻 LV 02 - mqgg5630-cyber
   - 🇱🇻 LV 03 - mqgg5630-cyber
+  - 🇱🇻 LV 04 - mqgg5630-cyber
+  - 🇱🇻 LV 05 - mqgg5630-cyber
+  - 🇱🇻 LV 06 - mqgg5630-cyber
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -53,5 +95,8 @@ proxy-groups:
   - 🇱🇻 LV 01 - mqgg5630-cyber
   - 🇱🇻 LV 02 - mqgg5630-cyber
   - 🇱🇻 LV 03 - mqgg5630-cyber
+  - 🇱🇻 LV 04 - mqgg5630-cyber
+  - 🇱🇻 LV 05 - mqgg5630-cyber
+  - 🇱🇻 LV 06 - mqgg5630-cyber
 rules:
 - MATCH,PROXIES

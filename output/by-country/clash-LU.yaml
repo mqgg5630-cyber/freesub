@@ -5,16 +5,19 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇱🇺 LU 01 - mqgg5630-cyber
-  type: vmess
-  server: 158.173.198.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: vless
+  server: 158.173.198.7
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: chrome
 - name: 🇱🇺 LU 02 - mqgg5630-cyber
   type: vless
   server: 158.173.198.7
@@ -28,47 +31,8 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: random
+  client-fingerprint: chrome
 - name: 🇱🇺 LU 03 - mqgg5630-cyber
-  type: vless
-  server: 158.173.198.7
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: chrome
-- name: 🇱🇺 LU 04 - mqgg5630-cyber
-  type: vless
-  server: 158.173.198.16
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: chrome
-- name: 🇱🇺 LU 05 - mqgg5630-cyber
-  type: vmess
-  server: 158.173.198.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇱🇺 LU 06 - mqgg5630-cyber
   type: vmess
   server: 158.173.198.8
   port: 1270
@@ -79,6 +43,17 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
+- name: 🇱🇺 LU 04 - mqgg5630-cyber
+  type: vmess
+  server: 158.173.198.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 158.173.198.15
 proxy-groups:
 - name: PROXIES
   type: select
@@ -88,8 +63,6 @@ proxy-groups:
   - 🇱🇺 LU 02 - mqgg5630-cyber
   - 🇱🇺 LU 03 - mqgg5630-cyber
   - 🇱🇺 LU 04 - mqgg5630-cyber
-  - 🇱🇺 LU 05 - mqgg5630-cyber
-  - 🇱🇺 LU 06 - mqgg5630-cyber
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -99,7 +72,5 @@ proxy-groups:
   - 🇱🇺 LU 02 - mqgg5630-cyber
   - 🇱🇺 LU 03 - mqgg5630-cyber
   - 🇱🇺 LU 04 - mqgg5630-cyber
-  - 🇱🇺 LU 05 - mqgg5630-cyber
-  - 🇱🇺 LU 06 - mqgg5630-cyber
 rules:
 - MATCH,PROXIES
