@@ -9,7 +9,10 @@
       "outbounds": [
         "auto",
         "🇪🇪 EE 01 - mqgg5630-cyber",
-        "🇪🇪 EE 02 - mqgg5630-cyber"
+        "🇪🇪 EE 02 - mqgg5630-cyber",
+        "🇪🇪 EE 03 - mqgg5630-cyber",
+        "🇪🇪 EE 04 - mqgg5630-cyber",
+        "🇪🇪 EE 05 - mqgg5630-cyber"
       ]
     },
     {
@@ -17,7 +20,10 @@
       "tag": "auto",
       "outbounds": [
         "🇪🇪 EE 01 - mqgg5630-cyber",
-        "🇪🇪 EE 02 - mqgg5630-cyber"
+        "🇪🇪 EE 02 - mqgg5630-cyber",
+        "🇪🇪 EE 03 - mqgg5630-cyber",
+        "🇪🇪 EE 04 - mqgg5630-cyber",
+        "🇪🇪 EE 05 - mqgg5630-cyber"
       ],
       "url": "https://www.google.com/generate_204",
       "interval": "5m"
@@ -45,8 +51,47 @@
       }
     },
     {
-      "type": "vmess",
+      "type": "vless",
       "tag": "🇪🇪 EE 02 - mqgg5630-cyber",
+      "server": "196.198.111.198",
+      "server_port": 8443,
+      "uuid": "adef9c8a-7d40-45c6-86a5-83aa26990e25",
+      "flow": "xtls-rprx-vision-udp443",
+      "tls": {
+        "enabled": true,
+        "server_name": "6b128932-v4.cervantes.org.uk",
+        "insecure": true
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇪🇪 EE 03 - mqgg5630-cyber",
+      "server": "196.198.111.205",
+      "server_port": 8443,
+      "uuid": "adef9c8a-7d40-45c6-86a5-83aa26990e25",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "6b128932-v4.cervantes.org.uk",
+        "insecure": true
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇪🇪 EE 04 - mqgg5630-cyber",
+      "server": "196.198.111.198",
+      "server_port": 8443,
+      "uuid": "adef9c8a-7d40-45c6-86a5-83aa26990e25",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "6b128932-v4.cervantes.org.uk",
+        "insecure": true
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇪🇪 EE 05 - mqgg5630-cyber",
       "server": "158.173.197.6",
       "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",

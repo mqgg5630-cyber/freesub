@@ -36,7 +36,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: None
 - name: 🇮🇩 ID 04 - mqgg5630-cyber
   type: vmess
   server: 87.229.48.6
@@ -58,7 +58,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 - name: 🇮🇩 ID 06 - mqgg5630-cyber
   type: vmess
   server: 87.229.48.6
@@ -82,16 +82,19 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇮🇩 ID 08 - mqgg5630-cyber
-  type: vmess
-  server: 87.229.48.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: vless
+  server: 87.229.48.7
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
 - name: 🇮🇩 ID 09 - mqgg5630-cyber
   type: vmess
   server: 87.229.48.6
@@ -102,7 +105,18 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
+  servername: ''
+- name: 🇮🇩 ID 10 - mqgg5630-cyber
+  type: vmess
+  server: 87.229.48.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 proxy-groups:
 - name: PROXIES
   type: select
@@ -117,6 +131,7 @@ proxy-groups:
   - 🇮🇩 ID 07 - mqgg5630-cyber
   - 🇮🇩 ID 08 - mqgg5630-cyber
   - 🇮🇩 ID 09 - mqgg5630-cyber
+  - 🇮🇩 ID 10 - mqgg5630-cyber
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -131,5 +146,6 @@ proxy-groups:
   - 🇮🇩 ID 07 - mqgg5630-cyber
   - 🇮🇩 ID 08 - mqgg5630-cyber
   - 🇮🇩 ID 09 - mqgg5630-cyber
+  - 🇮🇩 ID 10 - mqgg5630-cyber
 rules:
 - MATCH,PROXIES

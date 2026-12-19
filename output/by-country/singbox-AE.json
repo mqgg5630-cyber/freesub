@@ -10,8 +10,7 @@
         "auto",
         "🇦🇪 阿联酋 (UAE) 01 - mqgg5630-cyber",
         "🇦🇪 阿联酋 (UAE) 02 - mqgg5630-cyber",
-        "🇦🇪 阿联酋 (UAE) 03 - mqgg5630-cyber",
-        "🇦🇪 阿联酋 (UAE) 04 - mqgg5630-cyber"
+        "🇦🇪 阿联酋 (UAE) 03 - mqgg5630-cyber"
       ]
     },
     {
@@ -20,15 +19,22 @@
       "outbounds": [
         "🇦🇪 阿联酋 (UAE) 01 - mqgg5630-cyber",
         "🇦🇪 阿联酋 (UAE) 02 - mqgg5630-cyber",
-        "🇦🇪 阿联酋 (UAE) 03 - mqgg5630-cyber",
-        "🇦🇪 阿联酋 (UAE) 04 - mqgg5630-cyber"
+        "🇦🇪 阿联酋 (UAE) 03 - mqgg5630-cyber"
       ],
       "url": "https://www.google.com/generate_204",
       "interval": "5m"
     },
     {
-      "type": "vless",
+      "type": "shadowsocks",
       "tag": "🇦🇪 阿联酋 (UAE) 01 - mqgg5630-cyber",
+      "server": "151.241.19.36",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "vless",
+      "tag": "🇦🇪 阿联酋 (UAE) 02 - mqgg5630-cyber",
       "server": "95.174.68.188",
       "server_port": 14430,
       "uuid": "965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0",
@@ -41,38 +47,8 @@
       }
     },
     {
-      "type": "vless",
-      "tag": "🇦🇪 阿联酋 (UAE) 02 - mqgg5630-cyber",
-      "server": "151.247.78.16",
-      "server_port": 52014,
-      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "cloudflare.com",
-        "insecure": true,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "random"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-          "short_id": "d4b7e8c1a9f2b3e5"
-        }
-      }
-    },
-    {
       "type": "shadowsocks",
       "tag": "🇦🇪 阿联酋 (UAE) 03 - mqgg5630-cyber",
-      "server": "151.241.19.36",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇦🇪 阿联酋 (UAE) 04 - mqgg5630-cyber",
       "server": "151.241.19.29",
       "server_port": 19999,
       "method": "aes-256-gcm",

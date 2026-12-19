@@ -14,7 +14,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 - name: 🇵🇭 PH 02 - mqgg5630-cyber
   type: vmess
   server: 217.119.143.10
@@ -25,7 +25,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: None
 - name: 🇵🇭 PH 03 - mqgg5630-cyber
   type: vmess
   server: 217.119.143.10
@@ -36,7 +36,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
 - name: 🇵🇭 PH 04 - mqgg5630-cyber
   type: vmess
   server: 217.119.143.10
@@ -58,7 +58,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 - name: 🇵🇭 PH 06 - mqgg5630-cyber
   type: vmess
   server: 217.119.143.10
@@ -80,7 +80,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
+  servername: ''
 - name: 🇵🇭 PH 08 - mqgg5630-cyber
   type: vmess
   server: 217.119.143.10
@@ -102,7 +102,21 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
+- name: 🇵🇭 PH 10 - mqgg5630-cyber
+  type: vless
+  server: 217.119.143.9
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
 proxy-groups:
 - name: PROXIES
   type: select
@@ -117,6 +131,7 @@ proxy-groups:
   - 🇵🇭 PH 07 - mqgg5630-cyber
   - 🇵🇭 PH 08 - mqgg5630-cyber
   - 🇵🇭 PH 09 - mqgg5630-cyber
+  - 🇵🇭 PH 10 - mqgg5630-cyber
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -131,5 +146,6 @@ proxy-groups:
   - 🇵🇭 PH 07 - mqgg5630-cyber
   - 🇵🇭 PH 08 - mqgg5630-cyber
   - 🇵🇭 PH 09 - mqgg5630-cyber
+  - 🇵🇭 PH 10 - mqgg5630-cyber
 rules:
 - MATCH,PROXIES
