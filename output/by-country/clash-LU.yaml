@@ -19,6 +19,28 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: chrome
 - name: 🇱🇺 LU 02 - mqgg5630-cyber
+  type: vmess
+  server: 158.173.198.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 158.173.198.15
+- name: 🇱🇺 LU 03 - mqgg5630-cyber
+  type: vmess
+  server: 158.173.198.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇱🇺 LU 04 - mqgg5630-cyber
   type: vless
   server: 158.173.198.7
   port: 52014
@@ -32,7 +54,7 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: chrome
-- name: 🇱🇺 LU 03 - mqgg5630-cyber
+- name: 🇱🇺 LU 05 - mqgg5630-cyber
   type: vmess
   server: 158.173.198.17
   port: 1270
@@ -43,28 +65,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇱🇺 LU 04 - mqgg5630-cyber
-  type: vmess
-  server: 158.173.198.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇱🇺 LU 05 - mqgg5630-cyber
-  type: vmess
-  server: 158.173.198.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 158.173.198.15
 proxy-groups:
 - name: PROXIES
   type: select

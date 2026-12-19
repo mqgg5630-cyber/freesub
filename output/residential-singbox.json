@@ -11,7 +11,9 @@
         "🇹🇼 中国台湾 (Taiwan) 01 (家宽) - mqgg5630-cyber",
         "🇭🇰 中国香港 (Hong Kong) 02 (家宽) - mqgg5630-cyber",
         "🇹🇼 中国台湾 (Taiwan) 03 (家宽) - mqgg5630-cyber",
-        "🇺🇸 美国 (United States) 04 (家宽) - mqgg5630-cyber"
+        "🇳🇱 荷兰 (Netherlands) 04 (家宽) - mqgg5630-cyber",
+        "🇺🇸 美国 (United States) 05 (家宽) - mqgg5630-cyber",
+        "🇻🇳 VN 06 (家宽) - mqgg5630-cyber"
       ]
     },
     {
@@ -21,7 +23,9 @@
         "🇹🇼 中国台湾 (Taiwan) 01 (家宽) - mqgg5630-cyber",
         "🇭🇰 中国香港 (Hong Kong) 02 (家宽) - mqgg5630-cyber",
         "🇹🇼 中国台湾 (Taiwan) 03 (家宽) - mqgg5630-cyber",
-        "🇺🇸 美国 (United States) 04 (家宽) - mqgg5630-cyber"
+        "🇳🇱 荷兰 (Netherlands) 04 (家宽) - mqgg5630-cyber",
+        "🇺🇸 美国 (United States) 05 (家宽) - mqgg5630-cyber",
+        "🇻🇳 VN 06 (家宽) - mqgg5630-cyber"
       ],
       "url": "https://www.google.com/generate_204",
       "interval": "5m"
@@ -50,7 +54,7 @@
         "insecure": true,
         "utls": {
           "enabled": true,
-          "fingerprint": "random"
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
@@ -73,7 +77,26 @@
     },
     {
       "type": "vless",
-      "tag": "🇺🇸 美国 (United States) 04 (家宽) - mqgg5630-cyber",
+      "tag": "🇳🇱 荷兰 (Netherlands) 04 (家宽) - mqgg5630-cyber",
+      "server": "162.159.153.4",
+      "server_port": 443,
+      "uuid": "f2a73750-3087-48ff-a763-1348c15dce68",
+      "tls": {
+        "enabled": true,
+        "server_name": "rayan-007.maxima.dpdns.org",
+        "insecure": true
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "rayan-007.maxima.dpdns.org"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇺🇸 美国 (United States) 05 (家宽) - mqgg5630-cyber",
       "server": "2.27.243.120",
       "server_port": 443,
       "uuid": "05b8bddf-ff28-4504-b12a-33df21f52319",
@@ -82,6 +105,14 @@
         "server_name": "germanyhetz.onlineblog.ir",
         "insecure": true
       }
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇻🇳 VN 06 (家宽) - mqgg5630-cyber",
+      "server": "171.244.3.121",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
       "type": "direct",

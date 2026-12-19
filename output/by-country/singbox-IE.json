@@ -9,7 +9,8 @@
       "outbounds": [
         "auto",
         "🇮🇪 IE 01 - mqgg5630-cyber",
-        "🇮🇪 IE 02 - mqgg5630-cyber"
+        "🇮🇪 IE 02 - mqgg5630-cyber",
+        "🇮🇪 IE 03 - mqgg5630-cyber"
       ]
     },
     {
@@ -17,7 +18,8 @@
       "tag": "auto",
       "outbounds": [
         "🇮🇪 IE 01 - mqgg5630-cyber",
-        "🇮🇪 IE 02 - mqgg5630-cyber"
+        "🇮🇪 IE 02 - mqgg5630-cyber",
+        "🇮🇪 IE 03 - mqgg5630-cyber"
       ],
       "url": "https://www.google.com/generate_204",
       "interval": "5m"
@@ -31,16 +33,38 @@
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "type": "vmess",
+      "type": "vless",
       "tag": "🇮🇪 IE 02 - mqgg5630-cyber",
-      "server": "149.34.243.244",
-      "server_port": 1270,
+      "server": "151.245.149.16",
+      "server_port": 52014,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "cloudflare.com",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "random"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
+        }
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇮🇪 IE 03 - mqgg5630-cyber",
+      "server": "151.245.149.15",
+      "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
       "alter_id": 0,
       "tls": {
         "enabled": true,
-        "server_name": "149.34.243.244",
+        "server_name": "None",
         "insecure": true
       }
     },

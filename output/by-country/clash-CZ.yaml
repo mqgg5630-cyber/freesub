@@ -5,6 +5,31 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇨🇿 CZ 01 - mqgg5630-cyber
+  type: vmess
+  server: 91.146.124.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇿 CZ 02 - mqgg5630-cyber
+  type: ss
+  server: 152.233.16.130
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇨🇿 CZ 03 - mqgg5630-cyber
+  type: ss
+  server: 91.146.124.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇨🇿 CZ 04 - mqgg5630-cyber
   type: vless
   server: 91.146.124.16
   port: 52014
@@ -18,46 +43,6 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: chrome
-- name: 🇨🇿 CZ 02 - mqgg5630-cyber
-  type: ss
-  server: 152.233.16.130
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇨🇿 CZ 03 - mqgg5630-cyber
-  type: vmess
-  server: 91.146.124.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇨🇿 CZ 04 - mqgg5630-cyber
-  type: vmess
-  server: 91.146.124.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 91.146.124.8
-- name: 🇨🇿 CZ 05 - mqgg5630-cyber
-  type: vmess
-  server: 91.146.124.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 91.146.124.8
 proxy-groups:
 - name: PROXIES
   type: select
@@ -67,7 +52,6 @@ proxy-groups:
   - 🇨🇿 CZ 02 - mqgg5630-cyber
   - 🇨🇿 CZ 03 - mqgg5630-cyber
   - 🇨🇿 CZ 04 - mqgg5630-cyber
-  - 🇨🇿 CZ 05 - mqgg5630-cyber
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -77,6 +61,5 @@ proxy-groups:
   - 🇨🇿 CZ 02 - mqgg5630-cyber
   - 🇨🇿 CZ 03 - mqgg5630-cyber
   - 🇨🇿 CZ 04 - mqgg5630-cyber
-  - 🇨🇿 CZ 05 - mqgg5630-cyber
 rules:
 - MATCH,PROXIES
