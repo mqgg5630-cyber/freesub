@@ -38,20 +38,6 @@ proxies:
   skip-cert-verify: true
   servername: 87.82.206.8
 - name: 🇱🇻 LV 04 - mqgg5630-cyber
-  type: vless
-  server: 94.183.234.245
-  port: 443
-  uuid: 5de0c218-0138-45d8-94d2-c2c3f37a1a6d
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: tfFzmbVByvoZxxIEUiHMv22_k0-nQz00L0XjU0bd_Fc
-    short-id: 7f1e29593aa94ad1
-  servername: www.bing.com
-  client-fingerprint: qq
-- name: 🇱🇻 LV 05 - mqgg5630-cyber
   type: vmess
   server: 87.82.206.8
   port: 1270
@@ -62,10 +48,21 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 87.82.206.8
-- name: 🇱🇻 LV 06 - mqgg5630-cyber
+- name: 🇱🇻 LV 05 - mqgg5630-cyber
   type: vmess
   server: 87.82.206.15
   port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇱🇻 LV 06 - mqgg5630-cyber
+  type: vmess
+  server: 87.82.206.17
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -84,17 +81,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
-- name: 🇱🇻 LV 08 - mqgg5630-cyber
-  type: vmess
-  server: 87.82.206.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
 proxy-groups:
 - name: PROXIES
   type: select
@@ -107,7 +93,6 @@ proxy-groups:
   - 🇱🇻 LV 05 - mqgg5630-cyber
   - 🇱🇻 LV 06 - mqgg5630-cyber
   - 🇱🇻 LV 07 - mqgg5630-cyber
-  - 🇱🇻 LV 08 - mqgg5630-cyber
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -120,6 +105,5 @@ proxy-groups:
   - 🇱🇻 LV 05 - mqgg5630-cyber
   - 🇱🇻 LV 06 - mqgg5630-cyber
   - 🇱🇻 LV 07 - mqgg5630-cyber
-  - 🇱🇻 LV 08 - mqgg5630-cyber
 rules:
 - MATCH,PROXIES
