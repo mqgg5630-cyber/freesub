@@ -10,8 +10,7 @@
         "auto",
         "🇨🇿 CZ 01 - mqgg5630-cyber",
         "🇨🇿 CZ 02 - mqgg5630-cyber",
-        "🇨🇿 CZ 03 - mqgg5630-cyber",
-        "🇨🇿 CZ 04 - mqgg5630-cyber"
+        "🇨🇿 CZ 03 - mqgg5630-cyber"
       ]
     },
     {
@@ -20,45 +19,28 @@
       "outbounds": [
         "🇨🇿 CZ 01 - mqgg5630-cyber",
         "🇨🇿 CZ 02 - mqgg5630-cyber",
-        "🇨🇿 CZ 03 - mqgg5630-cyber",
-        "🇨🇿 CZ 04 - mqgg5630-cyber"
+        "🇨🇿 CZ 03 - mqgg5630-cyber"
       ],
       "url": "https://www.google.com/generate_204",
       "interval": "5m"
     },
     {
-      "type": "vless",
+      "type": "vmess",
       "tag": "🇨🇿 CZ 01 - mqgg5630-cyber",
-      "server": "91.146.124.16",
-      "server_port": 52014,
-      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-      "flow": "xtls-rprx-vision",
+      "server": "91.146.124.8",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "alter_id": 0,
       "tls": {
         "enabled": true,
-        "server_name": "cloudflare.com",
-        "insecure": true,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-          "short_id": "d4b7e8c1a9f2b3e5"
-        }
+        "server_name": "91.146.124.8",
+        "insecure": true
       }
     },
     {
-      "type": "shadowsocks",
-      "tag": "🇨🇿 CZ 02 - mqgg5630-cyber",
-      "server": "152.233.16.130",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
       "type": "vmess",
-      "tag": "🇨🇿 CZ 03 - mqgg5630-cyber",
+      "tag": "🇨🇿 CZ 02 - mqgg5630-cyber",
       "server": "91.146.124.8",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -72,8 +54,8 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "🇨🇿 CZ 04 - mqgg5630-cyber",
-      "server": "91.146.124.9",
+      "tag": "🇨🇿 CZ 03 - mqgg5630-cyber",
+      "server": "152.233.16.130",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
