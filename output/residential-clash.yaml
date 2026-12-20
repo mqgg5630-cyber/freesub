@@ -4,13 +4,14 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇰🇷 韩国 (South Korea) 01 (家宽) - mqgg5630-cyber
-  type: ss
-  server: 115.161.136.145
-  port: 10099
-  cipher: chacha20-ietf-poly1305
-  password: '12242'
+- name: 🇹🇼 中国台湾 (Taiwan) 01 (家宽) - mqgg5630-cyber
+  type: trojan
+  server: iikk.j7qe.47mb.a.rros.cc
+  port: 9444
+  password: V9uirQlKS-ZRd4jw9MbQI9HsMQbyeMo4VHWtfXIj6sk
   udp: true
+  sni: iikk.j7qe.47mb.a.rros.cc
+  skip-cert-verify: true
 - name: 🇭🇰 中国香港 (Hong Kong) 02 (家宽) - mqgg5630-cyber
   type: vless
   server: 210.0.244.253
@@ -23,56 +24,20 @@ proxies:
     public-key: sHpcftFhtFlGhECuIQAzBTu2Cu2mrKF2Gs6rpSKIsUE
     short-id: ca82ffe0b09674f2
   servername: cloudflare.com
-  client-fingerprint: firefox
-- name: 🇻🇳 VN 03 (家宽) - mqgg5630-cyber
-  type: ss
-  server: 171.244.3.121
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 美国 (United States) 04 (家宽) - mqgg5630-cyber
-  type: vless
-  server: 2.27.243.120
-  port: 443
-  uuid: 05b8bddf-ff28-4504-b12a-33df21f52319
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: germanyhetz.onlineblog.ir
-- name: 🇺🇸 美国 (United States) 05 (家宽) - mqgg5630-cyber
-  type: vless
-  server: 172.64.145.202
-  port: 2083
-  uuid: d342d11e-d424-4583-b36e-524ab1f0afa4
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: newwk1.f1w.de5.net
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: newwk1.f1w.de5.net
+  client-fingerprint: random
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇰🇷 韩国 (South Korea) 01 (家宽) - mqgg5630-cyber
+  - 🇹🇼 中国台湾 (Taiwan) 01 (家宽) - mqgg5630-cyber
   - 🇭🇰 中国香港 (Hong Kong) 02 (家宽) - mqgg5630-cyber
-  - 🇻🇳 VN 03 (家宽) - mqgg5630-cyber
-  - 🇺🇸 美国 (United States) 04 (家宽) - mqgg5630-cyber
-  - 🇺🇸 美国 (United States) 05 (家宽) - mqgg5630-cyber
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
-  - 🇰🇷 韩国 (South Korea) 01 (家宽) - mqgg5630-cyber
+  - 🇹🇼 中国台湾 (Taiwan) 01 (家宽) - mqgg5630-cyber
   - 🇭🇰 中国香港 (Hong Kong) 02 (家宽) - mqgg5630-cyber
-  - 🇻🇳 VN 03 (家宽) - mqgg5630-cyber
-  - 🇺🇸 美国 (United States) 04 (家宽) - mqgg5630-cyber
-  - 🇺🇸 美国 (United States) 05 (家宽) - mqgg5630-cyber
 rules:
 - MATCH,PROXIES

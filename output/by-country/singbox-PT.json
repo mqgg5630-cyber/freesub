@@ -8,14 +8,16 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇵🇹 PT 01 - mqgg5630-cyber"
+        "🇵🇹 PT 01 - mqgg5630-cyber",
+        "🇵🇹 PT 02 - mqgg5630-cyber"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇵🇹 PT 01 - mqgg5630-cyber"
+        "🇵🇹 PT 01 - mqgg5630-cyber",
+        "🇵🇹 PT 02 - mqgg5630-cyber"
       ],
       "url": "https://www.google.com/generate_204",
       "interval": "5m"
@@ -27,6 +29,20 @@
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "vmess",
+      "tag": "🇵🇹 PT 02 - mqgg5630-cyber",
+      "server": "185.222.203.6",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "alter_id": 0,
+      "tls": {
+        "enabled": true,
+        "server_name": "185.222.203.6",
+        "insecure": true
+      }
     },
     {
       "type": "direct",

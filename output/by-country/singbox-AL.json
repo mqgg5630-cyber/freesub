@@ -1,0 +1,105 @@
+{
+  "log": {
+    "level": "info"
+  },
+  "outbounds": [
+    {
+      "type": "selector",
+      "tag": "select",
+      "outbounds": [
+        "auto",
+        "🇦🇱 AL 01 - mqgg5630-cyber",
+        "🇦🇱 AL 02 - mqgg5630-cyber",
+        "🇦🇱 AL 03 - mqgg5630-cyber",
+        "🇦🇱 AL 04 - mqgg5630-cyber",
+        "🇦🇱 AL 05 - mqgg5630-cyber"
+      ]
+    },
+    {
+      "type": "urltest",
+      "tag": "auto",
+      "outbounds": [
+        "🇦🇱 AL 01 - mqgg5630-cyber",
+        "🇦🇱 AL 02 - mqgg5630-cyber",
+        "🇦🇱 AL 03 - mqgg5630-cyber",
+        "🇦🇱 AL 04 - mqgg5630-cyber",
+        "🇦🇱 AL 05 - mqgg5630-cyber"
+      ],
+      "url": "https://www.google.com/generate_204",
+      "interval": "5m"
+    },
+    {
+      "type": "vless",
+      "tag": "🇦🇱 AL 01 - mqgg5630-cyber",
+      "server": "78.232.5.178",
+      "server_port": 443,
+      "uuid": "7b7eb5c3-dc0c-4013-ac34-1aabea0cbe30",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "y0ag4t.qevdul.ir",
+        "insecure": true
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇦🇱 AL 02 - mqgg5630-cyber",
+      "server": "78.232.32.197",
+      "server_port": 443,
+      "uuid": "7b7eb5c3-dc0c-4013-ac34-1aabea0cbe30",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "y0ag4t.qevdul.ir",
+        "insecure": true
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇦🇱 AL 03 - mqgg5630-cyber",
+      "server": "78.232.4.205",
+      "server_port": 443,
+      "uuid": "7b7eb5c3-dc0c-4013-ac34-1aabea0cbe30",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "y0ag4t.qevdul.ir",
+        "insecure": true
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇦🇱 AL 04 - mqgg5630-cyber",
+      "server": "78.232.4.117",
+      "server_port": 443,
+      "uuid": "7b7eb5c3-dc0c-4013-ac34-1aabea0cbe30",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "y0ag4t.qevdul.ir",
+        "insecure": true
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇦🇱 AL 05 - mqgg5630-cyber",
+      "server": "78.232.2.237",
+      "server_port": 443,
+      "uuid": "7b7eb5c3-dc0c-4013-ac34-1aabea0cbe30",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "y0ag4t.qevdul.ir",
+        "insecure": true
+      }
+    },
+    {
+      "type": "direct",
+      "tag": "direct"
+    },
+    {
+      "type": "block",
+      "tag": "block"
+    }
+  ]
+}
