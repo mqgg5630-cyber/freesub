@@ -59,14 +59,14 @@
     {
       "type": "vmess",
       "tag": "🇳🇵 NP 02 - mqgg5630-cyber",
-      "server": "147.136.86.6",
-      "server_port": 11371,
+      "server": "147.136.86.8",
+      "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
       "alter_id": 0,
       "tls": {
         "enabled": true,
-        "server_name": "xmfhlpy.com",
+        "server_name": "147.136.86.8",
         "insecure": true
       }
     },
@@ -94,21 +94,21 @@
       "alter_id": 0,
       "tls": {
         "enabled": true,
-        "server_name": "xmfhlpy.com",
+        "server_name": "147.136.86.6",
         "insecure": true
       }
     },
     {
       "type": "vmess",
       "tag": "🇳🇵 NP 05 - mqgg5630-cyber",
-      "server": "147.136.86.8",
-      "server_port": 1270,
+      "server": "147.136.86.6",
+      "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
       "alter_id": 0,
       "tls": {
         "enabled": true,
-        "server_name": "147.136.86.8",
+        "server_name": "xmfhlpy.com",
         "insecure": true
       }
     },
@@ -122,7 +122,7 @@
       "alter_id": 0,
       "tls": {
         "enabled": true,
-        "server_name": "xmfhlpy.com",
+        "server_name": "147.136.86.6",
         "insecure": true
       }
     },
@@ -164,7 +164,7 @@
       "alter_id": 0,
       "tls": {
         "enabled": true,
-        "server_name": "147.136.86.6",
+        "server_name": "xmfhlpy.com",
         "insecure": true
       }
     },
@@ -192,22 +192,30 @@
       "alter_id": 0,
       "tls": {
         "enabled": true,
-        "server_name": "147.136.86.6",
+        "server_name": "None",
         "insecure": true
       }
     },
     {
-      "type": "vmess",
+      "type": "vless",
       "tag": "🇳🇵 NP 12 - mqgg5630-cyber",
-      "server": "147.136.86.6",
-      "server_port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "alter_id": 0,
+      "server": "147.136.86.7",
+      "server_port": 52014,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "147.136.86.6",
-        "insecure": true
+        "server_name": "cloudflare.com",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "random"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
+        }
       }
     },
     {

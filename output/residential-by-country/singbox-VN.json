@@ -8,30 +8,25 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇮🇷 IR 01 - mqgg5630-cyber"
+        "🇻🇳 VN 01 (家宽) - mqgg5630-cyber"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇮🇷 IR 01 - mqgg5630-cyber"
+        "🇻🇳 VN 01 (家宽) - mqgg5630-cyber"
       ],
       "url": "https://www.google.com/generate_204",
       "interval": "5m"
     },
     {
-      "type": "vless",
-      "tag": "🇮🇷 IR 01 - mqgg5630-cyber",
-      "server": "irvn1-af.pingyab.ir",
-      "server_port": 443,
-      "uuid": "011c99c3-b5f3-5558-bc88-59fc761a0431",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "irvn1-af.pingyab.ir",
-        "insecure": true
-      }
+      "type": "shadowsocks",
+      "tag": "🇻🇳 VN 01 (家宽) - mqgg5630-cyber",
+      "server": "171.244.3.121",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
       "type": "direct",

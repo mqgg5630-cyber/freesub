@@ -6,15 +6,15 @@ log-level: info
 proxies:
 - name: 🇱🇺 LU 01 - mqgg5630-cyber
   type: vmess
-  server: 158.173.198.17
-  port: 1270
+  server: 158.173.198.6
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: None
 - name: 🇱🇺 LU 02 - mqgg5630-cyber
   type: vmess
   server: 158.173.198.17
@@ -41,13 +41,6 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: chrome
 - name: 🇱🇺 LU 04 - mqgg5630-cyber
-  type: ss
-  server: 158.173.198.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇱🇺 LU 05 - mqgg5630-cyber
   type: vmess
   server: 158.173.198.8
   port: 1270
@@ -58,6 +51,35 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
+- name: 🇱🇺 LU 05 - mqgg5630-cyber
+  type: vmess
+  server: 158.173.198.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 158.173.198.15
+- name: 🇱🇺 LU 06 - mqgg5630-cyber
+  type: vmess
+  server: 158.173.198.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇱🇺 LU 07 - mqgg5630-cyber
+  type: ss
+  server: 158.173.198.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 proxy-groups:
 - name: PROXIES
   type: select
@@ -68,6 +90,8 @@ proxy-groups:
   - 🇱🇺 LU 03 - mqgg5630-cyber
   - 🇱🇺 LU 04 - mqgg5630-cyber
   - 🇱🇺 LU 05 - mqgg5630-cyber
+  - 🇱🇺 LU 06 - mqgg5630-cyber
+  - 🇱🇺 LU 07 - mqgg5630-cyber
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -78,5 +102,7 @@ proxy-groups:
   - 🇱🇺 LU 03 - mqgg5630-cyber
   - 🇱🇺 LU 04 - mqgg5630-cyber
   - 🇱🇺 LU 05 - mqgg5630-cyber
+  - 🇱🇺 LU 06 - mqgg5630-cyber
+  - 🇱🇺 LU 07 - mqgg5630-cyber
 rules:
 - MATCH,PROXIES

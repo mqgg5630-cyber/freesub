@@ -8,25 +8,37 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇭🇰 中国香港 (Hong Kong) 01 (家宽) - mqgg5630-cyber",
-        "🇹🇼 中国台湾 (Taiwan) 02 (家宽) - mqgg5630-cyber",
-        "🇺🇸 美国 (United States) 03 (家宽) - mqgg5630-cyber"
+        "🇰🇷 韩国 (South Korea) 01 (家宽) - mqgg5630-cyber",
+        "🇭🇰 中国香港 (Hong Kong) 02 (家宽) - mqgg5630-cyber",
+        "🇻🇳 VN 03 (家宽) - mqgg5630-cyber",
+        "🇺🇸 美国 (United States) 04 (家宽) - mqgg5630-cyber",
+        "🇺🇸 美国 (United States) 05 (家宽) - mqgg5630-cyber"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇭🇰 中国香港 (Hong Kong) 01 (家宽) - mqgg5630-cyber",
-        "🇹🇼 中国台湾 (Taiwan) 02 (家宽) - mqgg5630-cyber",
-        "🇺🇸 美国 (United States) 03 (家宽) - mqgg5630-cyber"
+        "🇰🇷 韩国 (South Korea) 01 (家宽) - mqgg5630-cyber",
+        "🇭🇰 中国香港 (Hong Kong) 02 (家宽) - mqgg5630-cyber",
+        "🇻🇳 VN 03 (家宽) - mqgg5630-cyber",
+        "🇺🇸 美国 (United States) 04 (家宽) - mqgg5630-cyber",
+        "🇺🇸 美国 (United States) 05 (家宽) - mqgg5630-cyber"
       ],
       "url": "https://www.google.com/generate_204",
       "interval": "5m"
     },
     {
+      "type": "shadowsocks",
+      "tag": "🇰🇷 韩国 (South Korea) 01 (家宽) - mqgg5630-cyber",
+      "server": "115.161.136.145",
+      "server_port": 10099,
+      "method": "chacha20-ietf-poly1305",
+      "password": "12242"
+    },
+    {
       "type": "vless",
-      "tag": "🇭🇰 中国香港 (Hong Kong) 01 (家宽) - mqgg5630-cyber",
+      "tag": "🇭🇰 中国香港 (Hong Kong) 02 (家宽) - mqgg5630-cyber",
       "server": "210.0.244.253",
       "server_port": 443,
       "uuid": "29bd7fe5-59dd-4f34-becf-36b2f8527c52",
@@ -46,20 +58,16 @@
       }
     },
     {
-      "type": "trojan",
-      "tag": "🇹🇼 中国台湾 (Taiwan) 02 (家宽) - mqgg5630-cyber",
-      "server": "iikk.j7qe.47mb.a.rros.cc",
-      "server_port": 9444,
-      "password": "V9uirQlKS-ZRd4jw9MbQI9HsMQbyeMo4VHWtfXIj6sk",
-      "tls": {
-        "enabled": true,
-        "server_name": "iikk.j7qe.47mb.a.rros.cc",
-        "insecure": true
-      }
+      "type": "shadowsocks",
+      "tag": "🇻🇳 VN 03 (家宽) - mqgg5630-cyber",
+      "server": "171.244.3.121",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
       "type": "vless",
-      "tag": "🇺🇸 美国 (United States) 03 (家宽) - mqgg5630-cyber",
+      "tag": "🇺🇸 美国 (United States) 04 (家宽) - mqgg5630-cyber",
       "server": "2.27.243.120",
       "server_port": 443,
       "uuid": "05b8bddf-ff28-4504-b12a-33df21f52319",
@@ -67,6 +75,25 @@
         "enabled": true,
         "server_name": "germanyhetz.onlineblog.ir",
         "insecure": true
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇺🇸 美国 (United States) 05 (家宽) - mqgg5630-cyber",
+      "server": "172.64.145.202",
+      "server_port": 2083,
+      "uuid": "d342d11e-d424-4583-b36e-524ab1f0afa4",
+      "tls": {
+        "enabled": true,
+        "server_name": "newwk1.f1w.de5.net",
+        "insecure": true
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "newwk1.f1w.de5.net"
+        }
       }
     },
     {

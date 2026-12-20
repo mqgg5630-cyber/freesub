@@ -6,12 +6,30 @@ log-level: info
 proxies:
 - name: 🇮🇸 IS 01 - mqgg5630-cyber
   type: ss
-  server: 45.133.192.254
+  server: 158.173.199.9
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇮🇸 IS 02 - mqgg5630-cyber
+  type: ss
+  server: 45.133.192.254
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇮🇸 IS 03 - mqgg5630-cyber
+  type: vmess
+  server: 158.173.199.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇮🇸 IS 04 - mqgg5630-cyber
   type: vmess
   server: leviko-is3633.shopingggg.ir
   port: 11371
@@ -22,7 +40,25 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: /?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET
-- name: 🇮🇸 IS 03 - mqgg5630-cyber
+- name: 🇮🇸 IS 05 - mqgg5630-cyber
+  type: ss
+  server: 158.173.199.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇮🇸 IS 06 - mqgg5630-cyber
+  type: vmess
+  server: 158.173.199.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇮🇸 IS 07 - mqgg5630-cyber
   type: vless
   server: 158.173.199.16
   port: 52014
@@ -36,9 +72,9 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: chrome
-- name: 🇮🇸 IS 04 - mqgg5630-cyber
+- name: 🇮🇸 IS 08 - mqgg5630-cyber
   type: vmess
-  server: 158.173.199.6
+  server: 158.173.199.15
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -46,14 +82,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
-- name: 🇮🇸 IS 05 - mqgg5630-cyber
-  type: ss
-  server: 158.173.199.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
+  servername: /?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET
 proxy-groups:
 - name: PROXIES
   type: select
@@ -64,6 +93,9 @@ proxy-groups:
   - 🇮🇸 IS 03 - mqgg5630-cyber
   - 🇮🇸 IS 04 - mqgg5630-cyber
   - 🇮🇸 IS 05 - mqgg5630-cyber
+  - 🇮🇸 IS 06 - mqgg5630-cyber
+  - 🇮🇸 IS 07 - mqgg5630-cyber
+  - 🇮🇸 IS 08 - mqgg5630-cyber
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -74,5 +106,8 @@ proxy-groups:
   - 🇮🇸 IS 03 - mqgg5630-cyber
   - 🇮🇸 IS 04 - mqgg5630-cyber
   - 🇮🇸 IS 05 - mqgg5630-cyber
+  - 🇮🇸 IS 06 - mqgg5630-cyber
+  - 🇮🇸 IS 07 - mqgg5630-cyber
+  - 🇮🇸 IS 08 - mqgg5630-cyber
 rules:
 - MATCH,PROXIES

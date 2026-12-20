@@ -25,6 +25,20 @@ proxies:
     headers:
       Host: 95.174.68.188
 - name: 🇦🇪 阿联酋 (UAE) 03 - mqgg5630-cyber
+  type: vless
+  server: 18.66.102.11
+  port: 443
+  uuid: 33bee56c-5708-417d-8f4a-2c132601a033
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: d1qgbph83a8fw2.cloudfront.net
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: d1qgbph83a8fw2.cloudfront.net
+- name: 🇦🇪 阿联酋 (UAE) 04 - mqgg5630-cyber
   type: ss
   server: 151.241.19.36
   port: 19999
@@ -39,6 +53,7 @@ proxy-groups:
   - 🇦🇪 阿联酋 (UAE) 01 - mqgg5630-cyber
   - 🇦🇪 阿联酋 (UAE) 02 - mqgg5630-cyber
   - 🇦🇪 阿联酋 (UAE) 03 - mqgg5630-cyber
+  - 🇦🇪 阿联酋 (UAE) 04 - mqgg5630-cyber
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -47,5 +62,6 @@ proxy-groups:
   - 🇦🇪 阿联酋 (UAE) 01 - mqgg5630-cyber
   - 🇦🇪 阿联酋 (UAE) 02 - mqgg5630-cyber
   - 🇦🇪 阿联酋 (UAE) 03 - mqgg5630-cyber
+  - 🇦🇪 阿联酋 (UAE) 04 - mqgg5630-cyber
 rules:
 - MATCH,PROXIES

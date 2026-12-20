@@ -4,27 +4,28 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇮🇷 IR 01 - mqgg5630-cyber
-  type: vless
-  server: irvn1-af.pingyab.ir
-  port: 443
-  uuid: 011c99c3-b5f3-5558-bc88-59fc761a0431
+- name: 🇵🇪 PE 01 - mqgg5630-cyber
+  type: vmess
+  server: 82.47.13.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  flow: xtls-rprx-vision
-  servername: irvn1-af.pingyab.ir
+  servername: ''
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇮🇷 IR 01 - mqgg5630-cyber
+  - 🇵🇪 PE 01 - mqgg5630-cyber
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
-  - 🇮🇷 IR 01 - mqgg5630-cyber
+  - 🇵🇪 PE 01 - mqgg5630-cyber
 rules:
 - MATCH,PROXIES
