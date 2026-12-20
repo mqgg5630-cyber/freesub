@@ -5,13 +5,6 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇭🇷 HR 01 - mqgg5630-cyber
-  type: ss
-  server: 82.47.142.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇭🇷 HR 02 - mqgg5630-cyber
   type: vless
   server: 82.47.142.16
   port: 52014
@@ -25,17 +18,13 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: chrome
-- name: 🇭🇷 HR 03 - mqgg5630-cyber
-  type: vmess
-  server: 82.47.142.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+- name: 🇭🇷 HR 02 - mqgg5630-cyber
+  type: ss
+  server: 82.47.142.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
 proxy-groups:
 - name: PROXIES
   type: select
@@ -43,7 +32,6 @@ proxy-groups:
   - AUTO
   - 🇭🇷 HR 01 - mqgg5630-cyber
   - 🇭🇷 HR 02 - mqgg5630-cyber
-  - 🇭🇷 HR 03 - mqgg5630-cyber
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -51,6 +39,5 @@ proxy-groups:
   proxies:
   - 🇭🇷 HR 01 - mqgg5630-cyber
   - 🇭🇷 HR 02 - mqgg5630-cyber
-  - 🇭🇷 HR 03 - mqgg5630-cyber
 rules:
 - MATCH,PROXIES

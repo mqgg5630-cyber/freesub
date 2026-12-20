@@ -23,6 +23,14 @@ proxies:
   skip-cert-verify: true
   servername: 45.145.56.78
 - name: 🇸🇨 SC 03 - mqgg5630-cyber
+  type: trojan
+  server: 156.226.174.41
+  port: 3232
+  password: afb659e0-ffab-471e-b682-696f8c5b3c47
+  udp: true
+  sni: t29.emnode.top
+  skip-cert-verify: true
+- name: 🇸🇨 SC 04 - mqgg5630-cyber
   type: vless
   server: 45.145.56.45
   port: 443
@@ -31,7 +39,15 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 45.145.56.78
-- name: 🇸🇨 SC 04 - mqgg5630-cyber
+- name: 🇸🇨 SC 05 - mqgg5630-cyber
+  type: trojan
+  server: 156.226.174.41
+  port: 3232
+  password: afb659e0-ffab-471e-b682-696f8c5b3c47
+  udp: true
+  sni: t29.emnode.top
+  skip-cert-verify: true
+- name: 🇸🇨 SC 06 - mqgg5630-cyber
   type: vless
   server: 45.145.56.45
   port: 443
@@ -49,6 +65,8 @@ proxy-groups:
   - 🇸🇨 SC 02 - mqgg5630-cyber
   - 🇸🇨 SC 03 - mqgg5630-cyber
   - 🇸🇨 SC 04 - mqgg5630-cyber
+  - 🇸🇨 SC 05 - mqgg5630-cyber
+  - 🇸🇨 SC 06 - mqgg5630-cyber
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -58,5 +76,7 @@ proxy-groups:
   - 🇸🇨 SC 02 - mqgg5630-cyber
   - 🇸🇨 SC 03 - mqgg5630-cyber
   - 🇸🇨 SC 04 - mqgg5630-cyber
+  - 🇸🇨 SC 05 - mqgg5630-cyber
+  - 🇸🇨 SC 06 - mqgg5630-cyber
 rules:
 - MATCH,PROXIES

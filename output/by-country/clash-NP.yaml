@@ -6,17 +6,6 @@ log-level: info
 proxies:
 - name: 🇳🇵 NP 01 - mqgg5630-cyber
   type: vmess
-  server: 147.136.86.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇳🇵 NP 02 - mqgg5630-cyber
-  type: vmess
   server: 147.136.86.8
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -25,8 +14,8 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
-- name: 🇳🇵 NP 03 - mqgg5630-cyber
+  servername: ''
+- name: 🇳🇵 NP 02 - mqgg5630-cyber
   type: vless
   server: 147.136.86.7
   port: 52014
@@ -40,6 +29,17 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: random
+- name: 🇳🇵 NP 03 - mqgg5630-cyber
+  type: vmess
+  server: 147.136.86.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
 - name: 🇳🇵 NP 04 - mqgg5630-cyber
   type: vmess
   server: 147.136.86.8
@@ -52,20 +52,23 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇳🇵 NP 05 - mqgg5630-cyber
-  type: vmess
-  server: 147.136.86.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: vless
+  server: 147.136.86.16
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
 - name: 🇳🇵 NP 06 - mqgg5630-cyber
   type: vmess
-  server: 147.136.86.8
-  port: 1270
+  server: 147.136.86.6
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -84,6 +87,28 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
+- name: 🇳🇵 NP 08 - mqgg5630-cyber
+  type: vmess
+  server: 147.136.86.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇳🇵 NP 09 - mqgg5630-cyber
+  type: vmess
+  server: 147.136.86.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 proxy-groups:
 - name: PROXIES
   type: select
@@ -96,6 +121,8 @@ proxy-groups:
   - 🇳🇵 NP 05 - mqgg5630-cyber
   - 🇳🇵 NP 06 - mqgg5630-cyber
   - 🇳🇵 NP 07 - mqgg5630-cyber
+  - 🇳🇵 NP 08 - mqgg5630-cyber
+  - 🇳🇵 NP 09 - mqgg5630-cyber
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -108,5 +135,7 @@ proxy-groups:
   - 🇳🇵 NP 05 - mqgg5630-cyber
   - 🇳🇵 NP 06 - mqgg5630-cyber
   - 🇳🇵 NP 07 - mqgg5630-cyber
+  - 🇳🇵 NP 08 - mqgg5630-cyber
+  - 🇳🇵 NP 09 - mqgg5630-cyber
 rules:
 - MATCH,PROXIES
