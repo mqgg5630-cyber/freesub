@@ -15,8 +15,7 @@
         "🇦🇹 AT 05 - mqgg5630-cyber",
         "🇦🇹 AT 06 - mqgg5630-cyber",
         "🇦🇹 AT 07 - mqgg5630-cyber",
-        "🇦🇹 AT 08 - mqgg5630-cyber",
-        "🇦🇹 AT 09 - mqgg5630-cyber"
+        "🇦🇹 AT 08 - mqgg5630-cyber"
       ]
     },
     {
@@ -30,8 +29,7 @@
         "🇦🇹 AT 05 - mqgg5630-cyber",
         "🇦🇹 AT 06 - mqgg5630-cyber",
         "🇦🇹 AT 07 - mqgg5630-cyber",
-        "🇦🇹 AT 08 - mqgg5630-cyber",
-        "🇦🇹 AT 09 - mqgg5630-cyber"
+        "🇦🇹 AT 08 - mqgg5630-cyber"
       ],
       "url": "https://www.google.com/generate_204",
       "interval": "5m"
@@ -39,14 +37,50 @@
     {
       "type": "shadowsocks",
       "tag": "🇦🇹 AT 01 - mqgg5630-cyber",
-      "server": "152.53.1.57",
-      "server_port": 8388,
-      "method": "chacha20-ietf-poly1305",
-      "password": "AdawffFMHymlasRb0VOP3HFf7sTG5sJx"
+      "server": "82.110.60.9",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
       "type": "vmess",
       "tag": "🇦🇹 AT 02 - mqgg5630-cyber",
+      "server": "154.47.19.226",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "alter_id": 0,
+      "tls": {
+        "enabled": true,
+        "server_name": "154.47.19.226",
+        "insecure": true
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇦🇹 AT 03 - mqgg5630-cyber",
+      "server": "62.60.239.64",
+      "server_port": 443,
+      "uuid": "8be01479-c393-53a3-aa52-2793f97f54cc",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "gateway.icloud.com",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "Lt3GnE-zQF-EY4k041mX1Dk0CF0MaAF7Z8IvdoynpFE",
+          "short_id": "702d9123b1ff57d9"
+        }
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇦🇹 AT 04 - mqgg5630-cyber",
       "server": "95.177.87.46",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -57,22 +91,6 @@
         "server_name": "95.177.87.46",
         "insecure": true
       }
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇦🇹 AT 03 - mqgg5630-cyber",
-      "server": "31.77.117.9",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇦🇹 AT 04 - mqgg5630-cyber",
-      "server": "82.110.60.9",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
       "type": "vless",
@@ -97,44 +115,16 @@
       }
     },
     {
-      "type": "vless",
+      "type": "shadowsocks",
       "tag": "🇦🇹 AT 06 - mqgg5630-cyber",
-      "server": "62.60.239.64",
-      "server_port": 443,
-      "uuid": "8be01479-c393-53a3-aa52-2793f97f54cc",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "gateway.icloud.com",
-        "insecure": true,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "Lt3GnE-zQF-EY4k041mX1Dk0CF0MaAF7Z8IvdoynpFE",
-          "short_id": "702d9123b1ff57d9"
-        }
-      }
+      "server": "152.53.1.57",
+      "server_port": 8388,
+      "method": "chacha20-ietf-poly1305",
+      "password": "AdawffFMHymlasRb0VOP3HFf7sTG5sJx"
     },
     {
       "type": "vmess",
       "tag": "🇦🇹 AT 07 - mqgg5630-cyber",
-      "server": "154.47.19.225",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "alter_id": 0,
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": true
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇦🇹 AT 08 - mqgg5630-cyber",
       "server": "82.110.60.89",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -148,15 +138,15 @@
     },
     {
       "type": "vmess",
-      "tag": "🇦🇹 AT 09 - mqgg5630-cyber",
-      "server": "154.47.19.226",
-      "server_port": 11371,
+      "tag": "🇦🇹 AT 08 - mqgg5630-cyber",
+      "server": "154.47.19.225",
+      "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
       "alter_id": 0,
       "tls": {
         "enabled": true,
-        "server_name": "154.47.19.226",
+        "server_name": "xmfhlpy.com",
         "insecure": true
       }
     },

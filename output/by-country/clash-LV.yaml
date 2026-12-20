@@ -5,6 +5,19 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇱🇻 LV 01 - mqgg5630-cyber
+  type: vless
+  server: 45.38.143.210
+  port: 30584
+  uuid: cebc5f19-18d9-48e6-9029-fb4b04caf393
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: 2hV4TY2ygvQ7ISa5o4u_FUKXzlIhLgbsScE8M1h0m3Y
+    short-id: 67ece882d65d0f1a
+  servername: m.vk.com
+  client-fingerprint: chrome
+- name: 🇱🇻 LV 02 - mqgg5630-cyber
   type: vmess
   server: 87.82.206.15
   port: 11371
@@ -15,7 +28,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
-- name: 🇱🇻 LV 02 - mqgg5630-cyber
+- name: 🇱🇻 LV 03 - mqgg5630-cyber
   type: vmess
   server: 87.82.206.15
   port: 11371
@@ -33,6 +46,7 @@ proxy-groups:
   - AUTO
   - 🇱🇻 LV 01 - mqgg5630-cyber
   - 🇱🇻 LV 02 - mqgg5630-cyber
+  - 🇱🇻 LV 03 - mqgg5630-cyber
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -40,5 +54,6 @@ proxy-groups:
   proxies:
   - 🇱🇻 LV 01 - mqgg5630-cyber
   - 🇱🇻 LV 02 - mqgg5630-cyber
+  - 🇱🇻 LV 03 - mqgg5630-cyber
 rules:
 - MATCH,PROXIES

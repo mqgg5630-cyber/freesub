@@ -6,19 +6,12 @@ log-level: info
 proxies:
 - name: 🇺🇦 UA 01 - mqgg5630-cyber
   type: ss
-  server: 178.94.237.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇦 UA 02 - mqgg5630-cyber
-  type: ss
   server: 178.93.231.18
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇺🇦 UA 03 - mqgg5630-cyber
+- name: 🇺🇦 UA 02 - mqgg5630-cyber
   type: vless
   server: 178.94.237.7
   port: 52014
@@ -32,6 +25,34 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: random
+- name: 🇺🇦 UA 03 - mqgg5630-cyber
+  type: vless
+  server: 91.196.163.185
+  port: 443
+  uuid: fda89998-7e9a-4494-857a-cd0d00661b58
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: uk1.connectsuite.org
+  network: ws
+  ws-opts:
+    path: /cdn-cgi/ws
+    headers:
+      Host: uk1.connectsuite.org
+- name: 🇺🇦 UA 04 - mqgg5630-cyber
+  type: ss
+  server: 185.164.175.81
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇦 UA 05 - mqgg5630-cyber
+  type: ss
+  server: 178.94.237.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 proxy-groups:
 - name: PROXIES
   type: select
@@ -40,6 +61,8 @@ proxy-groups:
   - 🇺🇦 UA 01 - mqgg5630-cyber
   - 🇺🇦 UA 02 - mqgg5630-cyber
   - 🇺🇦 UA 03 - mqgg5630-cyber
+  - 🇺🇦 UA 04 - mqgg5630-cyber
+  - 🇺🇦 UA 05 - mqgg5630-cyber
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -48,5 +71,7 @@ proxy-groups:
   - 🇺🇦 UA 01 - mqgg5630-cyber
   - 🇺🇦 UA 02 - mqgg5630-cyber
   - 🇺🇦 UA 03 - mqgg5630-cyber
+  - 🇺🇦 UA 04 - mqgg5630-cyber
+  - 🇺🇦 UA 05 - mqgg5630-cyber
 rules:
 - MATCH,PROXIES
