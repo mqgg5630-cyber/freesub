@@ -29,12 +29,18 @@
       "interval": "5m"
     },
     {
-      "type": "shadowsocks",
+      "type": "vmess",
       "tag": "🇧🇬 BG 01 - mqgg5630-cyber",
-      "server": "82.22.99.9",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+      "server": "82.22.99.17",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "alter_id": 0,
+      "tls": {
+        "enabled": true,
+        "server_name": "82.22.99.17",
+        "insecure": true
+      }
     },
     {
       "type": "vmess",
@@ -46,20 +52,21 @@
       "alter_id": 0,
       "tls": {
         "enabled": true,
-        "server_name": "None",
+        "server_name": "82.22.99.15",
         "insecure": true
       }
     },
     {
-      "type": "vless",
+      "type": "vmess",
       "tag": "🇧🇬 BG 03 - mqgg5630-cyber",
-      "server": "78.232.6.168",
-      "server_port": 443,
-      "uuid": "7b7eb5c3-dc0c-4016-ac34-1aabea0cbe30",
-      "flow": "xtls-rprx-vision",
+      "server": "82.22.99.15",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "alter_id": 0,
       "tls": {
         "enabled": true,
-        "server_name": "e2wvh8.qevdul.ir",
+        "server_name": "None",
         "insecure": true
       }
     },
@@ -78,18 +85,12 @@
       }
     },
     {
-      "type": "vmess",
+      "type": "shadowsocks",
       "tag": "🇧🇬 BG 05 - mqgg5630-cyber",
-      "server": "82.22.99.15",
-      "server_port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "alter_id": 0,
-      "tls": {
-        "enabled": true,
-        "server_name": "82.22.99.15",
-        "insecure": true
-      }
+      "server": "82.22.99.9",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
       "type": "direct",

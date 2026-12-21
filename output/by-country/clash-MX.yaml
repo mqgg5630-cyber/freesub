@@ -5,35 +5,6 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇲🇽 MX 01 - mqgg5630-cyber
-  type: vmess
-  server: 151.242.20.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇲🇽 MX 02 - mqgg5630-cyber
-  type: vmess
-  server: 151.242.20.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇲🇽 MX 03 - mqgg5630-cyber
-  type: ss
-  server: 151.242.20.36
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇲🇽 MX 04 - mqgg5630-cyber
   type: vless
   server: 151.242.20.34
   port: 52014
@@ -47,7 +18,7 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: random
-- name: 🇲🇽 MX 05 - mqgg5630-cyber
+- name: 🇲🇽 MX 02 - mqgg5630-cyber
   type: vless
   server: 151.242.20.7
   port: 52014
@@ -61,13 +32,49 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: random
-- name: 🇲🇽 MX 06 - mqgg5630-cyber
+- name: 🇲🇽 MX 03 - mqgg5630-cyber
+  type: vmess
+  server: 151.242.20.35
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇲🇽 MX 04 - mqgg5630-cyber
   type: ss
-  server: 151.242.20.18
+  server: 151.242.20.9
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
+- name: 🇲🇽 MX 05 - mqgg5630-cyber
+  type: vless
+  server: 151.242.20.34
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+- name: 🇲🇽 MX 06 - mqgg5630-cyber
+  type: vmess
+  server: 151.242.20.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 - name: 🇲🇽 MX 07 - mqgg5630-cyber
   type: vmess
   server: 151.242.20.35
@@ -81,20 +88,6 @@ proxies:
   servername: ''
 - name: 🇲🇽 MX 08 - mqgg5630-cyber
   type: vless
-  server: 151.242.20.34
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: random
-- name: 🇲🇽 MX 09 - mqgg5630-cyber
-  type: vless
   server: 151.242.20.7
   port: 52014
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
@@ -107,6 +100,17 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: random
+- name: 🇲🇽 MX 09 - mqgg5630-cyber
+  type: vmess
+  server: 151.242.20.35
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 - name: 🇲🇽 MX 10 - mqgg5630-cyber
   type: vmess
   server: 151.242.20.35
@@ -140,6 +144,61 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
+- name: 🇲🇽 MX 13 - mqgg5630-cyber
+  type: vmess
+  server: 151.242.20.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇲🇽 MX 14 - mqgg5630-cyber
+  type: vmess
+  server: 151.242.20.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇲🇽 MX 15 - mqgg5630-cyber
+  type: vmess
+  server: 151.242.20.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇲🇽 MX 16 - mqgg5630-cyber
+  type: vmess
+  server: 151.242.20.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇲🇽 MX 17 - mqgg5630-cyber
+  type: vmess
+  server: 151.242.20.35
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 proxy-groups:
 - name: PROXIES
   type: select
@@ -157,6 +216,11 @@ proxy-groups:
   - 🇲🇽 MX 10 - mqgg5630-cyber
   - 🇲🇽 MX 11 - mqgg5630-cyber
   - 🇲🇽 MX 12 - mqgg5630-cyber
+  - 🇲🇽 MX 13 - mqgg5630-cyber
+  - 🇲🇽 MX 14 - mqgg5630-cyber
+  - 🇲🇽 MX 15 - mqgg5630-cyber
+  - 🇲🇽 MX 16 - mqgg5630-cyber
+  - 🇲🇽 MX 17 - mqgg5630-cyber
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -174,5 +238,10 @@ proxy-groups:
   - 🇲🇽 MX 10 - mqgg5630-cyber
   - 🇲🇽 MX 11 - mqgg5630-cyber
   - 🇲🇽 MX 12 - mqgg5630-cyber
+  - 🇲🇽 MX 13 - mqgg5630-cyber
+  - 🇲🇽 MX 14 - mqgg5630-cyber
+  - 🇲🇽 MX 15 - mqgg5630-cyber
+  - 🇲🇽 MX 16 - mqgg5630-cyber
+  - 🇲🇽 MX 17 - mqgg5630-cyber
 rules:
 - MATCH,PROXIES
