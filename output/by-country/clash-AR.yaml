@@ -5,19 +5,12 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇦🇷 AR 01 - mqgg5630-cyber
-  type: vless
-  server: 89.40.166.16
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  type: ss
+  server: 89.40.166.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: chrome
 - name: 🇦🇷 AR 02 - mqgg5630-cyber
   type: ss
   server: 89.40.166.9
@@ -26,6 +19,17 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇦🇷 AR 03 - mqgg5630-cyber
+  type: vmess
+  server: 89.40.166.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 89.40.166.6
+- name: 🇦🇷 AR 04 - mqgg5630-cyber
   type: vless
   server: 89.40.166.7
   port: 52014
@@ -39,9 +43,34 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: chrome
-- name: 🇦🇷 AR 04 - mqgg5630-cyber
+- name: 🇦🇷 AR 05 - mqgg5630-cyber
+  type: vless
+  server: 89.40.166.16
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: chrome
+- name: 🇦🇷 AR 06 - mqgg5630-cyber
+  type: vmess
+  server: 89.40.166.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 89.40.166.6
+- name: 🇦🇷 AR 07 - mqgg5630-cyber
   type: ss
-  server: 89.40.166.18
+  server: 149.22.83.129
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -55,6 +84,9 @@ proxy-groups:
   - 🇦🇷 AR 02 - mqgg5630-cyber
   - 🇦🇷 AR 03 - mqgg5630-cyber
   - 🇦🇷 AR 04 - mqgg5630-cyber
+  - 🇦🇷 AR 05 - mqgg5630-cyber
+  - 🇦🇷 AR 06 - mqgg5630-cyber
+  - 🇦🇷 AR 07 - mqgg5630-cyber
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -64,5 +96,8 @@ proxy-groups:
   - 🇦🇷 AR 02 - mqgg5630-cyber
   - 🇦🇷 AR 03 - mqgg5630-cyber
   - 🇦🇷 AR 04 - mqgg5630-cyber
+  - 🇦🇷 AR 05 - mqgg5630-cyber
+  - 🇦🇷 AR 06 - mqgg5630-cyber
+  - 🇦🇷 AR 07 - mqgg5630-cyber
 rules:
 - MATCH,PROXIES
