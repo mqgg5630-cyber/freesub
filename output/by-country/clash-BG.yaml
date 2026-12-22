@@ -6,6 +6,17 @@ log-level: info
 proxies:
 - name: 🇧🇬 BG 01 - mqgg5630-cyber
   type: vmess
+  server: 82.22.99.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇧🇬 BG 02 - mqgg5630-cyber
+  type: vmess
   server: 82.22.99.17
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -15,17 +26,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 82.22.99.17
-- name: 🇧🇬 BG 02 - mqgg5630-cyber
-  type: vmess
-  server: 82.22.99.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 82.22.99.15
 - name: 🇧🇬 BG 03 - mqgg5630-cyber
   type: vmess
   server: 82.22.99.15
@@ -36,8 +36,29 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
+  servername: 82.22.99.15
 - name: 🇧🇬 BG 04 - mqgg5630-cyber
+  type: vless
+  server: 195.123.227.30
+  port: 4443
+  uuid: 729fb096-fbee-11f1-8229-2b51a9fc0fbf
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: RUEbF1_5M5q5FOruXFAS30LXXsVYijYCrZnvLksTRyo
+    short-id: c12684306c7cd4ec
+  servername: www.chatgpt.com
+  client-fingerprint: chrome
+- name: 🇧🇬 BG 05 - mqgg5630-cyber
+  type: ss
+  server: 82.22.99.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇧🇬 BG 06 - mqgg5630-cyber
   type: vmess
   server: 82.22.99.17
   port: 1270
@@ -48,13 +69,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 82.22.99.17
-- name: 🇧🇬 BG 05 - mqgg5630-cyber
-  type: ss
-  server: 82.22.99.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
 proxy-groups:
 - name: PROXIES
   type: select
@@ -65,6 +79,7 @@ proxy-groups:
   - 🇧🇬 BG 03 - mqgg5630-cyber
   - 🇧🇬 BG 04 - mqgg5630-cyber
   - 🇧🇬 BG 05 - mqgg5630-cyber
+  - 🇧🇬 BG 06 - mqgg5630-cyber
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -75,5 +90,6 @@ proxy-groups:
   - 🇧🇬 BG 03 - mqgg5630-cyber
   - 🇧🇬 BG 04 - mqgg5630-cyber
   - 🇧🇬 BG 05 - mqgg5630-cyber
+  - 🇧🇬 BG 06 - mqgg5630-cyber
 rules:
 - MATCH,PROXIES
