@@ -5,6 +5,17 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇧🇬 BG 01 - mqgg5630-cyber
+  type: vmess
+  server: 82.22.99.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇧🇬 BG 02 - mqgg5630-cyber
   type: vless
   server: 195.123.226.21
   port: 443
@@ -18,36 +29,7 @@ proxies:
     short-id: 77bb0d07bddbc832
   servername: gateway.icloud.com
   client-fingerprint: chrome
-- name: 🇧🇬 BG 02 - mqgg5630-cyber
-  type: vmess
-  server: 82.22.99.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 82.22.99.8
 - name: 🇧🇬 BG 03 - mqgg5630-cyber
-  type: vmess
-  server: 82.22.99.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇧🇬 BG 04 - mqgg5630-cyber
-  type: ss
-  server: 82.22.99.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇧🇬 BG 05 - mqgg5630-cyber
   type: vmess
   server: 82.22.99.17
   port: 1270
@@ -58,9 +40,9 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 82.22.99.17
-- name: 🇧🇬 BG 06 - mqgg5630-cyber
+- name: 🇧🇬 BG 04 - mqgg5630-cyber
   type: vmess
-  server: 82.22.99.15
+  server: 82.22.99.6
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -68,18 +50,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
-- name: 🇧🇬 BG 07 - mqgg5630-cyber
-  type: vmess
-  server: 82.22.99.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 82.22.99.8
+  servername: xmfhlpy.com
 proxy-groups:
 - name: PROXIES
   type: select
@@ -89,9 +60,6 @@ proxy-groups:
   - 🇧🇬 BG 02 - mqgg5630-cyber
   - 🇧🇬 BG 03 - mqgg5630-cyber
   - 🇧🇬 BG 04 - mqgg5630-cyber
-  - 🇧🇬 BG 05 - mqgg5630-cyber
-  - 🇧🇬 BG 06 - mqgg5630-cyber
-  - 🇧🇬 BG 07 - mqgg5630-cyber
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -101,8 +69,5 @@ proxy-groups:
   - 🇧🇬 BG 02 - mqgg5630-cyber
   - 🇧🇬 BG 03 - mqgg5630-cyber
   - 🇧🇬 BG 04 - mqgg5630-cyber
-  - 🇧🇬 BG 05 - mqgg5630-cyber
-  - 🇧🇬 BG 06 - mqgg5630-cyber
-  - 🇧🇬 BG 07 - mqgg5630-cyber
 rules:
 - MATCH,PROXIES

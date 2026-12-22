@@ -5,34 +5,38 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇳🇵 NP 01 - mqgg5630-cyber
-  type: vless
-  server: 147.136.86.16
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  type: ss
+  server: 147.136.86.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: firefox
 - name: 🇳🇵 NP 02 - mqgg5630-cyber
-  type: vless
-  server: 147.136.86.16
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  type: ss
+  server: 147.136.86.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇳🇵 NP 03 - mqgg5630-cyber
+  type: vmess
+  server: 147.136.86.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: chrome
-- name: 🇳🇵 NP 03 - mqgg5630-cyber
+  servername: ''
+- name: 🇳🇵 NP 04 - mqgg5630-cyber
+  type: ss
+  server: 147.136.86.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇳🇵 NP 05 - mqgg5630-cyber
   type: vless
   server: 147.136.86.16
   port: 52014
@@ -46,9 +50,9 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: firefox
-- name: 🇳🇵 NP 04 - mqgg5630-cyber
+- name: 🇳🇵 NP 06 - mqgg5630-cyber
   type: vless
-  server: 147.136.86.16
+  server: 147.136.86.7
   port: 52014
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   udp: true
@@ -60,28 +64,6 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: random
-- name: 🇳🇵 NP 05 - mqgg5630-cyber
-  type: vmess
-  server: 147.136.86.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇳🇵 NP 06 - mqgg5630-cyber
-  type: vmess
-  server: 147.136.86.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
 - name: 🇳🇵 NP 07 - mqgg5630-cyber
   type: vmess
   server: 147.136.86.6
@@ -95,8 +77,8 @@ proxies:
   servername: ''
 - name: 🇳🇵 NP 08 - mqgg5630-cyber
   type: vmess
-  server: 147.136.86.8
-  port: 1270
+  server: 147.136.86.6
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -114,58 +96,8 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
-- name: 🇳🇵 NP 10 - mqgg5630-cyber
-  type: vmess
-  server: 147.136.86.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
   servername: xmfhlpy.com
-- name: 🇳🇵 NP 11 - mqgg5630-cyber
-  type: ss
-  server: 147.136.86.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇳🇵 NP 12 - mqgg5630-cyber
-  type: vmess
-  server: 147.136.86.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇳🇵 NP 13 - mqgg5630-cyber
-  type: vless
-  server: 147.136.86.7
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: random
-- name: 🇳🇵 NP 14 - mqgg5630-cyber
-  type: ss
-  server: 147.136.86.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇳🇵 NP 15 - mqgg5630-cyber
+- name: 🇳🇵 NP 10 - mqgg5630-cyber
   type: vmess
   server: 147.136.86.8
   port: 1270
@@ -176,7 +108,32 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇳🇵 NP 16 - mqgg5630-cyber
+- name: 🇳🇵 NP 11 - mqgg5630-cyber
+  type: vless
+  server: 147.136.86.16
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: chrome
+- name: 🇳🇵 NP 12 - mqgg5630-cyber
+  type: vmess
+  server: 147.136.86.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇳🇵 NP 13 - mqgg5630-cyber
   type: vless
   server: 147.136.86.16
   port: 52014
@@ -190,13 +147,53 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: random
-- name: 🇳🇵 NP 17 - mqgg5630-cyber
-  type: ss
-  server: 147.136.86.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇳🇵 NP 14 - mqgg5630-cyber
+  type: vmess
+  server: 147.136.86.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇳🇵 NP 15 - mqgg5630-cyber
+  type: vmess
+  server: 147.136.86.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇳🇵 NP 16 - mqgg5630-cyber
+  type: vless
+  server: 147.136.86.16
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: chrome
+- name: 🇳🇵 NP 17 - mqgg5630-cyber
+  type: vmess
+  server: 147.136.86.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 - name: 🇳🇵 NP 18 - mqgg5630-cyber
   type: vmess
   server: 147.136.86.6
@@ -221,7 +218,40 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: chrome
+  client-fingerprint: firefox
+- name: 🇳🇵 NP 20 - mqgg5630-cyber
+  type: vmess
+  server: 147.136.86.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇳🇵 NP 21 - mqgg5630-cyber
+  type: vmess
+  server: 147.136.86.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇳🇵 NP 22 - mqgg5630-cyber
+  type: vmess
+  server: 147.136.86.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 proxy-groups:
 - name: PROXIES
   type: select
@@ -246,6 +276,9 @@ proxy-groups:
   - 🇳🇵 NP 17 - mqgg5630-cyber
   - 🇳🇵 NP 18 - mqgg5630-cyber
   - 🇳🇵 NP 19 - mqgg5630-cyber
+  - 🇳🇵 NP 20 - mqgg5630-cyber
+  - 🇳🇵 NP 21 - mqgg5630-cyber
+  - 🇳🇵 NP 22 - mqgg5630-cyber
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -270,5 +303,8 @@ proxy-groups:
   - 🇳🇵 NP 17 - mqgg5630-cyber
   - 🇳🇵 NP 18 - mqgg5630-cyber
   - 🇳🇵 NP 19 - mqgg5630-cyber
+  - 🇳🇵 NP 20 - mqgg5630-cyber
+  - 🇳🇵 NP 21 - mqgg5630-cyber
+  - 🇳🇵 NP 22 - mqgg5630-cyber
 rules:
 - MATCH,PROXIES

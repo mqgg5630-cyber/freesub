@@ -5,6 +5,14 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇧🇷 BR 01 - mqgg5630-cyber
+  type: trojan
+  server: 152.175.12.244
+  port: 55619
+  password: 3d450416-477c-4bbe-b161-8c21da04b9e4
+  udp: true
+  sni: www.biliimg.com
+  skip-cert-verify: true
+- name: 🇧🇷 BR 02 - mqgg5630-cyber
   type: ss
   server: 103.14.27.77
   port: 19999
@@ -17,11 +25,13 @@ proxy-groups:
   proxies:
   - AUTO
   - 🇧🇷 BR 01 - mqgg5630-cyber
+  - 🇧🇷 BR 02 - mqgg5630-cyber
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
   - 🇧🇷 BR 01 - mqgg5630-cyber
+  - 🇧🇷 BR 02 - mqgg5630-cyber
 rules:
 - MATCH,PROXIES

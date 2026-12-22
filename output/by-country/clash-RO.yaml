@@ -5,28 +5,13 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇷🇴 RO 01 - mqgg5630-cyber
-  type: vmess
-  server: 172.111.130.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: ss
+  server: 149.102.239.195
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 172.111.130.15
 - name: 🇷🇴 RO 02 - mqgg5630-cyber
-  type: vmess
-  server: 172.111.130.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 172.111.130.15
-- name: 🇷🇴 RO 03 - mqgg5630-cyber
   type: vless
   server: 46.28.67.55
   port: 443
@@ -40,13 +25,6 @@ proxies:
     short-id: d06d78e974491b6e
   servername: www.cloudflare.com
   client-fingerprint: chrome
-- name: 🇷🇴 RO 04 - mqgg5630-cyber
-  type: ss
-  server: 149.102.239.195
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
 proxy-groups:
 - name: PROXIES
   type: select
@@ -54,8 +32,6 @@ proxy-groups:
   - AUTO
   - 🇷🇴 RO 01 - mqgg5630-cyber
   - 🇷🇴 RO 02 - mqgg5630-cyber
-  - 🇷🇴 RO 03 - mqgg5630-cyber
-  - 🇷🇴 RO 04 - mqgg5630-cyber
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -63,7 +39,5 @@ proxy-groups:
   proxies:
   - 🇷🇴 RO 01 - mqgg5630-cyber
   - 🇷🇴 RO 02 - mqgg5630-cyber
-  - 🇷🇴 RO 03 - mqgg5630-cyber
-  - 🇷🇴 RO 04 - mqgg5630-cyber
 rules:
 - MATCH,PROXIES
