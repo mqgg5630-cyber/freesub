@@ -21,8 +21,22 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 178.94.237.8
+  servername: None
 - name: 🇺🇦 UA 03 - mqgg5630-cyber
+  type: ss
+  server: 178.94.237.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇦 UA 04 - mqgg5630-cyber
+  type: ss
+  server: 178.93.231.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇦 UA 05 - mqgg5630-cyber
   type: vless
   server: 178.94.237.7
   port: 52014
@@ -36,13 +50,6 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: random
-- name: 🇺🇦 UA 04 - mqgg5630-cyber
-  type: ss
-  server: 178.93.231.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
 proxy-groups:
 - name: PROXIES
   type: select
@@ -52,6 +59,7 @@ proxy-groups:
   - 🇺🇦 UA 02 - mqgg5630-cyber
   - 🇺🇦 UA 03 - mqgg5630-cyber
   - 🇺🇦 UA 04 - mqgg5630-cyber
+  - 🇺🇦 UA 05 - mqgg5630-cyber
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -61,5 +69,6 @@ proxy-groups:
   - 🇺🇦 UA 02 - mqgg5630-cyber
   - 🇺🇦 UA 03 - mqgg5630-cyber
   - 🇺🇦 UA 04 - mqgg5630-cyber
+  - 🇺🇦 UA 05 - mqgg5630-cyber
 rules:
 - MATCH,PROXIES

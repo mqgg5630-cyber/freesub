@@ -6,7 +6,7 @@ log-level: info
 proxies:
 - name: 🇱🇻 LV 01 - mqgg5630-cyber
   type: vmess
-  server: 87.82.206.6
+  server: 87.82.206.15
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -17,8 +17,8 @@ proxies:
   servername: None
 - name: 🇱🇻 LV 02 - mqgg5630-cyber
   type: vmess
-  server: 87.82.206.17
-  port: 1270
+  server: 87.82.206.6
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -28,8 +28,8 @@ proxies:
   servername: None
 - name: 🇱🇻 LV 03 - mqgg5630-cyber
   type: vmess
-  server: 87.82.206.17
-  port: 1270
+  server: 87.82.206.15
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -39,52 +39,8 @@ proxies:
   servername: xmfhlpy.com
 - name: 🇱🇻 LV 04 - mqgg5630-cyber
   type: vmess
-  server: 87.82.206.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 87.82.206.8
-- name: 🇱🇻 LV 05 - mqgg5630-cyber
-  type: vmess
   server: 87.82.206.17
   port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 87.82.206.17
-- name: 🇱🇻 LV 06 - mqgg5630-cyber
-  type: vmess
-  server: 87.82.206.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇱🇻 LV 07 - mqgg5630-cyber
-  type: vmess
-  server: 87.82.206.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 87.82.206.6
-- name: 🇱🇻 LV 08 - mqgg5630-cyber
-  type: vmess
-  server: 87.82.206.15
-  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -101,10 +57,6 @@ proxy-groups:
   - 🇱🇻 LV 02 - mqgg5630-cyber
   - 🇱🇻 LV 03 - mqgg5630-cyber
   - 🇱🇻 LV 04 - mqgg5630-cyber
-  - 🇱🇻 LV 05 - mqgg5630-cyber
-  - 🇱🇻 LV 06 - mqgg5630-cyber
-  - 🇱🇻 LV 07 - mqgg5630-cyber
-  - 🇱🇻 LV 08 - mqgg5630-cyber
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -114,9 +66,5 @@ proxy-groups:
   - 🇱🇻 LV 02 - mqgg5630-cyber
   - 🇱🇻 LV 03 - mqgg5630-cyber
   - 🇱🇻 LV 04 - mqgg5630-cyber
-  - 🇱🇻 LV 05 - mqgg5630-cyber
-  - 🇱🇻 LV 06 - mqgg5630-cyber
-  - 🇱🇻 LV 07 - mqgg5630-cyber
-  - 🇱🇻 LV 08 - mqgg5630-cyber
 rules:
 - MATCH,PROXIES

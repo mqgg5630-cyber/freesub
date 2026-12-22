@@ -6,7 +6,7 @@ log-level: info
 proxies:
 - name: 🇭🇺 HU 01 - mqgg5630-cyber
   type: vmess
-  server: 212.11.29.35
+  server: 87.229.35.17
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -14,7 +14,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: 87.229.35.17
 - name: 🇭🇺 HU 02 - mqgg5630-cyber
   type: vless
   server: 87.229.35.16
@@ -30,8 +30,22 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: random
 - name: 🇭🇺 HU 03 - mqgg5630-cyber
+  type: vless
+  server: 87.229.35.16
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+- name: 🇭🇺 HU 04 - mqgg5630-cyber
   type: vmess
-  server: 87.229.35.8
+  server: 87.229.35.17
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -39,7 +53,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: 87.229.35.17
 proxy-groups:
 - name: PROXIES
   type: select
@@ -48,6 +62,7 @@ proxy-groups:
   - 🇭🇺 HU 01 - mqgg5630-cyber
   - 🇭🇺 HU 02 - mqgg5630-cyber
   - 🇭🇺 HU 03 - mqgg5630-cyber
+  - 🇭🇺 HU 04 - mqgg5630-cyber
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -56,5 +71,6 @@ proxy-groups:
   - 🇭🇺 HU 01 - mqgg5630-cyber
   - 🇭🇺 HU 02 - mqgg5630-cyber
   - 🇭🇺 HU 03 - mqgg5630-cyber
+  - 🇭🇺 HU 04 - mqgg5630-cyber
 rules:
 - MATCH,PROXIES
