@@ -27,12 +27,18 @@
       "interval": "5m"
     },
     {
-      "type": "shadowsocks",
+      "type": "vmess",
       "tag": "🇳🇿 NZ 01 - mqgg5630-cyber",
-      "server": "151.241.36.9",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+      "server": "151.241.36.15",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "alter_id": 0,
+      "tls": {
+        "enabled": true,
+        "server_name": "151.241.36.15",
+        "insecure": true
+      }
     },
     {
       "type": "vmess",
@@ -49,8 +55,16 @@
       }
     },
     {
-      "type": "vmess",
+      "type": "shadowsocks",
       "tag": "🇳🇿 NZ 03 - mqgg5630-cyber",
+      "server": "151.241.36.9",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "vmess",
+      "tag": "🇳🇿 NZ 04 - mqgg5630-cyber",
       "server": "151.241.36.15",
       "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -61,14 +75,6 @@
         "server_name": "151.241.36.15",
         "insecure": true
       }
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇳🇿 NZ 04 - mqgg5630-cyber",
-      "server": "151.241.36.9",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
       "type": "direct",

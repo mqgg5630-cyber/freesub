@@ -6,17 +6,6 @@ log-level: info
 proxies:
 - name: 🇳🇴 NO 01 - mqgg5630-cyber
   type: vmess
-  server: 84.75.165.24
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇳🇴 NO 02 - mqgg5630-cyber
-  type: vmess
   server: 84.75.165.6
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -26,7 +15,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 84.75.165.6
-- name: 🇳🇴 NO 03 - mqgg5630-cyber
+- name: 🇳🇴 NO 02 - mqgg5630-cyber
   type: trojan
   server: 152.175.12.244
   port: 55619
@@ -34,6 +23,17 @@ proxies:
   udp: true
   sni: www.biliimg.com
   skip-cert-verify: true
+- name: 🇳🇴 NO 03 - mqgg5630-cyber
+  type: vmess
+  server: 84.75.165.24
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
 - name: 🇳🇴 NO 04 - mqgg5630-cyber
   type: ss
   server: 82.40.51.18
