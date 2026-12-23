@@ -5,13 +5,6 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇻🇳 VN 01 - mqgg5630-cyber
-  type: ss
-  server: 123.31.38.177
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇻🇳 VN 02 - mqgg5630-cyber
   type: vless
   server: 150.95.109.109
   port: 2086
@@ -19,9 +12,9 @@ proxies:
   udp: true
   tls: false
   skip-cert-verify: true
-- name: 🇻🇳 VN 03 - mqgg5630-cyber
+- name: 🇻🇳 VN 02 - mqgg5630-cyber
   type: vless
-  server: Kir3.crackerbinam.org
+  server: 103.163.24.22
   port: 56026
   uuid: a1f0cbb8-c74a-4c27-b881-7b14d96aece1
   udp: true
@@ -32,7 +25,7 @@ proxies:
     short-id: 99676967e6867063
   servername: www.cloudflare.com
   client-fingerprint: chrome
-- name: 🇻🇳 VN 04 - mqgg5630-cyber
+- name: 🇻🇳 VN 03 - mqgg5630-cyber
   type: ss
   server: 123.31.38.177
   port: 19999
@@ -47,7 +40,6 @@ proxy-groups:
   - 🇻🇳 VN 01 - mqgg5630-cyber
   - 🇻🇳 VN 02 - mqgg5630-cyber
   - 🇻🇳 VN 03 - mqgg5630-cyber
-  - 🇻🇳 VN 04 - mqgg5630-cyber
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -56,6 +48,5 @@ proxy-groups:
   - 🇻🇳 VN 01 - mqgg5630-cyber
   - 🇻🇳 VN 02 - mqgg5630-cyber
   - 🇻🇳 VN 03 - mqgg5630-cyber
-  - 🇻🇳 VN 04 - mqgg5630-cyber
 rules:
 - MATCH,PROXIES

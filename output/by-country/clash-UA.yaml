@@ -5,24 +5,19 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇺🇦 UA 01 - mqgg5630-cyber
-  type: vmess
-  server: 178.94.237.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: ss
+  server: 178.93.231.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 178.94.237.8
 - name: 🇺🇦 UA 02 - mqgg5630-cyber
-  type: trojan
-  server: 152.175.12.244
-  port: 55619
-  password: e9f9014a-5c7e-4110-92bf-3823df3d1398
+  type: ss
+  server: 178.93.231.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  sni: www.biliimg.com
-  skip-cert-verify: true
 - name: 🇺🇦 UA 03 - mqgg5630-cyber
   type: ss
   server: 178.93.231.18
@@ -31,19 +26,13 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇺🇦 UA 04 - mqgg5630-cyber
-  type: vless
-  server: 91.196.163.185
-  port: 443
-  uuid: fda89998-7e9a-4494-857a-cd0d00661b58
+  type: trojan
+  server: 152.175.12.244
+  port: 55619
+  password: e9f9014a-5c7e-4110-92bf-3823df3d1398
   udp: true
-  tls: true
+  sni: www.biliimg.com
   skip-cert-verify: true
-  servername: uk1.connectsuite.org
-  network: ws
-  ws-opts:
-    path: /cdn-cgi/ws
-    headers:
-      Host: uk1.connectsuite.org
 proxy-groups:
 - name: PROXIES
   type: select
