@@ -5,18 +5,16 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇹🇭 TH 01 - mqgg5630-cyber
-  type: vless
-  server: aisplay.ais.co.th
-  port: 80
-  uuid: 1c5c61e1-af38-4424-a445-fe0f607de15c
+  type: vmess
+  server: 82.110.49.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
-  tls: false
+  tls: true
   skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /put
-    headers:
-      Host: ds6fb3q8fg3nh.cloudfront.net
+  servername: ''
 - name: 🇹🇭 TH 02 - mqgg5630-cyber
   type: vmess
   server: 82.110.49.17
@@ -27,8 +25,43 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: 82.110.49.17
 - name: 🇹🇭 TH 03 - mqgg5630-cyber
+  type: vmess
+  server: 82.110.49.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇹🇭 TH 04 - mqgg5630-cyber
+  type: vless
+  server: aisplay.ais.co.th
+  port: 80
+  uuid: 376a3c7f-f765-403d-ab16-b8ff7fed1f1a
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /yay
+    headers:
+      Host: d37bawnvqx75hf.cloudfront.net
+- name: 🇹🇭 TH 05 - mqgg5630-cyber
+  type: vmess
+  server: 82.110.49.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇹🇭 TH 06 - mqgg5630-cyber
   type: vless
   server: aisplay.ais.co.th
   port: 80
@@ -41,7 +74,7 @@ proxies:
     path: /hag
     headers:
       Host: dqui7e5fwurxg.cloudfront.net
-- name: 🇹🇭 TH 04 - mqgg5630-cyber
+- name: 🇹🇭 TH 07 - mqgg5630-cyber
   type: vmess
   server: 82.110.49.17
   port: 1270
@@ -51,44 +84,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 82.110.49.17
-- name: 🇹🇭 TH 05 - mqgg5630-cyber
-  type: vmess
-  server: 82.110.49.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇹🇭 TH 06 - mqgg5630-cyber
-  type: vless
-  server: aisplay.ais.co.th
-  port: 80
-  uuid: 1c5c61e1-af38-4424-a445-fe0f607de15c
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /put
-    headers:
-      Host: ds6fb3q8fg3nh.cloudfront.net
-- name: 🇹🇭 TH 07 - mqgg5630-cyber
-  type: vless
-  server: aisplay.ais.co.th
-  port: 80
-  uuid: 376a3c7f-f765-403d-ab16-b8ff7fed1f1a
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /yay
-    headers:
-      Host: d37bawnvqx75hf.cloudfront.net
+  servername: None
 - name: 🇹🇭 TH 08 - mqgg5630-cyber
   type: vmess
   server: 82.110.49.17
@@ -101,19 +97,6 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇹🇭 TH 09 - mqgg5630-cyber
-  type: vless
-  server: aisplay.ais.co.th
-  port: 80
-  uuid: 376a3c7f-f765-403d-ab16-b8ff7fed1f1a
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /yay
-    headers:
-      Host: d37bawnvqx75hf.cloudfront.net
-- name: 🇹🇭 TH 10 - mqgg5630-cyber
   type: vmess
   server: 82.110.49.17
   port: 1270
@@ -124,7 +107,53 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
+- name: 🇹🇭 TH 10 - mqgg5630-cyber
+  type: vmess
+  server: 82.110.49.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 - name: 🇹🇭 TH 11 - mqgg5630-cyber
+  type: vless
+  server: aisplay.ais.co.th
+  port: 80
+  uuid: 1c5c61e1-af38-4424-a445-fe0f607de15c
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /put
+    headers:
+      Host: ds6fb3q8fg3nh.cloudfront.net
+- name: 🇹🇭 TH 12 - mqgg5630-cyber
+  type: vmess
+  server: 82.110.49.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇹🇭 TH 13 - mqgg5630-cyber
+  type: vmess
+  server: 82.110.49.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇹🇭 TH 14 - mqgg5630-cyber
   type: vless
   server: 82.110.49.16
   port: 52014
@@ -138,68 +167,9 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: random
-- name: 🇹🇭 TH 12 - mqgg5630-cyber
-  type: vmess
-  server: 82.110.49.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 82.110.49.17
-- name: 🇹🇭 TH 13 - mqgg5630-cyber
-  type: vmess
-  server: 82.110.49.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇹🇭 TH 14 - mqgg5630-cyber
-  type: vless
-  server: aisplay.ais.co.th
-  port: 80
-  uuid: 12a4595e-70f1-4bbe-8ae8-eae3363c4891
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /ggf
-    headers:
-      Host: dz1wsoabehhmc.cloudfront.net
 - name: 🇹🇭 TH 15 - mqgg5630-cyber
   type: vless
-  server: aisplay.ais.co.th
-  port: 80
-  uuid: 1c5c61e1-af38-4424-a445-fe0f607de15c
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /put
-    headers:
-      Host: ds6fb3q8fg3nh.cloudfront.net
-- name: 🇹🇭 TH 16 - mqgg5630-cyber
-  type: vmess
-  server: 82.110.49.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇹🇭 TH 17 - mqgg5630-cyber
-  type: vless
-  server: 82.110.49.7
+  server: 82.110.49.16
   port: 52014
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   udp: true
@@ -211,6 +181,32 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: random
+- name: 🇹🇭 TH 16 - mqgg5630-cyber
+  type: vmess
+  server: 82.110.49.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 82.110.49.17
+- name: 🇹🇭 TH 17 - mqgg5630-cyber
+  type: vmess
+  server: 8.213.195.38
+  port: 31674
+  uuid: 59cb4547-90df-4a42-80a9-f610d15b0323
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /111
+    headers:
+      Host: None
 - name: 🇹🇭 TH 18 - mqgg5630-cyber
   type: vmess
   server: 82.110.49.15
@@ -224,7 +220,7 @@ proxies:
   servername: ''
 - name: 🇹🇭 TH 19 - mqgg5630-cyber
   type: vless
-  server: 82.110.49.16
+  server: 82.110.49.7
   port: 52014
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   udp: true

@@ -5,15 +5,8 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇸🇪 SE 01 - mqgg5630-cyber
-  type: ss
-  server: 45.159.13.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇸🇪 SE 02 - mqgg5630-cyber
   type: vmess
-  server: 62.93.166.174
+  server: 62.93.166.184
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -21,17 +14,10 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
-- name: 🇸🇪 SE 03 - mqgg5630-cyber
-  type: ss
-  server: 138.199.55.243
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇸🇪 SE 04 - mqgg5630-cyber
+  servername: xmfhlpy.com
+- name: 🇸🇪 SE 02 - mqgg5630-cyber
   type: vless
-  server: 151.247.88.52
+  server: 151.247.88.34
   port: 52014
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   udp: true
@@ -43,7 +29,18 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: random
-- name: 🇸🇪 SE 05 - mqgg5630-cyber
+- name: 🇸🇪 SE 03 - mqgg5630-cyber
+  type: vmess
+  server: 151.247.88.87
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇸🇪 SE 04 - mqgg5630-cyber
   type: vless
   server: 94.185.83.38
   port: 443
@@ -57,6 +54,20 @@ proxies:
     short-id: 1c3e8241a8743df9
   servername: brointelengence.com
   client-fingerprint: chrome
+- name: 🇸🇪 SE 05 - mqgg5630-cyber
+  type: vless
+  server: 104.21.84.217
+  port: 443
+  uuid: 14288ba3-e8e7-4287-bd29-992eb1c40958
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ws.holograms.media
+  network: ws
+  ws-opts:
+    path: /ws#TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560
+    headers:
+      Host: ws.holograms.media
 - name: 🇸🇪 SE 06 - mqgg5630-cyber
   type: ss
   server: 151.247.88.27
@@ -65,6 +76,177 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇸🇪 SE 07 - mqgg5630-cyber
+  type: vmess
+  server: 62.93.166.148
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇸🇪 SE 08 - mqgg5630-cyber
+  type: vmess
+  server: 151.247.88.26
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇸🇪 SE 09 - mqgg5630-cyber
+  type: vmess
+  server: 45.159.13.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇸🇪 SE 10 - mqgg5630-cyber
+  type: vmess
+  server: 151.247.88.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇸🇪 SE 11 - mqgg5630-cyber
+  type: vmess
+  server: 138.199.55.230
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇸🇪 SE 12 - mqgg5630-cyber
+  type: ss
+  server: 151.247.88.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇸🇪 SE 13 - mqgg5630-cyber
+  type: ss
+  server: 151.247.88.63
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇸🇪 SE 14 - mqgg5630-cyber
+  type: trojan
+  server: 152.175.12.244
+  port: 55619
+  password: 3eb7c0bc-7e98-4eb2-bcda-a083b977c843
+  udp: true
+  sni: www.biliimg.com
+  skip-cert-verify: true
+- name: 🇸🇪 SE 15 - mqgg5630-cyber
+  type: vmess
+  server: 62.93.166.184
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇸🇪 SE 16 - mqgg5630-cyber
+  type: vmess
+  server: 151.247.88.53
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇸🇪 SE 17 - mqgg5630-cyber
+  type: vless
+  server: 104.21.84.217
+  port: 443
+  uuid: 14288ba3-e8e7-4287-bd29-992eb1c40958
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ws.holograms.media
+  network: ws
+  ws-opts:
+    path: /ws#TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560
+    headers:
+      Host: ws.holograms.media
+- name: 🇸🇪 SE 18 - mqgg5630-cyber
+  type: ss
+  server: 45.159.13.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇸🇪 SE 19 - mqgg5630-cyber
+  type: ss
+  server: 138.199.55.243
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇸🇪 SE 20 - mqgg5630-cyber
+  type: vmess
+  server: 45.159.13.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 45.159.13.15
+- name: 🇸🇪 SE 21 - mqgg5630-cyber
+  type: vmess
+  server: 45.159.13.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 45.159.13.15
+- name: 🇸🇪 SE 22 - mqgg5630-cyber
+  type: vmess
+  server: 151.247.88.87
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇸🇪 SE 23 - mqgg5630-cyber
+  type: vmess
+  server: 151.247.88.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇸🇪 SE 24 - mqgg5630-cyber
   type: vmess
   server: 62.93.166.180
   port: 11371
@@ -75,20 +257,35 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇸🇪 SE 08 - mqgg5630-cyber
+- name: 🇸🇪 SE 25 - mqgg5630-cyber
+  type: vmess
+  server: 151.247.88.89
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇸🇪 SE 26 - mqgg5630-cyber
   type: ss
-  server: 151.247.88.9
+  server: 45.159.13.18
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇸🇪 SE 09 - mqgg5630-cyber
-  type: ss
-  server: 151.247.88.63
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇸🇪 SE 27 - mqgg5630-cyber
+  type: vmess
+  server: 151.247.88.44
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
 proxy-groups:
 - name: PROXIES
   type: select
@@ -103,6 +300,24 @@ proxy-groups:
   - 🇸🇪 SE 07 - mqgg5630-cyber
   - 🇸🇪 SE 08 - mqgg5630-cyber
   - 🇸🇪 SE 09 - mqgg5630-cyber
+  - 🇸🇪 SE 10 - mqgg5630-cyber
+  - 🇸🇪 SE 11 - mqgg5630-cyber
+  - 🇸🇪 SE 12 - mqgg5630-cyber
+  - 🇸🇪 SE 13 - mqgg5630-cyber
+  - 🇸🇪 SE 14 - mqgg5630-cyber
+  - 🇸🇪 SE 15 - mqgg5630-cyber
+  - 🇸🇪 SE 16 - mqgg5630-cyber
+  - 🇸🇪 SE 17 - mqgg5630-cyber
+  - 🇸🇪 SE 18 - mqgg5630-cyber
+  - 🇸🇪 SE 19 - mqgg5630-cyber
+  - 🇸🇪 SE 20 - mqgg5630-cyber
+  - 🇸🇪 SE 21 - mqgg5630-cyber
+  - 🇸🇪 SE 22 - mqgg5630-cyber
+  - 🇸🇪 SE 23 - mqgg5630-cyber
+  - 🇸🇪 SE 24 - mqgg5630-cyber
+  - 🇸🇪 SE 25 - mqgg5630-cyber
+  - 🇸🇪 SE 26 - mqgg5630-cyber
+  - 🇸🇪 SE 27 - mqgg5630-cyber
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -117,5 +332,23 @@ proxy-groups:
   - 🇸🇪 SE 07 - mqgg5630-cyber
   - 🇸🇪 SE 08 - mqgg5630-cyber
   - 🇸🇪 SE 09 - mqgg5630-cyber
+  - 🇸🇪 SE 10 - mqgg5630-cyber
+  - 🇸🇪 SE 11 - mqgg5630-cyber
+  - 🇸🇪 SE 12 - mqgg5630-cyber
+  - 🇸🇪 SE 13 - mqgg5630-cyber
+  - 🇸🇪 SE 14 - mqgg5630-cyber
+  - 🇸🇪 SE 15 - mqgg5630-cyber
+  - 🇸🇪 SE 16 - mqgg5630-cyber
+  - 🇸🇪 SE 17 - mqgg5630-cyber
+  - 🇸🇪 SE 18 - mqgg5630-cyber
+  - 🇸🇪 SE 19 - mqgg5630-cyber
+  - 🇸🇪 SE 20 - mqgg5630-cyber
+  - 🇸🇪 SE 21 - mqgg5630-cyber
+  - 🇸🇪 SE 22 - mqgg5630-cyber
+  - 🇸🇪 SE 23 - mqgg5630-cyber
+  - 🇸🇪 SE 24 - mqgg5630-cyber
+  - 🇸🇪 SE 25 - mqgg5630-cyber
+  - 🇸🇪 SE 26 - mqgg5630-cyber
+  - 🇸🇪 SE 27 - mqgg5630-cyber
 rules:
 - MATCH,PROXIES

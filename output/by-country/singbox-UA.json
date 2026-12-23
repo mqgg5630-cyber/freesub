@@ -9,8 +9,7 @@
       "outbounds": [
         "auto",
         "🇺🇦 UA 01 - mqgg5630-cyber",
-        "🇺🇦 UA 02 - mqgg5630-cyber",
-        "🇺🇦 UA 03 - mqgg5630-cyber"
+        "🇺🇦 UA 02 - mqgg5630-cyber"
       ]
     },
     {
@@ -18,54 +17,34 @@
       "tag": "auto",
       "outbounds": [
         "🇺🇦 UA 01 - mqgg5630-cyber",
-        "🇺🇦 UA 02 - mqgg5630-cyber",
-        "🇺🇦 UA 03 - mqgg5630-cyber"
+        "🇺🇦 UA 02 - mqgg5630-cyber"
       ],
       "url": "https://www.google.com/generate_204",
       "interval": "5m"
     },
     {
-      "type": "vmess",
-      "tag": "🇺🇦 UA 01 - mqgg5630-cyber",
-      "server": "178.94.237.6",
-      "server_port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "alter_id": 0,
-      "tls": {
-        "enabled": true,
-        "server_name": "178.94.237.6",
-        "insecure": true
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇺🇦 UA 02 - mqgg5630-cyber",
-      "server": "91.196.163.185",
-      "server_port": 443,
-      "uuid": "fda89998-7e9a-4494-857a-cd0d00661b58",
-      "tls": {
-        "enabled": true,
-        "server_name": "uk1.connectsuite.org",
-        "insecure": true
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/cdn-cgi/ws",
-        "headers": {
-          "Host": "uk1.connectsuite.org"
-        }
-      }
-    },
-    {
       "type": "trojan",
-      "tag": "🇺🇦 UA 03 - mqgg5630-cyber",
+      "tag": "🇺🇦 UA 01 - mqgg5630-cyber",
       "server": "152.175.12.244",
       "server_port": 55619,
       "password": "e9f9014a-5c7e-4110-92bf-3823df3d1398",
       "tls": {
         "enabled": true,
         "server_name": "www.biliimg.com",
+        "insecure": true
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇺🇦 UA 02 - mqgg5630-cyber",
+      "server": "178.94.237.8",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "alter_id": 0,
+      "tls": {
+        "enabled": true,
+        "server_name": "178.94.237.8",
         "insecure": true
       }
     },

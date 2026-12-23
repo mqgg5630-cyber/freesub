@@ -16,6 +16,50 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇹🇯 TJ 02 - mqgg5630-cyber
+  type: vmess
+  server: 186.241.190.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇹🇯 TJ 03 - mqgg5630-cyber
+  type: vmess
+  server: 186.241.190.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇹🇯 TJ 04 - mqgg5630-cyber
+  type: vmess
+  server: 186.241.190.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇹🇯 TJ 05 - mqgg5630-cyber
+  type: vmess
+  server: 186.241.190.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇹🇯 TJ 06 - mqgg5630-cyber
   type: vless
   server: 186.241.190.7
   port: 52014
@@ -36,6 +80,10 @@ proxy-groups:
   - AUTO
   - 🇹🇯 TJ 01 - mqgg5630-cyber
   - 🇹🇯 TJ 02 - mqgg5630-cyber
+  - 🇹🇯 TJ 03 - mqgg5630-cyber
+  - 🇹🇯 TJ 04 - mqgg5630-cyber
+  - 🇹🇯 TJ 05 - mqgg5630-cyber
+  - 🇹🇯 TJ 06 - mqgg5630-cyber
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -43,5 +91,9 @@ proxy-groups:
   proxies:
   - 🇹🇯 TJ 01 - mqgg5630-cyber
   - 🇹🇯 TJ 02 - mqgg5630-cyber
+  - 🇹🇯 TJ 03 - mqgg5630-cyber
+  - 🇹🇯 TJ 04 - mqgg5630-cyber
+  - 🇹🇯 TJ 05 - mqgg5630-cyber
+  - 🇹🇯 TJ 06 - mqgg5630-cyber
 rules:
 - MATCH,PROXIES

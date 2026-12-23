@@ -6,8 +6,8 @@ log-level: info
 proxies:
 - name: 🇸🇰 SK 01 - mqgg5630-cyber
   type: vmess
-  server: 178.83.150.6
-  port: 11371
+  server: 178.83.150.8
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -27,17 +27,6 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇸🇰 SK 03 - mqgg5630-cyber
-  type: vmess
-  server: 178.83.150.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇸🇰 SK 04 - mqgg5630-cyber
   type: vless
   server: 178.83.150.7
   port: 52014
@@ -51,6 +40,61 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: chrome
+- name: 🇸🇰 SK 04 - mqgg5630-cyber
+  type: vmess
+  server: 178.83.150.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇸🇰 SK 05 - mqgg5630-cyber
+  type: vmess
+  server: 178.83.150.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇸🇰 SK 06 - mqgg5630-cyber
+  type: vmess
+  server: 217.79.119.67
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇸🇰 SK 07 - mqgg5630-cyber
+  type: vmess
+  server: 178.83.150.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇸🇰 SK 08 - mqgg5630-cyber
+  type: vmess
+  server: 178.83.150.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 proxy-groups:
 - name: PROXIES
   type: select
@@ -60,6 +104,10 @@ proxy-groups:
   - 🇸🇰 SK 02 - mqgg5630-cyber
   - 🇸🇰 SK 03 - mqgg5630-cyber
   - 🇸🇰 SK 04 - mqgg5630-cyber
+  - 🇸🇰 SK 05 - mqgg5630-cyber
+  - 🇸🇰 SK 06 - mqgg5630-cyber
+  - 🇸🇰 SK 07 - mqgg5630-cyber
+  - 🇸🇰 SK 08 - mqgg5630-cyber
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -69,5 +117,9 @@ proxy-groups:
   - 🇸🇰 SK 02 - mqgg5630-cyber
   - 🇸🇰 SK 03 - mqgg5630-cyber
   - 🇸🇰 SK 04 - mqgg5630-cyber
+  - 🇸🇰 SK 05 - mqgg5630-cyber
+  - 🇸🇰 SK 06 - mqgg5630-cyber
+  - 🇸🇰 SK 07 - mqgg5630-cyber
+  - 🇸🇰 SK 08 - mqgg5630-cyber
 rules:
 - MATCH,PROXIES
