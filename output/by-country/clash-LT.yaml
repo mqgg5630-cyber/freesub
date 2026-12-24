@@ -6,17 +6,6 @@ log-level: info
 proxies:
 - name: 🇱🇹 LT 01 - mqgg5630-cyber
   type: vmess
-  server: 87.86.208.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 87.86.208.8
-- name: 🇱🇹 LT 02 - mqgg5630-cyber
-  type: vmess
   server: 87.86.208.15
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -25,7 +14,83 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
+- name: 🇱🇹 LT 02 - mqgg5630-cyber
+  type: vless
+  server: 93.115.24.245
+  port: 443
+  uuid: de84ebc1-b565-4036-8bdd-5e6e3612a516
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: jz3Op12vkRb1rBSiTh3Qn8MA2gnTJRZRYGBfd6dL4jE
+    short-id: ''
+  servername: lt.caminoso.com
+  client-fingerprint: firefox
+- name: 🇱🇹 LT 03 - mqgg5630-cyber
+  type: vless
+  server: 84.32.215.27
+  port: 443
+  uuid: a5d47cbf-5cc7-4054-a4af-9db90eb080f1
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: U7HBZ8z_lEujP46JoRz5YmA_iKLd4Gx3TP3nG5LV7VQ
+    short-id: 8cb4b6e9719e
+  servername: lt.bvps.cloud
+  client-fingerprint: firefox
+- name: 🇱🇹 LT 04 - mqgg5630-cyber
+  type: vless
+  server: 84.32.214.162
+  port: 443
+  uuid: 72bbc413-5e5a-4ccc-900e-6be220b0de03
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  flow: xtls-rprx-vision
+  servername: app.streamru19.net
+- name: 🇱🇹 LT 05 - mqgg5630-cyber
+  type: vless
+  server: app.streamru19.net
+  port: 443
+  uuid: 72bbc413-5e5a-4ccc-900e-6be220b0de03
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  flow: xtls-rprx-vision
+  servername: app.streamru19.net
+- name: 🇱🇹 LT 06 - mqgg5630-cyber
+  type: vless
+  server: 93.115.24.245
+  port: 443
+  uuid: de84ebc1-b565-4036-8bdd-5e6e3612a516
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: jz3Op12vkRb1rBSiTh3Qn8MA2gnTJRZRYGBfd6dL4jE
+    short-id: ''
+  servername: lt.caminoso.com
+  client-fingerprint: firefox
+- name: 🇱🇹 LT 07 - mqgg5630-cyber
+  type: vless
+  server: 84.32.215.40
+  port: 443
+  uuid: 7914b0c4-dbef-437c-8034-13f45ea204ea
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: vrcsm8L_tY7sNbnCEdLCEjOthh_w9bdWS3wFPgsIomk
+    short-id: 4fa44664f6a566d3
+  servername: ltnew.aether-runet.top
+  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
@@ -33,6 +98,11 @@ proxy-groups:
   - AUTO
   - 🇱🇹 LT 01 - mqgg5630-cyber
   - 🇱🇹 LT 02 - mqgg5630-cyber
+  - 🇱🇹 LT 03 - mqgg5630-cyber
+  - 🇱🇹 LT 04 - mqgg5630-cyber
+  - 🇱🇹 LT 05 - mqgg5630-cyber
+  - 🇱🇹 LT 06 - mqgg5630-cyber
+  - 🇱🇹 LT 07 - mqgg5630-cyber
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -40,5 +110,10 @@ proxy-groups:
   proxies:
   - 🇱🇹 LT 01 - mqgg5630-cyber
   - 🇱🇹 LT 02 - mqgg5630-cyber
+  - 🇱🇹 LT 03 - mqgg5630-cyber
+  - 🇱🇹 LT 04 - mqgg5630-cyber
+  - 🇱🇹 LT 05 - mqgg5630-cyber
+  - 🇱🇹 LT 06 - mqgg5630-cyber
+  - 🇱🇹 LT 07 - mqgg5630-cyber
 rules:
 - MATCH,PROXIES

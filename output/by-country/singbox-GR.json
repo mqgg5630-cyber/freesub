@@ -27,20 +27,6 @@
     {
       "type": "vmess",
       "tag": "🇬🇷 GR 01 - mqgg5630-cyber",
-      "server": "82.47.179.17",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "alter_id": 0,
-      "tls": {
-        "enabled": true,
-        "server_name": "None",
-        "insecure": true
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇬🇷 GR 02 - mqgg5630-cyber",
       "server": "82.47.179.24",
       "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -53,6 +39,28 @@
       }
     },
     {
+      "type": "vless",
+      "tag": "🇬🇷 GR 02 - mqgg5630-cyber",
+      "server": "85.90.197.220",
+      "server_port": 443,
+      "uuid": "8f704ed6-9a1a-4d04-94dd-1bff501716de",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.cloudflare.com",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "safari"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "biNcdU5mywtNw-KyPpLHindBxdEyAolT1WJ26N0b7y4",
+          "short_id": "94acb54627612d43"
+        }
+      }
+    },
+    {
       "type": "vmess",
       "tag": "🇬🇷 GR 03 - mqgg5630-cyber",
       "server": "82.47.179.17",
@@ -62,7 +70,7 @@
       "alter_id": 0,
       "tls": {
         "enabled": true,
-        "server_name": "82.47.179.17",
+        "server_name": "None",
         "insecure": true
       }
     },

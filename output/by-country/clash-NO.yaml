@@ -5,16 +5,12 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇳🇴 NO 01 - mqgg5630-cyber
-  type: vmess
-  server: 82.40.51.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: ss
+  server: 82.40.51.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
 - name: 🇳🇴 NO 02 - mqgg5630-cyber
   type: vmess
   server: 84.75.165.24
@@ -25,26 +21,8 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: None
 - name: 🇳🇴 NO 03 - mqgg5630-cyber
-  type: vmess
-  server: 84.75.165.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 84.75.165.6
-- name: 🇳🇴 NO 04 - mqgg5630-cyber
-  type: ss
-  server: 82.40.51.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇳🇴 NO 05 - mqgg5630-cyber
   type: vmess
   server: 84.75.165.17
   port: 1270
@@ -55,9 +33,9 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 84.75.165.17
-- name: 🇳🇴 NO 06 - mqgg5630-cyber
+- name: 🇳🇴 NO 04 - mqgg5630-cyber
   type: vmess
-  server: 84.75.165.24
+  server: 84.75.165.6
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -65,18 +43,21 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
-- name: 🇳🇴 NO 07 - mqgg5630-cyber
-  type: vmess
-  server: 82.40.51.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  servername: 84.75.165.6
+- name: 🇳🇴 NO 05 - mqgg5630-cyber
+  type: vless
+  server: 82.40.51.16
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
 proxy-groups:
 - name: PROXIES
   type: select
@@ -87,8 +68,6 @@ proxy-groups:
   - 🇳🇴 NO 03 - mqgg5630-cyber
   - 🇳🇴 NO 04 - mqgg5630-cyber
   - 🇳🇴 NO 05 - mqgg5630-cyber
-  - 🇳🇴 NO 06 - mqgg5630-cyber
-  - 🇳🇴 NO 07 - mqgg5630-cyber
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -99,7 +78,5 @@ proxy-groups:
   - 🇳🇴 NO 03 - mqgg5630-cyber
   - 🇳🇴 NO 04 - mqgg5630-cyber
   - 🇳🇴 NO 05 - mqgg5630-cyber
-  - 🇳🇴 NO 06 - mqgg5630-cyber
-  - 🇳🇴 NO 07 - mqgg5630-cyber
 rules:
 - MATCH,PROXIES
