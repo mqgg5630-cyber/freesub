@@ -6,20 +6,12 @@ log-level: info
 proxies:
 - name: 🇦🇪 阿联酋 (UAE) 01 - mqgg5630-cyber
   type: ss
-  server: 151.241.19.36
+  server: 151.241.19.29
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇦🇪 阿联酋 (UAE) 02 - mqgg5630-cyber
-  type: trojan
-  server: 152.175.12.244
-  port: 55619
-  password: 0bb3b49a-7573-4d28-bf0c-d3f7777d8f9b
-  udp: true
-  sni: www.biliimg.com
-  skip-cert-verify: true
-- name: 🇦🇪 阿联酋 (UAE) 03 - mqgg5630-cyber
   type: vless
   server: 95.174.68.188
   port: 14430
@@ -32,9 +24,9 @@ proxies:
     path: /vless
     headers:
       Host: 95.174.68.188
-- name: 🇦🇪 阿联酋 (UAE) 04 - mqgg5630-cyber
+- name: 🇦🇪 阿联酋 (UAE) 03 - mqgg5630-cyber
   type: ss
-  server: 151.241.19.29
+  server: 151.241.19.36
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -47,7 +39,6 @@ proxy-groups:
   - 🇦🇪 阿联酋 (UAE) 01 - mqgg5630-cyber
   - 🇦🇪 阿联酋 (UAE) 02 - mqgg5630-cyber
   - 🇦🇪 阿联酋 (UAE) 03 - mqgg5630-cyber
-  - 🇦🇪 阿联酋 (UAE) 04 - mqgg5630-cyber
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -56,6 +47,5 @@ proxy-groups:
   - 🇦🇪 阿联酋 (UAE) 01 - mqgg5630-cyber
   - 🇦🇪 阿联酋 (UAE) 02 - mqgg5630-cyber
   - 🇦🇪 阿联酋 (UAE) 03 - mqgg5630-cyber
-  - 🇦🇪 阿联酋 (UAE) 04 - mqgg5630-cyber
 rules:
 - MATCH,PROXIES
