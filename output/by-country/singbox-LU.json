@@ -10,8 +10,7 @@
         "auto",
         "🇱🇺 LU 01 - mqgg5630-cyber",
         "🇱🇺 LU 02 - mqgg5630-cyber",
-        "🇱🇺 LU 03 - mqgg5630-cyber",
-        "🇱🇺 LU 04 - mqgg5630-cyber"
+        "🇱🇺 LU 03 - mqgg5630-cyber"
       ]
     },
     {
@@ -20,19 +19,24 @@
       "outbounds": [
         "🇱🇺 LU 01 - mqgg5630-cyber",
         "🇱🇺 LU 02 - mqgg5630-cyber",
-        "🇱🇺 LU 03 - mqgg5630-cyber",
-        "🇱🇺 LU 04 - mqgg5630-cyber"
+        "🇱🇺 LU 03 - mqgg5630-cyber"
       ],
       "url": "https://www.google.com/generate_204",
       "interval": "5m"
     },
     {
-      "type": "shadowsocks",
+      "type": "vmess",
       "tag": "🇱🇺 LU 01 - mqgg5630-cyber",
-      "server": "158.173.198.9",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+      "server": "158.173.198.8",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "alter_id": 0,
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": true
+      }
     },
     {
       "type": "vmess",
@@ -49,37 +53,12 @@
       }
     },
     {
-      "type": "vmess",
+      "type": "shadowsocks",
       "tag": "🇱🇺 LU 03 - mqgg5630-cyber",
-      "server": "158.173.198.8",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "alter_id": 0,
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": true
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇱🇺 LU 04 - mqgg5630-cyber",
-      "server": "104.25.245.106",
-      "server_port": 443,
-      "uuid": "54a84681-99f5-4cff-b42a-832746b0877d",
-      "tls": {
-        "enabled": true,
-        "server_name": "xx.jimobenpao.com",
-        "insecure": true
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/",
-        "headers": {
-          "Host": "xx.jimobenpao.com"
-        }
-      }
+      "server": "158.173.198.9",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
       "type": "direct",

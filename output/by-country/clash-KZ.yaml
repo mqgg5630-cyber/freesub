@@ -5,6 +5,26 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇰🇿 KZ 01 - mqgg5630-cyber
+  type: vless
+  server: 5.180.52.135
+  port: 443
+  uuid: b7ee2aa5-f439-4de9-8cda-17bf5c01155d
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  flow: xtls-rprx-vision
+  servername: kz1.yndx-game.com
+- name: 🇰🇿 KZ 02 - mqgg5630-cyber
+  type: vless
+  server: 5.180.52.135
+  port: 443
+  uuid: b7ee2aa5-f439-4de9-8cda-17bf5c01155d
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  flow: xtls-rprx-vision
+  servername: kz1.yndx-game.com
+- name: 🇰🇿 KZ 03 - mqgg5630-cyber
   type: vmess
   server: 89.44.193.52
   port: 443
@@ -20,41 +40,6 @@ proxies:
     path: /7788/secret
     headers:
       Host: ''
-- name: 🇰🇿 KZ 02 - mqgg5630-cyber
-  type: vless
-  server: 5.180.52.135
-  port: 443
-  uuid: b7ee2aa5-f439-4de9-8cda-17bf5c01155d
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  flow: xtls-rprx-vision
-  servername: kz1.yndx-game.com
-- name: 🇰🇿 KZ 03 - mqgg5630-cyber
-  type: vmess
-  server: 38.107.234.57
-  port: 80
-  uuid: 567f4be5-12ab-42e1-b8d9-db6fd1fdd31c
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /vmess/
-    headers:
-      Host: 3h-kazakhstan1.09vpn.com
-- name: 🇰🇿 KZ 04 - mqgg5630-cyber
-  type: vless
-  server: 5.180.52.135
-  port: 443
-  uuid: b7ee2aa5-f439-4de9-8cda-17bf5c01155d
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  flow: xtls-rprx-vision
-  servername: kz1.yndx-game.com
 proxy-groups:
 - name: PROXIES
   type: select
@@ -63,7 +48,6 @@ proxy-groups:
   - 🇰🇿 KZ 01 - mqgg5630-cyber
   - 🇰🇿 KZ 02 - mqgg5630-cyber
   - 🇰🇿 KZ 03 - mqgg5630-cyber
-  - 🇰🇿 KZ 04 - mqgg5630-cyber
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -72,6 +56,5 @@ proxy-groups:
   - 🇰🇿 KZ 01 - mqgg5630-cyber
   - 🇰🇿 KZ 02 - mqgg5630-cyber
   - 🇰🇿 KZ 03 - mqgg5630-cyber
-  - 🇰🇿 KZ 04 - mqgg5630-cyber
 rules:
 - MATCH,PROXIES
