@@ -5,33 +5,41 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇹🇭 TH 01 - mqgg5630-cyber
-  type: vless
-  server: 82.110.49.16
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  type: vmess
+  server: 82.110.49.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: random
+  servername: xmfhlpy.com
 - name: 🇹🇭 TH 02 - mqgg5630-cyber
   type: vless
-  server: 119.59.98.52
-  port: 443
-  uuid: 64f1b1f0-6544-41c0-9ebf-c57997383b63
+  server: aisplay.ais.co.th
+  port: 80
+  uuid: 1c5c61e1-af38-4424-a445-fe0f607de15c
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /put
+    headers:
+      Host: ds6fb3q8fg3nh.cloudfront.net
+- name: 🇹🇭 TH 03 - mqgg5630-cyber
+  type: vmess
+  server: 82.110.49.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  reality-opts:
-    public-key: bmQbCKcwi4TgSEPMOd9q0mcsvHc50R9NS3IHpHJyq3A
-    short-id: a6d88500078b6e0e
-  servername: www.cloudflare.com
-  client-fingerprint: chrome
-- name: 🇹🇭 TH 03 - mqgg5630-cyber
+  servername: ''
+- name: 🇹🇭 TH 04 - mqgg5630-cyber
   type: vmess
   server: 82.110.49.15
   port: 11371
@@ -42,7 +50,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇹🇭 TH 04 - mqgg5630-cyber
+- name: 🇹🇭 TH 05 - mqgg5630-cyber
   type: vmess
   server: 82.110.49.17
   port: 1270
@@ -53,20 +61,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
-- name: 🇹🇭 TH 05 - mqgg5630-cyber
-  type: vless
-  server: 82.110.49.16
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: random
 - name: 🇹🇭 TH 06 - mqgg5630-cyber
   type: vmess
   server: 82.110.49.17
@@ -77,7 +71,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
 - name: 🇹🇭 TH 07 - mqgg5630-cyber
   type: vmess
   server: 82.110.49.15
@@ -91,17 +85,18 @@ proxies:
   servername: ''
 - name: 🇹🇭 TH 08 - mqgg5630-cyber
   type: vless
-  server: aisplay.ais.co.th
-  port: 80
-  uuid: 1c5c61e1-af38-4424-a445-fe0f607de15c
+  server: 82.110.49.16
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   udp: true
-  tls: false
+  tls: true
   skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /put
-    headers:
-      Host: ds6fb3q8fg3nh.cloudfront.net
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
 - name: 🇹🇭 TH 09 - mqgg5630-cyber
   type: vmess
   server: 82.110.49.17
@@ -112,8 +107,35 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 - name: 🇹🇭 TH 10 - mqgg5630-cyber
+  type: vless
+  server: 82.110.49.16
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+- name: 🇹🇭 TH 11 - mqgg5630-cyber
+  type: vless
+  server: aisplay.ais.co.th
+  port: 80
+  uuid: 12a4595e-70f1-4bbe-8ae8-eae3363c4891
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /ggf
+    headers:
+      Host: dz1wsoabehhmc.cloudfront.net
+- name: 🇹🇭 TH 12 - mqgg5630-cyber
   type: vmess
   server: 82.110.49.17
   port: 1270
@@ -124,29 +146,86 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇹🇭 TH 11 - mqgg5630-cyber
-  type: vmess
-  server: 82.110.49.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇹🇭 TH 12 - mqgg5630-cyber
-  type: vmess
-  server: 82.110.49.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
 - name: 🇹🇭 TH 13 - mqgg5630-cyber
+  type: vless
+  server: aisplay.ais.co.th
+  port: 80
+  uuid: 376a3c7f-f765-403d-ab16-b8ff7fed1f1a
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /yay
+    headers:
+      Host: d37bawnvqx75hf.cloudfront.net
+- name: 🇹🇭 TH 14 - mqgg5630-cyber
+  type: vless
+  server: 119.59.98.52
+  port: 443
+  uuid: 64f1b1f0-6544-41c0-9ebf-c57997383b63
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: bmQbCKcwi4TgSEPMOd9q0mcsvHc50R9NS3IHpHJyq3A
+    short-id: a6d88500078b6e0e
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
+- name: 🇹🇭 TH 15 - mqgg5630-cyber
+  type: vmess
+  server: 82.110.49.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇹🇭 TH 16 - mqgg5630-cyber
+  type: vless
+  server: aisplay.ais.co.th
+  port: 80
+  uuid: 376a3c7f-f765-403d-ab16-b8ff7fed1f1a
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /yay
+    headers:
+      Host: d37bawnvqx75hf.cloudfront.net
+- name: 🇹🇭 TH 17 - mqgg5630-cyber
+  type: vmess
+  server: 8.213.195.38
+  port: 31674
+  uuid: 59cb4547-90df-4a42-80a9-f610d15b0323
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /111
+    headers:
+      Host: 8.213.195.38
+- name: 🇹🇭 TH 18 - mqgg5630-cyber
+  type: vless
+  server: 82.110.49.7
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+- name: 🇹🇭 TH 19 - mqgg5630-cyber
   type: vless
   server: 119.59.98.52
   port: 443
@@ -159,17 +238,6 @@ proxies:
     short-id: a6d88500078b6e0e
   servername: www.cloudflare.com
   client-fingerprint: firefox
-- name: 🇹🇭 TH 14 - mqgg5630-cyber
-  type: vmess
-  server: 82.110.49.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
 proxy-groups:
 - name: PROXIES
   type: select
@@ -189,6 +257,11 @@ proxy-groups:
   - 🇹🇭 TH 12 - mqgg5630-cyber
   - 🇹🇭 TH 13 - mqgg5630-cyber
   - 🇹🇭 TH 14 - mqgg5630-cyber
+  - 🇹🇭 TH 15 - mqgg5630-cyber
+  - 🇹🇭 TH 16 - mqgg5630-cyber
+  - 🇹🇭 TH 17 - mqgg5630-cyber
+  - 🇹🇭 TH 18 - mqgg5630-cyber
+  - 🇹🇭 TH 19 - mqgg5630-cyber
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -208,5 +281,10 @@ proxy-groups:
   - 🇹🇭 TH 12 - mqgg5630-cyber
   - 🇹🇭 TH 13 - mqgg5630-cyber
   - 🇹🇭 TH 14 - mqgg5630-cyber
+  - 🇹🇭 TH 15 - mqgg5630-cyber
+  - 🇹🇭 TH 16 - mqgg5630-cyber
+  - 🇹🇭 TH 17 - mqgg5630-cyber
+  - 🇹🇭 TH 18 - mqgg5630-cyber
+  - 🇹🇭 TH 19 - mqgg5630-cyber
 rules:
 - MATCH,PROXIES

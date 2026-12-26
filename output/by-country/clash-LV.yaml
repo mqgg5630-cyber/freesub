@@ -5,28 +5,6 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇱🇻 LV 01 - mqgg5630-cyber
-  type: vmess
-  server: 87.82.206.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇱🇻 LV 02 - mqgg5630-cyber
-  type: vmess
-  server: 87.82.206.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 87.82.206.8
-- name: 🇱🇻 LV 03 - mqgg5630-cyber
   type: vless
   server: 195.123.213.218
   port: 443
@@ -40,20 +18,28 @@ proxies:
     short-id: 3893b2c91ed5b2e3
   servername: www.cloudflare.com
   client-fingerprint: firefox
-- name: 🇱🇻 LV 04 - mqgg5630-cyber
-  type: vless
-  server: 8.6.112.0
-  port: 443
-  uuid: e324f793-580c-43b7-9d23-58119efbcc9d
+- name: 🇱🇻 LV 02 - mqgg5630-cyber
+  type: vmess
+  server: 87.82.206.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: worker3.cexop17836.workers.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: worker3.cexop17836.workers.dev
+  servername: 87.82.206.8
+- name: 🇱🇻 LV 03 - mqgg5630-cyber
+  type: vmess
+  server: 87.82.206.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
 proxy-groups:
 - name: PROXIES
   type: select
@@ -62,7 +48,6 @@ proxy-groups:
   - 🇱🇻 LV 01 - mqgg5630-cyber
   - 🇱🇻 LV 02 - mqgg5630-cyber
   - 🇱🇻 LV 03 - mqgg5630-cyber
-  - 🇱🇻 LV 04 - mqgg5630-cyber
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -71,6 +56,5 @@ proxy-groups:
   - 🇱🇻 LV 01 - mqgg5630-cyber
   - 🇱🇻 LV 02 - mqgg5630-cyber
   - 🇱🇻 LV 03 - mqgg5630-cyber
-  - 🇱🇻 LV 04 - mqgg5630-cyber
 rules:
 - MATCH,PROXIES

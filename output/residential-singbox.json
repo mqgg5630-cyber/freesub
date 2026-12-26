@@ -8,14 +8,16 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇺🇸 美国 (United States) 01 (家宽) - mqgg5630-cyber"
+        "🇺🇸 美国 (United States) 01 (家宽) - mqgg5630-cyber",
+        "🇰🇷 韩国 (South Korea) 02 (家宽) - mqgg5630-cyber"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇺🇸 美国 (United States) 01 (家宽) - mqgg5630-cyber"
+        "🇺🇸 美国 (United States) 01 (家宽) - mqgg5630-cyber",
+        "🇰🇷 韩国 (South Korea) 02 (家宽) - mqgg5630-cyber"
       ],
       "url": "https://www.google.com/generate_204",
       "interval": "5m"
@@ -31,6 +33,14 @@
         "server_name": "germanyhetz.onlineblog.ir",
         "insecure": true
       }
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇰🇷 韩国 (South Korea) 02 (家宽) - mqgg5630-cyber",
+      "server": "115.161.136.145",
+      "server_port": 10099,
+      "method": "chacha20-ietf-poly1305",
+      "password": "12242"
     },
     {
       "type": "direct",
