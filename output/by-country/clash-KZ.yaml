@@ -14,47 +14,17 @@ proxies:
   skip-cert-verify: true
   flow: xtls-rprx-vision
   servername: kz1.yndx-game.com
-- name: 🇰🇿 KZ 02 - mqgg5630-cyber
-  type: vless
-  server: 5.180.52.135
-  port: 443
-  uuid: b7ee2aa5-f439-4de9-8cda-17bf5c01155d
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  flow: xtls-rprx-vision
-  servername: kz1.yndx-game.com
-- name: 🇰🇿 KZ 03 - mqgg5630-cyber
-  type: vmess
-  server: 89.44.193.52
-  port: 443
-  uuid: 34417210-fdd7-4168-f99f-9b68e8874a7d
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-  network: ws
-  ws-opts:
-    path: /7788/secret
-    headers:
-      Host: ''
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇰🇿 KZ 01 - mqgg5630-cyber
-  - 🇰🇿 KZ 02 - mqgg5630-cyber
-  - 🇰🇿 KZ 03 - mqgg5630-cyber
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
   - 🇰🇿 KZ 01 - mqgg5630-cyber
-  - 🇰🇿 KZ 02 - mqgg5630-cyber
-  - 🇰🇿 KZ 03 - mqgg5630-cyber
 rules:
 - MATCH,PROXIES

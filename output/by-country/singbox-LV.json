@@ -8,14 +8,20 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇱🇻 LV 01 - mqgg5630-cyber"
+        "🇱🇻 LV 01 - mqgg5630-cyber",
+        "🇱🇻 LV 02 - mqgg5630-cyber",
+        "🇱🇻 LV 03 - mqgg5630-cyber",
+        "🇱🇻 LV 04 - mqgg5630-cyber"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇱🇻 LV 01 - mqgg5630-cyber"
+        "🇱🇻 LV 01 - mqgg5630-cyber",
+        "🇱🇻 LV 02 - mqgg5630-cyber",
+        "🇱🇻 LV 03 - mqgg5630-cyber",
+        "🇱🇻 LV 04 - mqgg5630-cyber"
       ],
       "url": "https://www.google.com/generate_204",
       "interval": "5m"
@@ -23,15 +29,70 @@
     {
       "type": "vmess",
       "tag": "🇱🇻 LV 01 - mqgg5630-cyber",
-      "server": "87.82.206.17",
+      "server": "87.82.206.15",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "alter_id": 0,
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": true
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇱🇻 LV 02 - mqgg5630-cyber",
+      "server": "87.82.206.8",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
       "alter_id": 0,
       "tls": {
         "enabled": true,
-        "server_name": "None",
+        "server_name": "87.82.206.8",
         "insecure": true
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇱🇻 LV 03 - mqgg5630-cyber",
+      "server": "195.123.213.218",
+      "server_port": 443,
+      "uuid": "d59ebc9b-7dbb-4794-a033-c6688b986d70",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.cloudflare.com",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "yPYdZ8v0Sq9aIWHXPQHzmYPLCCJEc4AHFC5FJrNzKSw",
+          "short_id": "3893b2c91ed5b2e3"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇱🇻 LV 04 - mqgg5630-cyber",
+      "server": "8.6.112.0",
+      "server_port": 443,
+      "uuid": "e324f793-580c-43b7-9d23-58119efbcc9d",
+      "tls": {
+        "enabled": true,
+        "server_name": "worker3.cexop17836.workers.dev",
+        "insecure": true
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "worker3.cexop17836.workers.dev"
+        }
       }
     },
     {
