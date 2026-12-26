@@ -8,14 +8,16 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇳🇴 NO 01 - mqgg5630-cyber"
+        "🇳🇴 NO 01 - mqgg5630-cyber",
+        "🇳🇴 NO 02 - mqgg5630-cyber"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇳🇴 NO 01 - mqgg5630-cyber"
+        "🇳🇴 NO 01 - mqgg5630-cyber",
+        "🇳🇴 NO 02 - mqgg5630-cyber"
       ],
       "url": "https://www.google.com/generate_204",
       "interval": "5m"
@@ -23,14 +25,28 @@
     {
       "type": "vmess",
       "tag": "🇳🇴 NO 01 - mqgg5630-cyber",
-      "server": "84.75.165.24",
+      "server": "82.40.51.6",
       "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
       "alter_id": 0,
       "tls": {
         "enabled": true,
-        "server_name": "84.75.165.24",
+        "server_name": "82.40.51.6",
+        "insecure": true
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇳🇴 NO 02 - mqgg5630-cyber",
+      "server": "82.40.51.15",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "alter_id": 0,
+      "tls": {
+        "enabled": true,
+        "server_name": "82.40.51.15",
         "insecure": true
       }
     },

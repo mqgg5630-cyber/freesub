@@ -35,17 +35,9 @@
       "interval": "5m"
     },
     {
-      "type": "shadowsocks",
-      "tag": "🇺🇦 UA 01 - mqgg5630-cyber",
-      "server": "194.38.23.137",
-      "server_port": 51348,
-      "method": "chacha20-ietf-poly1305",
-      "password": "QYJcu51mjvGy20DYyGj9RPWcXKw0FNYTDWNU3e"
-    },
-    {
       "type": "vless",
-      "tag": "🇺🇦 UA 02 - mqgg5630-cyber",
-      "server": "178.93.231.7",
+      "tag": "🇺🇦 UA 01 - mqgg5630-cyber",
+      "server": "178.93.231.16",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
       "flow": "xtls-rprx-vision",
@@ -63,6 +55,14 @@
           "short_id": "d4b7e8c1a9f2b3e5"
         }
       }
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇺🇦 UA 02 - mqgg5630-cyber",
+      "server": "194.38.23.137",
+      "server_port": 51348,
+      "method": "chacha20-ietf-poly1305",
+      "password": "QYJcu51mjvGy20DYyGj9RPWcXKw0FNYTDWNU3e"
     },
     {
       "type": "vless",
@@ -77,7 +77,7 @@
         "insecure": true,
         "utls": {
           "enabled": true,
-          "fingerprint": "random"
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
@@ -89,20 +89,42 @@
     {
       "type": "vmess",
       "tag": "🇺🇦 UA 04 - mqgg5630-cyber",
-      "server": "178.93.231.6",
+      "server": "178.94.237.6",
       "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
       "alter_id": 0,
       "tls": {
         "enabled": true,
-        "server_name": "178.93.231.6",
+        "server_name": "178.94.237.6",
         "insecure": true
       }
     },
     {
-      "type": "shadowsocks",
+      "type": "vless",
       "tag": "🇺🇦 UA 05 - mqgg5630-cyber",
+      "server": "178.93.231.16",
+      "server_port": 52014,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "cloudflare.com",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
+        }
+      }
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇺🇦 UA 06 - mqgg5630-cyber",
       "server": "178.93.231.18",
       "server_port": 19999,
       "method": "aes-256-gcm",
@@ -110,7 +132,7 @@
     },
     {
       "type": "vless",
-      "tag": "🇺🇦 UA 06 - mqgg5630-cyber",
+      "tag": "🇺🇦 UA 07 - mqgg5630-cyber",
       "server": "178.93.231.16",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
@@ -131,17 +153,9 @@
       }
     },
     {
-      "type": "shadowsocks",
-      "tag": "🇺🇦 UA 07 - mqgg5630-cyber",
-      "server": "178.93.231.18",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
       "type": "vless",
       "tag": "🇺🇦 UA 08 - mqgg5630-cyber",
-      "server": "178.93.231.16",
+      "server": "178.93.231.7",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
       "flow": "xtls-rprx-vision",
@@ -151,7 +165,7 @@
         "insecure": true,
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "random"
         },
         "reality": {
           "enabled": true,

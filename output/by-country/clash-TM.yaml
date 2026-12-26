@@ -19,28 +19,6 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: chrome
 - name: 🇹🇲 TM 02 - mqgg5630-cyber
-  type: vmess
-  server: 212.60.154.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇹🇲 TM 03 - mqgg5630-cyber
-  type: vmess
-  server: 212.60.154.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇹🇲 TM 04 - mqgg5630-cyber
   type: vless
   server: 212.60.154.7
   port: 52014
@@ -54,10 +32,10 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: chrome
-- name: 🇹🇲 TM 05 - mqgg5630-cyber
+- name: 🇹🇲 TM 03 - mqgg5630-cyber
   type: vmess
-  server: 212.60.154.6
-  port: 11371
+  server: 212.60.154.17
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -65,6 +43,17 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
+- name: 🇹🇲 TM 04 - mqgg5630-cyber
+  type: vmess
+  server: 212.60.154.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 proxy-groups:
 - name: PROXIES
   type: select
@@ -74,7 +63,6 @@ proxy-groups:
   - 🇹🇲 TM 02 - mqgg5630-cyber
   - 🇹🇲 TM 03 - mqgg5630-cyber
   - 🇹🇲 TM 04 - mqgg5630-cyber
-  - 🇹🇲 TM 05 - mqgg5630-cyber
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -84,6 +72,5 @@ proxy-groups:
   - 🇹🇲 TM 02 - mqgg5630-cyber
   - 🇹🇲 TM 03 - mqgg5630-cyber
   - 🇹🇲 TM 04 - mqgg5630-cyber
-  - 🇹🇲 TM 05 - mqgg5630-cyber
 rules:
 - MATCH,PROXIES
