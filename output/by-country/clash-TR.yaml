@@ -5,43 +5,13 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇹🇷 土耳其 (Turkey) 01 - mqgg5630-cyber
-  type: vless
-  server: bg.puflino.com
-  port: 443
-  uuid: a7c21f9e-dc40-4fbe-a805-ba20e5f8c6c9
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: bg.guildharbor.net
-- name: 🇹🇷 土耳其 (Turkey) 02 - mqgg5630-cyber
-  type: ss
-  server: 168.222.66.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇹🇷 土耳其 (Turkey) 03 - mqgg5630-cyber
-  type: vless
-  server: 104.17.148.22
-  port: 8443
-  uuid: 06f8e342-d637-490e-9cb4-f47e2a53563e
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: tr63.msi-tech.ir
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: tr63.msi-tech.ir
-- name: 🇹🇷 土耳其 (Turkey) 04 - mqgg5630-cyber
   type: ss
   server: 168.222.66.9
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇹🇷 土耳其 (Turkey) 05 - mqgg5630-cyber
+- name: 🇹🇷 土耳其 (Turkey) 02 - mqgg5630-cyber
   type: vmess
   server: 168.222.66.17
   port: 1270
@@ -52,7 +22,14 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇹🇷 土耳其 (Turkey) 06 - mqgg5630-cyber
+- name: 🇹🇷 土耳其 (Turkey) 03 - mqgg5630-cyber
+  type: ss
+  server: 168.222.66.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇹🇷 土耳其 (Turkey) 04 - mqgg5630-cyber
   type: vmess
   server: 168.222.66.17
   port: 1270
@@ -63,34 +40,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇹🇷 土耳其 (Turkey) 07 - mqgg5630-cyber
-  type: vless
-  server: 104.17.148.22
-  port: 8443
-  uuid: 06f8e342-d637-490e-9cb4-f47e2a53563e
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: tr63.msi-tech.ir
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: tr63.msi-tech.ir
-- name: 🇹🇷 土耳其 (Turkey) 08 - mqgg5630-cyber
-  type: vless
-  server: 164.5.225.111
-  port: 443
-  uuid: 45e66283-51ea-4184-8104-bef27b73b989
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: oRR27NrdJGzUePePlioVeOrSjROlwzTDIqORVGZm4jY
-    short-id: 35743ad235e9b7aa
-  servername: 6eceedt.tr2.safetunn.shop
-  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
@@ -100,10 +49,6 @@ proxy-groups:
   - 🇹🇷 土耳其 (Turkey) 02 - mqgg5630-cyber
   - 🇹🇷 土耳其 (Turkey) 03 - mqgg5630-cyber
   - 🇹🇷 土耳其 (Turkey) 04 - mqgg5630-cyber
-  - 🇹🇷 土耳其 (Turkey) 05 - mqgg5630-cyber
-  - 🇹🇷 土耳其 (Turkey) 06 - mqgg5630-cyber
-  - 🇹🇷 土耳其 (Turkey) 07 - mqgg5630-cyber
-  - 🇹🇷 土耳其 (Turkey) 08 - mqgg5630-cyber
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -113,9 +58,5 @@ proxy-groups:
   - 🇹🇷 土耳其 (Turkey) 02 - mqgg5630-cyber
   - 🇹🇷 土耳其 (Turkey) 03 - mqgg5630-cyber
   - 🇹🇷 土耳其 (Turkey) 04 - mqgg5630-cyber
-  - 🇹🇷 土耳其 (Turkey) 05 - mqgg5630-cyber
-  - 🇹🇷 土耳其 (Turkey) 06 - mqgg5630-cyber
-  - 🇹🇷 土耳其 (Turkey) 07 - mqgg5630-cyber
-  - 🇹🇷 土耳其 (Turkey) 08 - mqgg5630-cyber
 rules:
 - MATCH,PROXIES

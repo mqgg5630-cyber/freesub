@@ -16,6 +16,13 @@ proxies:
   skip-cert-verify: true
   servername: 185.222.203.17
 - name: 🇵🇹 PT 02 - mqgg5630-cyber
+  type: ss
+  server: 185.231.233.146
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇵🇹 PT 03 - mqgg5630-cyber
   type: vless
   server: 188.241.16.211
   port: 443
@@ -29,13 +36,6 @@ proxies:
     short-id: 737ab3e088bc33c4
   servername: www.ubuntu.com
   client-fingerprint: chrome
-- name: 🇵🇹 PT 03 - mqgg5630-cyber
-  type: ss
-  server: 185.231.233.146
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
 proxy-groups:
 - name: PROXIES
   type: select
