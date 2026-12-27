@@ -5,38 +5,6 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇰🇿 KZ 01 - mqgg5630-cyber
-  type: vmess
-  server: 89.44.193.52
-  port: 443
-  uuid: 34417210-fdd7-4168-f99f-9b68e8874a7d
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-  network: ws
-  ws-opts:
-    path: /7788/secret
-    headers:
-      Host: ''
-- name: 🇰🇿 KZ 02 - mqgg5630-cyber
-  type: vmess
-  server: 89.44.193.52
-  port: 443
-  uuid: 34417210-fdd7-4168-f99f-9b68e8874a7d
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-  network: ws
-  ws-opts:
-    path: /7788/secret
-    headers:
-      Host: ''
-- name: 🇰🇿 KZ 03 - mqgg5630-cyber
   type: vless
   server: 2.27.130.64
   port: 443
@@ -50,6 +18,36 @@ proxies:
     short-id: 86b80f1e713a33ad
   servername: kz.pink-service.ru
   client-fingerprint: firefox
+- name: 🇰🇿 KZ 02 - mqgg5630-cyber
+  type: vless
+  server: 2.27.130.64
+  port: 443
+  uuid: 2a33b816-991a-4a10-8dd4-d570758dc484
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: 2fgsbEAn-ALVpjnE4ZTPrzaZY70vVplYwldCnslInE0
+    short-id: 86b80f1e713a33ad
+  servername: kz.pink-service.ru
+  client-fingerprint: firefox
+- name: 🇰🇿 KZ 03 - mqgg5630-cyber
+  type: vmess
+  server: 89.44.193.52
+  port: 443
+  uuid: 34417210-fdd7-4168-f99f-9b68e8874a7d
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+  network: ws
+  ws-opts:
+    path: /7788/secret
+    headers:
+      Host: ''
 - name: 🇰🇿 KZ 04 - mqgg5630-cyber
   type: vmess
   server: 89.44.193.52
@@ -68,20 +66,6 @@ proxies:
       Host: ''
 - name: 🇰🇿 KZ 05 - mqgg5630-cyber
   type: vless
-  server: 2.27.130.64
-  port: 443
-  uuid: 2a33b816-991a-4a10-8dd4-d570758dc484
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: 2fgsbEAn-ALVpjnE4ZTPrzaZY70vVplYwldCnslInE0
-    short-id: 86b80f1e713a33ad
-  servername: kz.pink-service.ru
-  client-fingerprint: firefox
-- name: 🇰🇿 KZ 06 - mqgg5630-cyber
-  type: vless
   server: 5.180.52.135
   port: 443
   uuid: b7ee2aa5-f439-4de9-8cda-17bf5c01155d
@@ -90,7 +74,7 @@ proxies:
   skip-cert-verify: true
   flow: xtls-rprx-vision
   servername: kz1.yndx-game.com
-- name: 🇰🇿 KZ 07 - mqgg5630-cyber
+- name: 🇰🇿 KZ 06 - mqgg5630-cyber
   type: vmess
   server: 136.176.125.6
   port: 11371
@@ -101,21 +85,13 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇰🇿 KZ 08 - mqgg5630-cyber
-  type: vmess
-  server: 38.107.234.57
-  port: 80
-  uuid: 567f4be5-12ab-42e1-b8d9-db6fd1fdd31c
-  alterId: 0
-  cipher: auto
+- name: 🇰🇿 KZ 07 - mqgg5630-cyber
+  type: ss
+  server: 136.176.125.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /vmess/
-    headers:
-      Host: ''
 proxy-groups:
 - name: PROXIES
   type: select
@@ -128,7 +104,6 @@ proxy-groups:
   - 🇰🇿 KZ 05 - mqgg5630-cyber
   - 🇰🇿 KZ 06 - mqgg5630-cyber
   - 🇰🇿 KZ 07 - mqgg5630-cyber
-  - 🇰🇿 KZ 08 - mqgg5630-cyber
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -141,6 +116,5 @@ proxy-groups:
   - 🇰🇿 KZ 05 - mqgg5630-cyber
   - 🇰🇿 KZ 06 - mqgg5630-cyber
   - 🇰🇿 KZ 07 - mqgg5630-cyber
-  - 🇰🇿 KZ 08 - mqgg5630-cyber
 rules:
 - MATCH,PROXIES

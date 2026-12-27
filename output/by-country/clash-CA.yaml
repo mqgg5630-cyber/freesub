@@ -6,7 +6,27 @@ log-level: info
 proxies:
 - name: 🇨🇦 加拿大 (Canada) 01 - mqgg5630-cyber
   type: vmess
-  server: 178.93.212.204
+  server: 134.195.196.211
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇨🇦 加拿大 (Canada) 02 - mqgg5630-cyber
+  type: vmess
+  server: 134.195.196.211
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇨🇦 加拿大 (Canada) 03 - mqgg5630-cyber
+  type: vmess
+  server: 178.93.212.150
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -15,42 +35,27 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇨🇦 加拿大 (Canada) 02 - mqgg5630-cyber
-  type: ss
-  server: 178.93.212.36
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇨🇦 加拿大 (Canada) 03 - mqgg5630-cyber
-  type: vmess
-  server: 178.93.212.179
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 178.93.212.179
 - name: 🇨🇦 加拿大 (Canada) 04 - mqgg5630-cyber
+  type: vless
+  server: 3.96.230.43
+  port: 443
+  uuid: 01a020fd-22a3-4684-9022-3df41b6b17ef
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: aws93-89e0.ir-learn.com
+  network: ws
+  ws-opts:
+    path: /Cpanel/Api/Logs/key=tb3icqwbp0sb5edcfc6u6ggbsvq4hlzpfearwptb5u5gzjkzkvtc2qqd9ymsnftc
+    headers:
+      Host: 3.96.230.43
+- name: 🇨🇦 加拿大 (Canada) 05 - mqgg5630-cyber
   type: ss
-  server: 178.93.212.117
+  server: 178.93.212.45
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇨🇦 加拿大 (Canada) 05 - mqgg5630-cyber
-  type: vmess
-  server: 178.93.212.195
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 178.93.212.195
 - name: 🇨🇦 加拿大 (Canada) 06 - mqgg5630-cyber
   type: vmess
   server: 134.195.196.211
@@ -63,19 +68,33 @@ proxies:
   skip-cert-verify: true
 - name: 🇨🇦 加拿大 (Canada) 07 - mqgg5630-cyber
   type: vless
-  server: 3.97.54.16
-  port: 443
-  uuid: f08dd7d5-13d4-4bfa-9796-248feb4d1796
+  server: 178.93.212.205
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: aws21-d83b.ir-learn.com
-  network: ws
-  ws-opts:
-    path: /Cpanel/Api/Logs/key=42hmzzz2v1kyfm8bfyhl8vmo8g4969y3upt3qkqvxzbv7lots91lap980apo24b2
-    headers:
-      Host: 3.97.54.16
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
 - name: 🇨🇦 加拿大 (Canada) 08 - mqgg5630-cyber
+  type: vless
+  server: 178.93.212.151
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: chrome
+- name: 🇨🇦 加拿大 (Canada) 09 - mqgg5630-cyber
   type: vmess
   server: 134.195.196.211
   port: 18000
@@ -85,54 +104,28 @@ proxies:
   udp: true
   tls: false
   skip-cert-verify: true
-- name: 🇨🇦 加拿大 (Canada) 09 - mqgg5630-cyber
-  type: ss
-  server: 51.79.49.116
-  port: 8882
-  cipher: aes-256-gcm
-  password: kDWvXYZoTBcGkC4
-  udp: true
 - name: 🇨🇦 加拿大 (Canada) 10 - mqgg5630-cyber
-  type: vless
-  server: 15.175.80.35
-  port: 443
-  uuid: 7ef2cdb8-c2c2-48d3-aa4a-614eb0b02d72
+  type: vmess
+  server: 134.195.196.211
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
   udp: true
-  tls: true
+  tls: false
   skip-cert-verify: true
-  servername: aws75-bc96.ir-learn.com
-  network: ws
-  ws-opts:
-    path: /Cpanel/Api/Logs/key=foex3y6v75h90k6t2m7swvtgs29gu2ujk7vyr18sj26qj3oyx1vb8qyx58bw9yu6
-    headers:
-      Host: 15.175.80.35
 - name: 🇨🇦 加拿大 (Canada) 11 - mqgg5630-cyber
-  type: vless
-  server: 16.54.198.13
-  port: 443
-  uuid: 96ef3729-5154-4be4-a050-92e7f1d7088e
+  type: vmess
+  server: 23.162.200.198
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
   udp: true
-  tls: true
+  tls: false
   skip-cert-verify: true
-  servername: aws48-a255.ir-learn.com
-  network: ws
-  ws-opts:
-    path: /Cpanel/Api/Logs/key=r8324wmvfdr2r5jzl5sd0dhxwu19h6dlpdw3xztiay6crnxjsblm2wo6bhhryulu
-    headers:
-      Host: 16.54.198.13
 - name: 🇨🇦 加拿大 (Canada) 12 - mqgg5630-cyber
   type: vmess
-  server: 178.93.212.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇨🇦 加拿大 (Canada) 13 - mqgg5630-cyber
-  type: vmess
   server: 134.195.196.211
   port: 18000
   uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
@@ -141,9 +134,16 @@ proxies:
   udp: true
   tls: false
   skip-cert-verify: true
+- name: 🇨🇦 加拿大 (Canada) 13 - mqgg5630-cyber
+  type: ss
+  server: 178.93.212.153
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 - name: 🇨🇦 加拿大 (Canada) 14 - mqgg5630-cyber
   type: vless
-  server: 178.93.212.178
+  server: 178.93.212.79
   port: 52014
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   udp: true
@@ -156,96 +156,30 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: random
 - name: 🇨🇦 加拿大 (Canada) 15 - mqgg5630-cyber
-  type: vless
-  server: 178.93.212.7
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  type: vmess
+  server: 23.162.200.198
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
   udp: true
-  tls: true
+  tls: false
   skip-cert-verify: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: random
 - name: 🇨🇦 加拿大 (Canada) 16 - mqgg5630-cyber
-  type: vmess
-  server: 23.162.200.198
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
+  type: ss
+  server: 178.93.212.27
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: false
-  skip-cert-verify: true
 - name: 🇨🇦 加拿大 (Canada) 17 - mqgg5630-cyber
-  type: vmess
-  server: 134.195.196.211
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
+  type: ss
+  server: 51.222.12.127
+  port: 445
+  cipher: aes-256-gcm
+  password: zDNVedRFPQexG9v
   udp: true
-  tls: false
-  skip-cert-verify: true
 - name: 🇨🇦 加拿大 (Canada) 18 - mqgg5630-cyber
-  type: vmess
-  server: 134.195.196.211
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: 🇨🇦 加拿大 (Canada) 19 - mqgg5630-cyber
-  type: vmess
-  server: 23.162.200.198
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: 🇨🇦 加拿大 (Canada) 20 - mqgg5630-cyber
-  type: vless
-  server: 16.52.223.57
-  port: 443
-  uuid: 117a1ac9-67ed-4857-afe0-b71e36df2e1c
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: aws12-4383.ir-learn.com
-  network: ws
-  ws-opts:
-    path: /Cpanel/Api/Logs/key=sw7wa5hd23h6tpdg5zyyjhz29te2p1kubcufs7bati9w26sxmad21onibouzqu39
-    headers:
-      Host: 16.52.223.57
-- name: 🇨🇦 加拿大 (Canada) 21 - mqgg5630-cyber
-  type: vmess
-  server: 178.93.212.150
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇨🇦 加拿大 (Canada) 22 - mqgg5630-cyber
-  type: vmess
-  server: 178.93.212.51
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇨🇦 加拿大 (Canada) 23 - mqgg5630-cyber
   type: vless
   server: 178.93.212.115
   port: 52014
@@ -259,6 +193,51 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: chrome
+- name: 🇨🇦 加拿大 (Canada) 19 - mqgg5630-cyber
+  type: ss
+  server: 178.93.212.216
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇨🇦 加拿大 (Canada) 20 - mqgg5630-cyber
+  type: vless
+  server: 178.93.212.106
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: chrome
+- name: 🇨🇦 加拿大 (Canada) 21 - mqgg5630-cyber
+  type: ss
+  server: 178.93.212.198
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇨🇦 加拿大 (Canada) 22 - mqgg5630-cyber
+  type: ss
+  server: 178.93.212.198
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇨🇦 加拿大 (Canada) 23 - mqgg5630-cyber
+  type: vmess
+  server: 23.162.200.198
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
 - name: 🇨🇦 加拿大 (Canada) 24 - mqgg5630-cyber
   type: vmess
   server: 134.195.196.211
@@ -270,16 +249,19 @@ proxies:
   tls: false
   skip-cert-verify: true
 - name: 🇨🇦 加拿大 (Canada) 25 - mqgg5630-cyber
-  type: vmess
-  server: 178.93.212.186
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: vless
+  server: 178.93.212.124
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
 - name: 🇨🇦 加拿大 (Canada) 26 - mqgg5630-cyber
   type: vmess
   server: 134.195.196.211
@@ -291,17 +273,34 @@ proxies:
   tls: false
   skip-cert-verify: true
 - name: 🇨🇦 加拿大 (Canada) 27 - mqgg5630-cyber
-  type: vmess
-  server: 178.93.212.150
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: vless
+  server: 104.16.180.112
+  port: 443
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: xx.jimobenpao.com
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: xx.jimobenpao.com
 - name: 🇨🇦 加拿大 (Canada) 28 - mqgg5630-cyber
+  type: vless
+  server: 178.93.212.43
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+- name: 🇨🇦 加拿大 (Canada) 29 - mqgg5630-cyber
   type: vless
   server: 3.97.54.16
   port: 443
@@ -315,52 +314,44 @@ proxies:
     path: /Cpanel/Api/Logs/key=42hmzzz2v1kyfm8bfyhl8vmo8g4969y3upt3qkqvxzbv7lots91lap980apo24b2
     headers:
       Host: 3.97.54.16
-- name: 🇨🇦 加拿大 (Canada) 29 - mqgg5630-cyber
-  type: vless
-  server: 16.54.172.77
-  port: 443
-  uuid: e1332474-ccd2-4d25-a847-a9f5a8ee9b15
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: aws30-0e86.ir-learn.com
-  network: ws
-  ws-opts:
-    path: /Cpanel/Api/Logs/key=0vfolshpw45gh4kzp3y6ptrtvy6bbc8lpt7u1ougrib4t6iu7psrl2qv5kmvfa62
-    headers:
-      Host: 16.54.172.77
 - name: 🇨🇦 加拿大 (Canada) 30 - mqgg5630-cyber
   type: vless
-  server: 155.138.156.13
-  port: 8443
-  uuid: 75689fde-9424-4005-aece-5718bb202b8a
+  server: 178.93.212.70
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: lfk45ky1.zibayeman.com
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: lfk45ky1.zibayeman.com
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
 - name: 🇨🇦 加拿大 (Canada) 31 - mqgg5630-cyber
-  type: ss
-  server: 178.93.212.90
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  type: vless
+  server: 178.93.212.97
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   udp: true
+  tls: true
+  skip-cert-verify: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
 - name: 🇨🇦 加拿大 (Canada) 32 - mqgg5630-cyber
   type: vmess
-  server: 178.93.212.134
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  server: 134.195.196.211
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
   alterId: 0
   cipher: auto
   udp: true
-  tls: true
+  tls: false
   skip-cert-verify: true
-  servername: 178.93.212.134
 - name: 🇨🇦 加拿大 (Canada) 33 - mqgg5630-cyber
   type: vless
   server: 178.93.212.106
@@ -386,47 +377,33 @@ proxies:
   tls: false
   skip-cert-verify: true
 - name: 🇨🇦 加拿大 (Canada) 35 - mqgg5630-cyber
-  type: vless
-  server: 178.93.212.79
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  type: vmess
+  server: 178.93.212.87
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: chrome
+  servername: xmfhlpy.com
 - name: 🇨🇦 加拿大 (Canada) 36 - mqgg5630-cyber
-  type: vless
-  server: 209.200.246.148
-  port: 443
-  uuid: ca52e2b6-fb9f-4dac-b6dc-49da9923f251
+  type: vmess
+  server: 134.195.196.211
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
   udp: true
-  tls: true
+  tls: false
   skip-cert-verify: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: uTmb-ytXsx8p0fkBz7A76SHpWk7_oVutIA4LGTE8BQk
-    short-id: f98843107912e782
-  servername: www.cloudflare.com
-  client-fingerprint: firefox
 - name: 🇨🇦 加拿大 (Canada) 37 - mqgg5630-cyber
-  type: vless
-  server: 178.93.212.43
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  type: ss
+  server: 51.79.49.116
+  port: 8882
+  cipher: aes-256-gcm
+  password: kDWvXYZoTBcGkC4
   udp: true
-  tls: true
-  skip-cert-verify: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: random
 - name: 🇨🇦 加拿大 (Canada) 38 - mqgg5630-cyber
   type: vmess
   server: 134.195.196.211
@@ -438,44 +415,20 @@ proxies:
   tls: false
   skip-cert-verify: true
 - name: 🇨🇦 加拿大 (Canada) 39 - mqgg5630-cyber
-  type: vmess
-  server: 134.195.196.211
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: 🇨🇦 加拿大 (Canada) 40 - mqgg5630-cyber
-  type: vmess
-  server: 134.195.196.211
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: 🇨🇦 加拿大 (Canada) 41 - mqgg5630-cyber
   type: ss
-  server: 178.93.212.198
+  server: 178.93.212.63
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇨🇦 加拿大 (Canada) 42 - mqgg5630-cyber
-  type: vmess
-  server: 178.93.212.33
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+- name: 🇨🇦 加拿大 (Canada) 40 - mqgg5630-cyber
+  type: ss
+  server: 178.93.212.117
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇨🇦 加拿大 (Canada) 43 - mqgg5630-cyber
+- name: 🇨🇦 加拿大 (Canada) 41 - mqgg5630-cyber
   type: vmess
   server: 23.162.200.198
   port: 18000
@@ -485,53 +438,75 @@ proxies:
   udp: true
   tls: false
   skip-cert-verify: true
+- name: 🇨🇦 加拿大 (Canada) 42 - mqgg5630-cyber
+  type: vmess
+  server: 134.195.196.211
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇨🇦 加拿大 (Canada) 43 - mqgg5630-cyber
+  type: vmess
+  server: 134.195.196.211
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
 - name: 🇨🇦 加拿大 (Canada) 44 - mqgg5630-cyber
-  type: vless
-  server: aws48-a255.ir-learn.com
-  port: 443
-  uuid: 96ef3729-5154-4be4-a050-92e7f1d7088e
+  type: vmess
+  server: 178.93.212.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: aws48-a255.ir-learn.com
+  servername: 178.93.212.8
+- name: 🇨🇦 加拿大 (Canada) 45 - mqgg5630-cyber
+  type: vless
+  server: 155.138.156.13
+  port: 8443
+  uuid: 75689fde-9424-4005-aece-5718bb202b8a
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: lfk45ky1.zibayeman.com
   network: ws
   ws-opts:
-    path: /Cpanel/Api/Logs/key=r8324wmvfdr2r5jzl5sd0dhxwu19h6dlpdw3xztiay6crnxjsblm2wo6bhhryulu
+    path: /
     headers:
-      Host: aws48-a255.ir-learn.com
-- name: 🇨🇦 加拿大 (Canada) 45 - mqgg5630-cyber
-  type: vmess
-  server: 178.93.212.132
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 178.93.212.132
+      Host: lfk45ky1.zibayeman.com
 - name: 🇨🇦 加拿大 (Canada) 46 - mqgg5630-cyber
-  type: vmess
-  server: 178.93.212.44
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: vless
+  server: 178.93.212.160
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: chrome
 - name: 🇨🇦 加拿大 (Canada) 47 - mqgg5630-cyber
   type: vmess
-  server: 178.93.212.197
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  server: 23.162.200.198
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
   alterId: 0
   cipher: auto
   udp: true
-  tls: true
+  tls: false
   skip-cert-verify: true
-  servername: xmfhlpy.com
 - name: 🇨🇦 加拿大 (Canada) 48 - mqgg5630-cyber
   type: vmess
   server: 23.162.200.198
@@ -544,14 +519,24 @@ proxies:
   skip-cert-verify: true
 - name: 🇨🇦 加拿大 (Canada) 49 - mqgg5630-cyber
   type: ss
-  server: 178.93.212.189
+  server: 178.93.212.18
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇨🇦 加拿大 (Canada) 50 - mqgg5630-cyber
+  type: vmess
+  server: 134.195.196.211
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇨🇦 加拿大 (Canada) 51 - mqgg5630-cyber
   type: vless
-  server: 178.93.212.133
+  server: 178.93.212.178
   port: 52014
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   udp: true
@@ -563,13 +548,6 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: chrome
-- name: 🇨🇦 加拿大 (Canada) 51 - mqgg5630-cyber
-  type: ss
-  server: 51.79.85.185
-  port: 8118
-  cipher: aes-256-gcm
-  password: cdBIDV42DCwnfIN
-  udp: true
 - name: 🇨🇦 加拿大 (Canada) 52 - mqgg5630-cyber
   type: vmess
   server: 134.195.196.211
@@ -582,6 +560,17 @@ proxies:
   skip-cert-verify: true
 - name: 🇨🇦 加拿大 (Canada) 53 - mqgg5630-cyber
   type: vmess
+  server: 178.93.212.170
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 54 - mqgg5630-cyber
+  type: vmess
   server: 23.162.200.198
   port: 18000
   uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
@@ -590,23 +579,9 @@ proxies:
   udp: true
   tls: false
   skip-cert-verify: true
-- name: 🇨🇦 加拿大 (Canada) 54 - mqgg5630-cyber
-  type: vless
-  server: 178.93.212.106
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: chrome
 - name: 🇨🇦 加拿大 (Canada) 55 - mqgg5630-cyber
   type: vmess
-  server: 23.162.200.198
+  server: 134.195.196.211
   port: 18000
   uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
   alterId: 0
@@ -625,36 +600,28 @@ proxies:
   tls: false
   skip-cert-verify: true
 - name: 🇨🇦 加拿大 (Canada) 57 - mqgg5630-cyber
-  type: vless
-  server: 178.93.212.214
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  type: vmess
+  server: 134.195.196.211
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
   udp: true
-  tls: true
+  tls: false
   skip-cert-verify: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: random
 - name: 🇨🇦 加拿大 (Canada) 58 - mqgg5630-cyber
-  type: vless
-  server: 178.93.212.16
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  type: vmess
+  server: 23.162.200.198
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
   udp: true
-  tls: true
+  tls: false
   skip-cert-verify: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: random
 - name: 🇨🇦 加拿大 (Canada) 59 - mqgg5630-cyber
   type: vless
-  server: 178.93.212.124
+  server: 178.93.212.160
   port: 52014
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   udp: true
@@ -665,328 +632,28 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: random
+  client-fingerprint: firefox
 - name: 🇨🇦 加拿大 (Canada) 60 - mqgg5630-cyber
-  type: vmess
-  server: 178.93.212.51
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: ss
+  server: 178.93.212.36
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 178.93.212.51
 - name: 🇨🇦 加拿大 (Canada) 61 - mqgg5630-cyber
-  type: vmess
-  server: 134.195.196.211
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: 🇨🇦 加拿大 (Canada) 62 - mqgg5630-cyber
-  type: vless
-  server: 16.52.223.57
-  port: 443
-  uuid: 117a1ac9-67ed-4857-afe0-b71e36df2e1c
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: aws12-4383.ir-learn.com
-  network: ws
-  ws-opts:
-    path: /Cpanel/Api/Logs/key=sw7wa5hd23h6tpdg5zyyjhz29te2p1kubcufs7bati9w26sxmad21onibouzqu39
-    headers:
-      Host: 16.52.223.57
-- name: 🇨🇦 加拿大 (Canada) 63 - mqgg5630-cyber
-  type: vmess
-  server: 23.162.200.198
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: 🇨🇦 加拿大 (Canada) 64 - mqgg5630-cyber
-  type: vmess
-  server: 178.93.212.170
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇨🇦 加拿大 (Canada) 65 - mqgg5630-cyber
-  type: ss
-  server: 51.222.12.127
-  port: 445
-  cipher: aes-256-gcm
-  password: zDNVedRFPQexG9v
-  udp: true
-- name: 🇨🇦 加拿大 (Canada) 66 - mqgg5630-cyber
-  type: vless
-  server: 178.93.212.232
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: chrome
-- name: 🇨🇦 加拿大 (Canada) 67 - mqgg5630-cyber
-  type: ss
-  server: 178.93.212.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇨🇦 加拿大 (Canada) 68 - mqgg5630-cyber
-  type: vmess
-  server: 134.195.196.211
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: 🇨🇦 加拿大 (Canada) 69 - mqgg5630-cyber
-  type: vmess
-  server: 23.162.200.198
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: 🇨🇦 加拿大 (Canada) 70 - mqgg5630-cyber
-  type: vless
-  server: 15.175.80.35
-  port: 443
-  uuid: 7ef2cdb8-c2c2-48d3-aa4a-614eb0b02d72
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: aws75-bc96.ir-learn.com
-  network: ws
-  ws-opts:
-    path: /Cpanel/Api/Logs/key=foex3y6v75h90k6t2m7swvtgs29gu2ujk7vyr18sj26qj3oyx1vb8qyx58bw9yu6
-    headers:
-      Host: 15.175.80.35
-- name: 🇨🇦 加拿大 (Canada) 71 - mqgg5630-cyber
-  type: vless
-  server: 185.206.170.102
-  port: 443
-  uuid: da0c11c7-d837-4727-a018-ee7ae38be7bd
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: dKE4kAMr8YkxL_kSwgzLKu0QGU8C8iPrfgb09zRhfg8
-    short-id: bf073f62c1c2f9d3
-  servername: www.ubuntu.com
-  client-fingerprint: chrome
-- name: 🇨🇦 加拿大 (Canada) 72 - mqgg5630-cyber
-  type: vmess
-  server: 178.93.212.188
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 178.93.212.188
-- name: 🇨🇦 加拿大 (Canada) 73 - mqgg5630-cyber
-  type: vmess
-  server: 134.195.196.211
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: 🇨🇦 加拿大 (Canada) 74 - mqgg5630-cyber
-  type: ss
-  server: 178.93.212.198
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇨🇦 加拿大 (Canada) 75 - mqgg5630-cyber
-  type: vmess
-  server: 178.93.212.87
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇨🇦 加拿大 (Canada) 76 - mqgg5630-cyber
-  type: vless
-  server: 178.93.212.7
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: chrome
-- name: 🇨🇦 加拿大 (Canada) 77 - mqgg5630-cyber
-  type: vmess
-  server: 134.195.196.211
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: 🇨🇦 加拿大 (Canada) 78 - mqgg5630-cyber
-  type: ss
-  server: 178.93.212.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇨🇦 加拿大 (Canada) 79 - mqgg5630-cyber
-  type: ss
-  server: 178.93.212.153
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇨🇦 加拿大 (Canada) 80 - mqgg5630-cyber
-  type: ss
-  server: 178.93.212.63
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇨🇦 加拿大 (Canada) 81 - mqgg5630-cyber
-  type: ss
-  server: 178.93.212.117
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇨🇦 加拿大 (Canada) 82 - mqgg5630-cyber
-  type: vless
-  server: aws48-a255.ir-learn.com
-  port: 443
-  uuid: 96ef3729-5154-4be4-a050-92e7f1d7088e
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: aws48-a255.ir-learn.com
-  network: ws
-  ws-opts:
-    path: /Cpanel/Api/Logs/key=r8324wmvfdr2r5jzl5sd0dhxwu19h6dlpdw3xztiay6crnxjsblm2wo6bhhryulu
-    headers:
-      Host: aws48-a255.ir-learn.com
-- name: 🇨🇦 加拿大 (Canada) 83 - mqgg5630-cyber
   type: ss
   server: 178.93.212.72
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇨🇦 加拿大 (Canada) 84 - mqgg5630-cyber
+- name: 🇨🇦 加拿大 (Canada) 62 - mqgg5630-cyber
   type: ss
-  server: 51.222.12.127
-  port: 445
-  cipher: aes-256-gcm
-  password: zDNVedRFPQexG9v
-  udp: true
-- name: 🇨🇦 加拿大 (Canada) 85 - mqgg5630-cyber
-  type: vless
-  server: 178.93.212.106
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: random
-- name: 🇨🇦 加拿大 (Canada) 86 - mqgg5630-cyber
-  type: vmess
-  server: 178.93.212.215
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 178.93.212.215
-- name: 🇨🇦 加拿大 (Canada) 87 - mqgg5630-cyber
-  type: vless
-  server: 16.54.172.77
-  port: 443
-  uuid: e1332474-ccd2-4d25-a847-a9f5a8ee9b15
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: aws30-0e86.ir-learn.com
-  network: ws
-  ws-opts:
-    path: /Cpanel/Api/Logs/key=0vfolshpw45gh4kzp3y6ptrtvy6bbc8lpt7u1ougrib4t6iu7psrl2qv5kmvfa62
-    headers:
-      Host: 16.54.172.77
-- name: 🇨🇦 加拿大 (Canada) 88 - mqgg5630-cyber
-  type: ss
-  server: 178.93.212.27
+  server: 178.93.212.36
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇨🇦 加拿大 (Canada) 89 - mqgg5630-cyber
-  type: vless
-  server: 178.93.212.142
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: chrome
-- name: 🇨🇦 加拿大 (Canada) 90 - mqgg5630-cyber
-  type: vmess
-  server: 134.195.196.211
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
 proxy-groups:
 - name: PROXIES
   type: select
@@ -1054,34 +721,6 @@ proxy-groups:
   - 🇨🇦 加拿大 (Canada) 60 - mqgg5630-cyber
   - 🇨🇦 加拿大 (Canada) 61 - mqgg5630-cyber
   - 🇨🇦 加拿大 (Canada) 62 - mqgg5630-cyber
-  - 🇨🇦 加拿大 (Canada) 63 - mqgg5630-cyber
-  - 🇨🇦 加拿大 (Canada) 64 - mqgg5630-cyber
-  - 🇨🇦 加拿大 (Canada) 65 - mqgg5630-cyber
-  - 🇨🇦 加拿大 (Canada) 66 - mqgg5630-cyber
-  - 🇨🇦 加拿大 (Canada) 67 - mqgg5630-cyber
-  - 🇨🇦 加拿大 (Canada) 68 - mqgg5630-cyber
-  - 🇨🇦 加拿大 (Canada) 69 - mqgg5630-cyber
-  - 🇨🇦 加拿大 (Canada) 70 - mqgg5630-cyber
-  - 🇨🇦 加拿大 (Canada) 71 - mqgg5630-cyber
-  - 🇨🇦 加拿大 (Canada) 72 - mqgg5630-cyber
-  - 🇨🇦 加拿大 (Canada) 73 - mqgg5630-cyber
-  - 🇨🇦 加拿大 (Canada) 74 - mqgg5630-cyber
-  - 🇨🇦 加拿大 (Canada) 75 - mqgg5630-cyber
-  - 🇨🇦 加拿大 (Canada) 76 - mqgg5630-cyber
-  - 🇨🇦 加拿大 (Canada) 77 - mqgg5630-cyber
-  - 🇨🇦 加拿大 (Canada) 78 - mqgg5630-cyber
-  - 🇨🇦 加拿大 (Canada) 79 - mqgg5630-cyber
-  - 🇨🇦 加拿大 (Canada) 80 - mqgg5630-cyber
-  - 🇨🇦 加拿大 (Canada) 81 - mqgg5630-cyber
-  - 🇨🇦 加拿大 (Canada) 82 - mqgg5630-cyber
-  - 🇨🇦 加拿大 (Canada) 83 - mqgg5630-cyber
-  - 🇨🇦 加拿大 (Canada) 84 - mqgg5630-cyber
-  - 🇨🇦 加拿大 (Canada) 85 - mqgg5630-cyber
-  - 🇨🇦 加拿大 (Canada) 86 - mqgg5630-cyber
-  - 🇨🇦 加拿大 (Canada) 87 - mqgg5630-cyber
-  - 🇨🇦 加拿大 (Canada) 88 - mqgg5630-cyber
-  - 🇨🇦 加拿大 (Canada) 89 - mqgg5630-cyber
-  - 🇨🇦 加拿大 (Canada) 90 - mqgg5630-cyber
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -1149,33 +788,5 @@ proxy-groups:
   - 🇨🇦 加拿大 (Canada) 60 - mqgg5630-cyber
   - 🇨🇦 加拿大 (Canada) 61 - mqgg5630-cyber
   - 🇨🇦 加拿大 (Canada) 62 - mqgg5630-cyber
-  - 🇨🇦 加拿大 (Canada) 63 - mqgg5630-cyber
-  - 🇨🇦 加拿大 (Canada) 64 - mqgg5630-cyber
-  - 🇨🇦 加拿大 (Canada) 65 - mqgg5630-cyber
-  - 🇨🇦 加拿大 (Canada) 66 - mqgg5630-cyber
-  - 🇨🇦 加拿大 (Canada) 67 - mqgg5630-cyber
-  - 🇨🇦 加拿大 (Canada) 68 - mqgg5630-cyber
-  - 🇨🇦 加拿大 (Canada) 69 - mqgg5630-cyber
-  - 🇨🇦 加拿大 (Canada) 70 - mqgg5630-cyber
-  - 🇨🇦 加拿大 (Canada) 71 - mqgg5630-cyber
-  - 🇨🇦 加拿大 (Canada) 72 - mqgg5630-cyber
-  - 🇨🇦 加拿大 (Canada) 73 - mqgg5630-cyber
-  - 🇨🇦 加拿大 (Canada) 74 - mqgg5630-cyber
-  - 🇨🇦 加拿大 (Canada) 75 - mqgg5630-cyber
-  - 🇨🇦 加拿大 (Canada) 76 - mqgg5630-cyber
-  - 🇨🇦 加拿大 (Canada) 77 - mqgg5630-cyber
-  - 🇨🇦 加拿大 (Canada) 78 - mqgg5630-cyber
-  - 🇨🇦 加拿大 (Canada) 79 - mqgg5630-cyber
-  - 🇨🇦 加拿大 (Canada) 80 - mqgg5630-cyber
-  - 🇨🇦 加拿大 (Canada) 81 - mqgg5630-cyber
-  - 🇨🇦 加拿大 (Canada) 82 - mqgg5630-cyber
-  - 🇨🇦 加拿大 (Canada) 83 - mqgg5630-cyber
-  - 🇨🇦 加拿大 (Canada) 84 - mqgg5630-cyber
-  - 🇨🇦 加拿大 (Canada) 85 - mqgg5630-cyber
-  - 🇨🇦 加拿大 (Canada) 86 - mqgg5630-cyber
-  - 🇨🇦 加拿大 (Canada) 87 - mqgg5630-cyber
-  - 🇨🇦 加拿大 (Canada) 88 - mqgg5630-cyber
-  - 🇨🇦 加拿大 (Canada) 89 - mqgg5630-cyber
-  - 🇨🇦 加拿大 (Canada) 90 - mqgg5630-cyber
 rules:
 - MATCH,PROXIES
