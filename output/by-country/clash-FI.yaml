@@ -6,20 +6,6 @@ log-level: info
 proxies:
 - name: 🇫🇮 FI 01 - mqgg5630-cyber
   type: vless
-  server: 164.5.225.111
-  port: 443
-  uuid: 45e66283-51ea-4184-8104-bef27b73b989
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: oRR27NrdJGzUePePlioVeOrSjROlwzTDIqORVGZm4jY
-    short-id: 35743ad235e9b7aa
-  servername: 6eceedt.tr2.safetunn.shop
-  client-fingerprint: firefox
-- name: 🇫🇮 FI 02 - mqgg5630-cyber
-  type: vless
   server: 66.151.34.234
   port: 443
   uuid: c5499b59-f1f5-4245-83b7-dcc057ca4971
@@ -31,9 +17,9 @@ proxies:
     short-id: '92'
   servername: 5post-gate.x5.ru
   client-fingerprint: chrome
-- name: 🇫🇮 FI 03 - mqgg5630-cyber
+- name: 🇫🇮 FI 02 - mqgg5630-cyber
   type: vmess
-  server: 107.149.35.15
+  server: 107.149.35.6
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -42,7 +28,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇫🇮 FI 04 - mqgg5630-cyber
+- name: 🇫🇮 FI 03 - mqgg5630-cyber
   type: vless
   server: 77.83.247.149
   port: 443
@@ -56,6 +42,20 @@ proxies:
     short-id: 1b430b2d
   servername: www.cloudflare.com
   client-fingerprint: chrome
+- name: 🇫🇮 FI 04 - mqgg5630-cyber
+  type: vless
+  server: 6eceedt.tr2.safetunn.shop
+  port: 443
+  uuid: 45e66283-51ea-4184-8104-bef27b73b989
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: oRR27NrdJGzUePePlioVeOrSjROlwzTDIqORVGZm4jY
+    short-id: 35743ad235e9b7aa
+  servername: 6eceedt.tr2.safetunn.shop
+  client-fingerprint: firefox
 - name: 🇫🇮 FI 05 - mqgg5630-cyber
   type: ss
   server: 213.176.92.148

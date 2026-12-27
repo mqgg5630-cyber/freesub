@@ -5,26 +5,8 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇦🇺 澳大利亚 (Australia) 01 - mqgg5630-cyber
-  type: vmess
-  server: 158.173.18.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇦🇺 澳大利亚 (Australia) 02 - mqgg5630-cyber
-  type: ss
-  server: 158.173.18.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇦🇺 澳大利亚 (Australia) 03 - mqgg5630-cyber
   type: vless
-  server: 172.64.150.17
+  server: 172.67.74.177
   port: 443
   uuid: 54a84681-99f5-4cff-b42a-832746b0877d
   udp: true
@@ -36,6 +18,30 @@ proxies:
     path: /
     headers:
       Host: xx.jimobenpao.com
+- name: 🇦🇺 澳大利亚 (Australia) 02 - mqgg5630-cyber
+  type: vmess
+  server: 158.173.18.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇦🇺 澳大利亚 (Australia) 03 - mqgg5630-cyber
+  type: vless
+  server: 203.57.51.177
+  port: 8443
+  uuid: cc6d1712-d08a-4462-b468-772f3aa772d9
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: 203.57.51.177
 - name: 🇦🇺 澳大利亚 (Australia) 04 - mqgg5630-cyber
   type: vless
   server: 203.57.51.177
@@ -62,7 +68,7 @@ proxies:
   servername: ''
 - name: 🇦🇺 澳大利亚 (Australia) 06 - mqgg5630-cyber
   type: vmess
-  server: 158.173.18.208
+  server: 158.173.18.8
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -70,10 +76,17 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
 - name: 🇦🇺 澳大利亚 (Australia) 07 - mqgg5630-cyber
+  type: ss
+  server: 158.173.18.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇦🇺 澳大利亚 (Australia) 08 - mqgg5630-cyber
   type: vless
-  server: 172.64.150.17
+  server: 104.18.93.7
   port: 443
   uuid: 54a84681-99f5-4cff-b42a-832746b0877d
   udp: true
@@ -85,20 +98,9 @@ proxies:
     path: /
     headers:
       Host: xx.jimobenpao.com
-- name: 🇦🇺 澳大利亚 (Australia) 08 - mqgg5630-cyber
-  type: vmess
-  server: 158.173.18.208
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
 - name: 🇦🇺 澳大利亚 (Australia) 09 - mqgg5630-cyber
   type: vmess
-  server: 158.173.18.8
+  server: 158.173.18.208
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -108,6 +110,13 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇦🇺 澳大利亚 (Australia) 10 - mqgg5630-cyber
+  type: ss
+  server: 158.173.18.209
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇦🇺 澳大利亚 (Australia) 11 - mqgg5630-cyber
   type: vmess
   server: 158.173.18.208
   port: 1270
@@ -117,21 +126,21 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 158.173.18.208
-- name: 🇦🇺 澳大利亚 (Australia) 11 - mqgg5630-cyber
-  type: ss
-  server: 158.173.18.209
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
+  servername: ''
 - name: 🇦🇺 澳大利亚 (Australia) 12 - mqgg5630-cyber
-  type: ss
-  server: 158.173.18.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  type: vless
+  server: 104.21.90.210
+  port: 443
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xx.jimobenpao.com
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: xx.jimobenpao.com
 - name: 🇦🇺 澳大利亚 (Australia) 13 - mqgg5630-cyber
   type: vmess
   server: 158.173.18.208
@@ -145,6 +154,17 @@ proxies:
   servername: ''
 - name: 🇦🇺 澳大利亚 (Australia) 14 - mqgg5630-cyber
   type: vmess
+  server: 158.173.18.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇦🇺 澳大利亚 (Australia) 15 - mqgg5630-cyber
+  type: vmess
   server: 158.173.18.208
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -153,7 +173,14 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
+- name: 🇦🇺 澳大利亚 (Australia) 16 - mqgg5630-cyber
+  type: ss
+  server: 158.173.18.209
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 proxy-groups:
 - name: PROXIES
   type: select
@@ -173,6 +200,8 @@ proxy-groups:
   - 🇦🇺 澳大利亚 (Australia) 12 - mqgg5630-cyber
   - 🇦🇺 澳大利亚 (Australia) 13 - mqgg5630-cyber
   - 🇦🇺 澳大利亚 (Australia) 14 - mqgg5630-cyber
+  - 🇦🇺 澳大利亚 (Australia) 15 - mqgg5630-cyber
+  - 🇦🇺 澳大利亚 (Australia) 16 - mqgg5630-cyber
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -192,5 +221,7 @@ proxy-groups:
   - 🇦🇺 澳大利亚 (Australia) 12 - mqgg5630-cyber
   - 🇦🇺 澳大利亚 (Australia) 13 - mqgg5630-cyber
   - 🇦🇺 澳大利亚 (Australia) 14 - mqgg5630-cyber
+  - 🇦🇺 澳大利亚 (Australia) 15 - mqgg5630-cyber
+  - 🇦🇺 澳大利亚 (Australia) 16 - mqgg5630-cyber
 rules:
 - MATCH,PROXIES

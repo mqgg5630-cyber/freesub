@@ -6,7 +6,18 @@ log-level: info
 proxies:
 - name: 🇵🇭 PH 01 - mqgg5630-cyber
   type: vmess
-  server: 217.119.143.17
+  server: 217.119.143.8
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇵🇭 PH 02 - mqgg5630-cyber
+  type: vmess
+  server: 217.119.143.8
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -15,34 +26,13 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇵🇭 PH 02 - mqgg5630-cyber
-  type: vless
-  server: 217.119.143.9
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: random
 - name: 🇵🇭 PH 03 - mqgg5630-cyber
-  type: vless
-  server: 217.119.143.9
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  type: ss
+  server: 217.119.143.11
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: firefox
 - name: 🇵🇭 PH 04 - mqgg5630-cyber
   type: vmess
   server: 217.119.143.10
@@ -53,10 +43,10 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 - name: 🇵🇭 PH 05 - mqgg5630-cyber
   type: vless
-  server: 217.119.143.18
+  server: 217.119.143.9
   port: 52014
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   udp: true
@@ -70,8 +60,8 @@ proxies:
   client-fingerprint: random
 - name: 🇵🇭 PH 06 - mqgg5630-cyber
   type: vmess
-  server: 217.119.143.8
-  port: 11371
+  server: 217.119.143.10
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -80,28 +70,38 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇵🇭 PH 07 - mqgg5630-cyber
-  type: vmess
-  server: 217.119.143.10
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: vless
+  server: 217.119.143.9
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: firefox
 - name: 🇵🇭 PH 08 - mqgg5630-cyber
   type: vmess
-  server: 217.119.143.10
-  port: 1270
+  server: 217.119.143.17
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
+  servername: ''
 - name: 🇵🇭 PH 09 - mqgg5630-cyber
+  type: ss
+  server: 217.119.143.20
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇵🇭 PH 10 - mqgg5630-cyber
   type: vmess
   server: 217.119.143.10
   port: 1270
@@ -112,7 +112,21 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇵🇭 PH 10 - mqgg5630-cyber
+- name: 🇵🇭 PH 11 - mqgg5630-cyber
+  type: vless
+  server: 217.119.143.9
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: chrome
+- name: 🇵🇭 PH 12 - mqgg5630-cyber
   type: vless
   server: 217.119.143.9
   port: 52014
@@ -126,14 +140,35 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: random
-- name: 🇵🇭 PH 11 - mqgg5630-cyber
-  type: ss
-  server: 217.119.143.20
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇵🇭 PH 13 - mqgg5630-cyber
+  type: vless
+  server: 217.119.143.9
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   udp: true
-- name: 🇵🇭 PH 12 - mqgg5630-cyber
+  tls: true
+  skip-cert-verify: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: chrome
+- name: 🇵🇭 PH 14 - mqgg5630-cyber
+  type: vless
+  server: 217.119.143.18
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+- name: 🇵🇭 PH 15 - mqgg5630-cyber
   type: vmess
   server: 217.119.143.8
   port: 11371
@@ -144,6 +179,39 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
+- name: 🇵🇭 PH 16 - mqgg5630-cyber
+  type: vmess
+  server: 217.119.143.10
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇵🇭 PH 17 - mqgg5630-cyber
+  type: vmess
+  server: 217.119.143.8
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇵🇭 PH 18 - mqgg5630-cyber
+  type: vmess
+  server: 217.119.143.10
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 proxy-groups:
 - name: PROXIES
   type: select
@@ -161,6 +229,12 @@ proxy-groups:
   - 🇵🇭 PH 10 - mqgg5630-cyber
   - 🇵🇭 PH 11 - mqgg5630-cyber
   - 🇵🇭 PH 12 - mqgg5630-cyber
+  - 🇵🇭 PH 13 - mqgg5630-cyber
+  - 🇵🇭 PH 14 - mqgg5630-cyber
+  - 🇵🇭 PH 15 - mqgg5630-cyber
+  - 🇵🇭 PH 16 - mqgg5630-cyber
+  - 🇵🇭 PH 17 - mqgg5630-cyber
+  - 🇵🇭 PH 18 - mqgg5630-cyber
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -178,5 +252,11 @@ proxy-groups:
   - 🇵🇭 PH 10 - mqgg5630-cyber
   - 🇵🇭 PH 11 - mqgg5630-cyber
   - 🇵🇭 PH 12 - mqgg5630-cyber
+  - 🇵🇭 PH 13 - mqgg5630-cyber
+  - 🇵🇭 PH 14 - mqgg5630-cyber
+  - 🇵🇭 PH 15 - mqgg5630-cyber
+  - 🇵🇭 PH 16 - mqgg5630-cyber
+  - 🇵🇭 PH 17 - mqgg5630-cyber
+  - 🇵🇭 PH 18 - mqgg5630-cyber
 rules:
 - MATCH,PROXIES
