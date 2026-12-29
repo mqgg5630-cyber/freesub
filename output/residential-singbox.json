@@ -9,10 +9,10 @@
       "outbounds": [
         "auto",
         "🇭🇰 中国香港 (Hong Kong) 01 (家宽) - mqgg5630-cyber",
-        "🇹🇼 中国台湾 (Taiwan) 02 (家宽) - mqgg5630-cyber",
-        "🇯🇵 日本 (Japan) 03 (家宽) - mqgg5630-cyber",
-        "🇺🇸 美国 (United States) 04 (家宽) - mqgg5630-cyber",
-        "🇹🇼 中国台湾 (Taiwan) 05 (家宽) - mqgg5630-cyber"
+        "🇺🇸 美国 (United States) 02 (家宽) - mqgg5630-cyber",
+        "🇩🇪 德国 (Germany) 03 (家宽) - mqgg5630-cyber",
+        "🇹🇼 中国台湾 (Taiwan) 04 (家宽) - mqgg5630-cyber",
+        "🇯🇵 日本 (Japan) 05 (家宽) - mqgg5630-cyber"
       ]
     },
     {
@@ -20,10 +20,10 @@
       "tag": "auto",
       "outbounds": [
         "🇭🇰 中国香港 (Hong Kong) 01 (家宽) - mqgg5630-cyber",
-        "🇹🇼 中国台湾 (Taiwan) 02 (家宽) - mqgg5630-cyber",
-        "🇯🇵 日本 (Japan) 03 (家宽) - mqgg5630-cyber",
-        "🇺🇸 美国 (United States) 04 (家宽) - mqgg5630-cyber",
-        "🇹🇼 中国台湾 (Taiwan) 05 (家宽) - mqgg5630-cyber"
+        "🇺🇸 美国 (United States) 02 (家宽) - mqgg5630-cyber",
+        "🇩🇪 德国 (Germany) 03 (家宽) - mqgg5630-cyber",
+        "🇹🇼 中国台湾 (Taiwan) 04 (家宽) - mqgg5630-cyber",
+        "🇯🇵 日本 (Japan) 05 (家宽) - mqgg5630-cyber"
       ],
       "url": "https://www.google.com/generate_204",
       "interval": "5m"
@@ -45,8 +45,42 @@
       }
     },
     {
+      "type": "vless",
+      "tag": "🇺🇸 美国 (United States) 02 (家宽) - mqgg5630-cyber",
+      "server": "germanyhetz.onlineblog.ir",
+      "server_port": 443,
+      "uuid": "05b8bddf-ff28-4504-b12a-33df21f52319",
+      "tls": {
+        "enabled": true,
+        "server_name": "germanyhetz.onlineblog.ir",
+        "insecure": true
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇩🇪 德国 (Germany) 03 (家宽) - mqgg5630-cyber",
+      "server": "de2.lalibobi.online",
+      "server_port": 443,
+      "uuid": "7e0bf8a1-f160-419a-bdb9-a6d3fd6431fa",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "rheinmode.rtxownerez.com",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "TTD2h-hUhD39pZfEOQtAjsTTR1LpN9034M2QjDSi8yE",
+          "short_id": "569eb4ca6edbd45f"
+        }
+      }
+    },
+    {
       "type": "trojan",
-      "tag": "🇹🇼 中国台湾 (Taiwan) 02 (家宽) - mqgg5630-cyber",
+      "tag": "🇹🇼 中国台湾 (Taiwan) 04 (家宽) - mqgg5630-cyber",
       "server": "iikk.j7qe.47mb.a.rros.cc",
       "server_port": 9444,
       "password": "V9uirQlKS-ZRd4jw9MbQI9HsMQbyeMo4VHWtfXIj6sk",
@@ -58,7 +92,7 @@
     },
     {
       "type": "vmess",
-      "tag": "🇯🇵 日本 (Japan) 03 (家宽) - mqgg5630-cyber",
+      "tag": "🇯🇵 日本 (Japan) 05 (家宽) - mqgg5630-cyber",
       "server": "126.25.69.241",
       "server_port": 2082,
       "uuid": "3b819471-cb38-41a8-ad11-81325bc16ee3",
@@ -69,37 +103,6 @@
         "path": "/3b819471-cb38-41a8-ad11-81325bc16ee3-vm",
         "headers": {
           "Host": ""
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇺🇸 美国 (United States) 04 (家宽) - mqgg5630-cyber",
-      "server": "2.27.243.120",
-      "server_port": 443,
-      "uuid": "05b8bddf-ff28-4504-b12a-33df21f52319",
-      "tls": {
-        "enabled": true,
-        "server_name": "germanyhetz.onlineblog.ir",
-        "insecure": true
-      }
-    },
-    {
-      "type": "trojan",
-      "tag": "🇹🇼 中国台湾 (Taiwan) 05 (家宽) - mqgg5630-cyber",
-      "server": "zhilegelian444.bpca2026.top",
-      "server_port": 443,
-      "password": "9efd3f19-c7cb-4fa9-8d66-0598043597dc",
-      "tls": {
-        "enabled": true,
-        "server_name": "zhilegelian444.bpca2026.top",
-        "insecure": true
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/images",
-        "headers": {
-          "Host": "zhilegelian444.bpca2026.top"
         }
       }
     },

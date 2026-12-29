@@ -18,7 +18,11 @@
         "🇧🇷 BR 08 - mqgg5630-cyber",
         "🇧🇷 BR 09 - mqgg5630-cyber",
         "🇧🇷 BR 10 - mqgg5630-cyber",
-        "🇧🇷 BR 11 - mqgg5630-cyber"
+        "🇧🇷 BR 11 - mqgg5630-cyber",
+        "🇧🇷 BR 12 - mqgg5630-cyber",
+        "🇧🇷 BR 13 - mqgg5630-cyber",
+        "🇧🇷 BR 14 - mqgg5630-cyber",
+        "🇧🇷 BR 15 - mqgg5630-cyber"
       ]
     },
     {
@@ -35,7 +39,11 @@
         "🇧🇷 BR 08 - mqgg5630-cyber",
         "🇧🇷 BR 09 - mqgg5630-cyber",
         "🇧🇷 BR 10 - mqgg5630-cyber",
-        "🇧🇷 BR 11 - mqgg5630-cyber"
+        "🇧🇷 BR 11 - mqgg5630-cyber",
+        "🇧🇷 BR 12 - mqgg5630-cyber",
+        "🇧🇷 BR 13 - mqgg5630-cyber",
+        "🇧🇷 BR 14 - mqgg5630-cyber",
+        "🇧🇷 BR 15 - mqgg5630-cyber"
       ],
       "url": "https://www.google.com/generate_204",
       "interval": "5m"
@@ -43,7 +51,7 @@
     {
       "type": "shadowsocks",
       "tag": "🇧🇷 BR 01 - mqgg5630-cyber",
-      "server": "151.244.213.9",
+      "server": "151.244.213.36",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -51,7 +59,7 @@
     {
       "type": "shadowsocks",
       "tag": "🇧🇷 BR 02 - mqgg5630-cyber",
-      "server": "151.244.213.27",
+      "server": "151.244.213.9",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -59,14 +67,50 @@
     {
       "type": "shadowsocks",
       "tag": "🇧🇷 BR 03 - mqgg5630-cyber",
-      "server": "151.244.213.36",
+      "server": "151.244.213.27",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "type": "vless",
+      "type": "shadowsocks",
       "tag": "🇧🇷 BR 04 - mqgg5630-cyber",
+      "server": "151.244.213.54",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "vmess",
+      "tag": "🇧🇷 BR 05 - mqgg5630-cyber",
+      "server": "151.244.213.17",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "alter_id": 0,
+      "tls": {
+        "enabled": true,
+        "server_name": "151.244.213.17",
+        "insecure": true
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇧🇷 BR 06 - mqgg5630-cyber",
+      "server": "151.244.213.33",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "alter_id": 0,
+      "tls": {
+        "enabled": true,
+        "server_name": "151.244.213.33",
+        "insecure": true
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇧🇷 BR 07 - mqgg5630-cyber",
       "server": "151.243.137.69",
       "server_port": 443,
       "uuid": "93cd0a98-d0f4-4d4b-87af-e026bdf3d131",
@@ -88,45 +132,83 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "🇧🇷 BR 05 - mqgg5630-cyber",
+      "tag": "🇧🇷 BR 08 - mqgg5630-cyber",
       "server": "151.244.213.45",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
+      "type": "vless",
+      "tag": "🇧🇷 BR 09 - mqgg5630-cyber",
+      "server": "151.243.137.69",
+      "server_port": 443,
+      "uuid": "93cd0a98-d0f4-4d4b-87af-e026bdf3d131",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.ubuntu.com",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "N4ym-y5_K6P6Uza5pW9G7EORhpWce4glDJ_T4uI72BI",
+          "short_id": "6e2db02bd362b772"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇧🇷 BR 10 - mqgg5630-cyber",
+      "server": "140.99.164.184",
+      "server_port": 443,
+      "uuid": "0a769f28-2789-49bf-97ce-e7d6bb736577",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.ubuntu.com",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "4EvWElXORymcSnAccMgLPWP3NJBhR9DQpTi3bfsUSk8",
+          "short_id": "d99d912db48510d1"
+        }
+      }
+    },
+    {
       "type": "shadowsocks",
-      "tag": "🇧🇷 BR 06 - mqgg5630-cyber",
-      "server": "151.244.213.54",
+      "tag": "🇧🇷 BR 11 - mqgg5630-cyber",
+      "server": "103.14.27.77",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "type": "vmess",
-      "tag": "🇧🇷 BR 07 - mqgg5630-cyber",
-      "server": "103.14.27.207",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "alter_id": 0,
-      "tls": {
-        "enabled": true,
-        "server_name": "None",
-        "insecure": true
-      }
-    },
-    {
       "type": "shadowsocks",
-      "tag": "🇧🇷 BR 08 - mqgg5630-cyber",
+      "tag": "🇧🇷 BR 12 - mqgg5630-cyber",
       "server": "103.14.27.239",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
+      "type": "shadowsocks",
+      "tag": "🇧🇷 BR 13 - mqgg5630-cyber",
+      "server": "103.14.27.29",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
       "type": "vmess",
-      "tag": "🇧🇷 BR 09 - mqgg5630-cyber",
+      "tag": "🇧🇷 BR 14 - mqgg5630-cyber",
       "server": "103.88.232.55",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -139,20 +221,18 @@
       }
     },
     {
-      "type": "shadowsocks",
-      "tag": "🇧🇷 BR 10 - mqgg5630-cyber",
-      "server": "103.14.27.77",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇧🇷 BR 11 - mqgg5630-cyber",
-      "server": "103.14.27.29",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+      "type": "vmess",
+      "tag": "🇧🇷 BR 15 - mqgg5630-cyber",
+      "server": "103.14.27.207",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "alter_id": 0,
+      "tls": {
+        "enabled": true,
+        "server_name": "None",
+        "insecure": true
+      }
     },
     {
       "type": "direct",

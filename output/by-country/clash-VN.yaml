@@ -5,23 +5,6 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇻🇳 VN 01 - mqgg5630-cyber
-  type: ss
-  server: 123.31.38.177
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇻🇳 VN 02 - mqgg5630-cyber
-  type: vless
-  server: prem-n1.go-cdn.dev
-  port: 34038
-  uuid: E236E279-7C1B-4A20-9AD6-DA0E067D0616
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  flow: xtls-rprx-vision
-  servername: prem.pythoncdn.com
-- name: 🇻🇳 VN 03 - mqgg5630-cyber
   type: vless
   server: 150.95.109.109
   port: 2086
@@ -29,6 +12,13 @@ proxies:
   udp: true
   tls: false
   skip-cert-verify: true
+- name: 🇻🇳 VN 02 - mqgg5630-cyber
+  type: ss
+  server: 123.31.38.177
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 proxy-groups:
 - name: PROXIES
   type: select
@@ -36,7 +26,6 @@ proxy-groups:
   - AUTO
   - 🇻🇳 VN 01 - mqgg5630-cyber
   - 🇻🇳 VN 02 - mqgg5630-cyber
-  - 🇻🇳 VN 03 - mqgg5630-cyber
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -44,6 +33,5 @@ proxy-groups:
   proxies:
   - 🇻🇳 VN 01 - mqgg5630-cyber
   - 🇻🇳 VN 02 - mqgg5630-cyber
-  - 🇻🇳 VN 03 - mqgg5630-cyber
 rules:
 - MATCH,PROXIES

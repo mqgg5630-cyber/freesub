@@ -5,6 +5,31 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇱🇻 LV 01 - mqgg5630-cyber
+  type: vmess
+  server: 87.82.206.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 87.82.206.6
+- name: 🇱🇻 LV 02 - mqgg5630-cyber
+  type: vless
+  server: 195.123.208.230
+  port: 443
+  uuid: 703403ba-a2e8-48b4-9bb2-1afaa39694a6
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: AeXSoF7BJ5RmBfZ7VMvR1RbjFMDTR4cflSTTEiis5WM
+    short-id: 0487227ce0c90d69
+  servername: www.ubuntu.com
+  client-fingerprint: chrome
+- name: 🇱🇻 LV 03 - mqgg5630-cyber
   type: vless
   server: 195.123.213.218
   port: 443
@@ -18,7 +43,21 @@ proxies:
     short-id: 3893b2c91ed5b2e3
   servername: www.cloudflare.com
   client-fingerprint: chrome
-- name: 🇱🇻 LV 02 - mqgg5630-cyber
+- name: 🇱🇻 LV 04 - mqgg5630-cyber
+  type: vless
+  server: 195.123.208.230
+  port: 443
+  uuid: 703403ba-a2e8-48b4-9bb2-1afaa39694a6
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: AeXSoF7BJ5RmBfZ7VMvR1RbjFMDTR4cflSTTEiis5WM
+    short-id: 0487227ce0c90d69
+  servername: www.ubuntu.com
+  client-fingerprint: chrome
+- name: 🇱🇻 LV 05 - mqgg5630-cyber
   type: vmess
   server: 87.82.206.15
   port: 11371
@@ -29,17 +68,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
-- name: 🇱🇻 LV 03 - mqgg5630-cyber
-  type: vmess
-  server: 87.82.206.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 87.82.206.6
 proxy-groups:
 - name: PROXIES
   type: select
@@ -48,6 +76,8 @@ proxy-groups:
   - 🇱🇻 LV 01 - mqgg5630-cyber
   - 🇱🇻 LV 02 - mqgg5630-cyber
   - 🇱🇻 LV 03 - mqgg5630-cyber
+  - 🇱🇻 LV 04 - mqgg5630-cyber
+  - 🇱🇻 LV 05 - mqgg5630-cyber
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -56,5 +86,7 @@ proxy-groups:
   - 🇱🇻 LV 01 - mqgg5630-cyber
   - 🇱🇻 LV 02 - mqgg5630-cyber
   - 🇱🇻 LV 03 - mqgg5630-cyber
+  - 🇱🇻 LV 04 - mqgg5630-cyber
+  - 🇱🇻 LV 05 - mqgg5630-cyber
 rules:
 - MATCH,PROXIES
