@@ -5,13 +5,37 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇰🇿 KZ 01 - mqgg5630-cyber
-  type: ss
-  server: 136.176.125.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  type: vless
+  server: 5.180.52.135
+  port: 443
+  uuid: b7ee2aa5-f439-4de9-8cda-17bf5c01155d
   udp: true
+  tls: true
+  skip-cert-verify: true
+  flow: xtls-rprx-vision
+  servername: kz1.yndx-game.com
 - name: 🇰🇿 KZ 02 - mqgg5630-cyber
+  type: vless
+  server: 5.180.52.135
+  port: 443
+  uuid: b7ee2aa5-f439-4de9-8cda-17bf5c01155d
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  flow: xtls-rprx-vision
+  servername: kz1.yndx-game.com
+- name: 🇰🇿 KZ 03 - mqgg5630-cyber
+  type: vmess
+  server: 136.176.125.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇰🇿 KZ 04 - mqgg5630-cyber
   type: vmess
   server: 89.44.193.52
   port: 443
@@ -27,52 +51,13 @@ proxies:
     path: /7788/secret
     headers:
       Host: ''
-- name: 🇰🇿 KZ 03 - mqgg5630-cyber
-  type: vless
-  server: 2.27.130.64
-  port: 443
-  uuid: 2a33b816-991a-4a10-8dd4-d570758dc484
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: 2fgsbEAn-ALVpjnE4ZTPrzaZY70vVplYwldCnslInE0
-    short-id: 86b80f1e713a33ad
-  servername: kz.pink-service.ru
-  client-fingerprint: chrome
-- name: 🇰🇿 KZ 04 - mqgg5630-cyber
-  type: vless
-  server: 5.180.52.135
-  port: 443
-  uuid: b7ee2aa5-f439-4de9-8cda-17bf5c01155d
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  flow: xtls-rprx-vision
-  servername: kz1.yndx-game.com
 - name: 🇰🇿 KZ 05 - mqgg5630-cyber
-  type: vmess
-  server: 136.176.125.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: ss
+  server: 136.176.125.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇰🇿 KZ 06 - mqgg5630-cyber
-  type: vmess
-  server: 136.176.125.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
 proxy-groups:
 - name: PROXIES
   type: select
@@ -83,7 +68,6 @@ proxy-groups:
   - 🇰🇿 KZ 03 - mqgg5630-cyber
   - 🇰🇿 KZ 04 - mqgg5630-cyber
   - 🇰🇿 KZ 05 - mqgg5630-cyber
-  - 🇰🇿 KZ 06 - mqgg5630-cyber
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -94,6 +78,5 @@ proxy-groups:
   - 🇰🇿 KZ 03 - mqgg5630-cyber
   - 🇰🇿 KZ 04 - mqgg5630-cyber
   - 🇰🇿 KZ 05 - mqgg5630-cyber
-  - 🇰🇿 KZ 06 - mqgg5630-cyber
 rules:
 - MATCH,PROXIES

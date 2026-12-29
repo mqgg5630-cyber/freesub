@@ -5,40 +5,6 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇫🇮 FI 01 - mqgg5630-cyber
-  type: ss
-  server: 213.176.92.148
-  port: 40647
-  cipher: aes-256-gcm
-  password: DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY=
-  udp: true
-- name: 🇫🇮 FI 02 - mqgg5630-cyber
-  type: ss
-  server: 2.56.179.86
-  port: 1080
-  cipher: chacha20-ietf-poly1305
-  password: UtWhjh720Kl0Lsi5C8Y6qa65WZI5I4sW
-  udp: true
-- name: 🇫🇮 FI 03 - mqgg5630-cyber
-  type: vless
-  server: 85d7c15fb5b2.xorvia.ir
-  port: 443
-  uuid: 194ae8b9-0426-43ac-9bd5-6da9ea92857c
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  flow: xtls-rprx-vision
-  servername: static.214.145.90.157.clients.your-server.de
-- name: 🇫🇮 FI 04 - mqgg5630-cyber
-  type: vless
-  server: 85d7c15fb5b2.xorvia.ir
-  port: 443
-  uuid: 1f95dfa5-feea-461a-a33f-9e9398256643
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  flow: xtls-rprx-vision
-  servername: static.214.145.90.157.clients.your-server.de
-- name: 🇫🇮 FI 05 - mqgg5630-cyber
   type: vmess
   server: 107.149.35.6
   port: 11371
@@ -49,7 +15,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇫🇮 FI 06 - mqgg5630-cyber
+- name: 🇫🇮 FI 02 - mqgg5630-cyber
   type: vless
   server: 77.83.247.149
   port: 443
@@ -63,7 +29,7 @@ proxies:
     short-id: 1b430b2d
   servername: www.cloudflare.com
   client-fingerprint: chrome
-- name: 🇫🇮 FI 07 - mqgg5630-cyber
+- name: 🇫🇮 FI 03 - mqgg5630-cyber
   type: vless
   server: 167.233.182.53
   port: 443
@@ -73,6 +39,13 @@ proxies:
   skip-cert-verify: true
   flow: xtls-rprx-vision
   servername: static.214.145.90.157.clients.your-server.de
+- name: 🇫🇮 FI 04 - mqgg5630-cyber
+  type: ss
+  server: 213.176.92.148
+  port: 40647
+  cipher: aes-256-gcm
+  password: DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY=
+  udp: true
 proxy-groups:
 - name: PROXIES
   type: select
@@ -82,9 +55,6 @@ proxy-groups:
   - 🇫🇮 FI 02 - mqgg5630-cyber
   - 🇫🇮 FI 03 - mqgg5630-cyber
   - 🇫🇮 FI 04 - mqgg5630-cyber
-  - 🇫🇮 FI 05 - mqgg5630-cyber
-  - 🇫🇮 FI 06 - mqgg5630-cyber
-  - 🇫🇮 FI 07 - mqgg5630-cyber
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -94,8 +64,5 @@ proxy-groups:
   - 🇫🇮 FI 02 - mqgg5630-cyber
   - 🇫🇮 FI 03 - mqgg5630-cyber
   - 🇫🇮 FI 04 - mqgg5630-cyber
-  - 🇫🇮 FI 05 - mqgg5630-cyber
-  - 🇫🇮 FI 06 - mqgg5630-cyber
-  - 🇫🇮 FI 07 - mqgg5630-cyber
 rules:
 - MATCH,PROXIES
