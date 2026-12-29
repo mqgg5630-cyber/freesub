@@ -11,8 +11,7 @@
         "🇰🇿 KZ 01 - mqgg5630-cyber",
         "🇰🇿 KZ 02 - mqgg5630-cyber",
         "🇰🇿 KZ 03 - mqgg5630-cyber",
-        "🇰🇿 KZ 04 - mqgg5630-cyber",
-        "🇰🇿 KZ 05 - mqgg5630-cyber"
+        "🇰🇿 KZ 04 - mqgg5630-cyber"
       ]
     },
     {
@@ -22,24 +21,18 @@
         "🇰🇿 KZ 01 - mqgg5630-cyber",
         "🇰🇿 KZ 02 - mqgg5630-cyber",
         "🇰🇿 KZ 03 - mqgg5630-cyber",
-        "🇰🇿 KZ 04 - mqgg5630-cyber",
-        "🇰🇿 KZ 05 - mqgg5630-cyber"
+        "🇰🇿 KZ 04 - mqgg5630-cyber"
       ],
       "url": "https://www.google.com/generate_204",
       "interval": "5m"
     },
     {
-      "type": "vless",
+      "type": "shadowsocks",
       "tag": "🇰🇿 KZ 01 - mqgg5630-cyber",
-      "server": "5.180.52.135",
-      "server_port": 443,
-      "uuid": "b7ee2aa5-f439-4de9-8cda-17bf5c01155d",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "kz1.yndx-game.com",
-        "insecure": true
-      }
+      "server": "136.176.125.9",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
       "type": "vless",
@@ -55,8 +48,21 @@
       }
     },
     {
-      "type": "vmess",
+      "type": "vless",
       "tag": "🇰🇿 KZ 03 - mqgg5630-cyber",
+      "server": "5.180.52.135",
+      "server_port": 443,
+      "uuid": "b7ee2aa5-f439-4de9-8cda-17bf5c01155d",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "kz1.yndx-game.com",
+        "insecure": true
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇰🇿 KZ 04 - mqgg5630-cyber",
       "server": "136.176.125.6",
       "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -67,35 +73,6 @@
         "server_name": "136.176.125.6",
         "insecure": true
       }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇰🇿 KZ 04 - mqgg5630-cyber",
-      "server": "89.44.193.52",
-      "server_port": 443,
-      "uuid": "34417210-fdd7-4168-f99f-9b68e8874a7d",
-      "security": "auto",
-      "alter_id": 0,
-      "tls": {
-        "enabled": true,
-        "server_name": "89.44.193.52",
-        "insecure": true
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/7788/secret",
-        "headers": {
-          "Host": ""
-        }
-      }
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇰🇿 KZ 05 - mqgg5630-cyber",
-      "server": "136.176.125.9",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
       "type": "direct",
