@@ -1,0 +1,51 @@
+{
+  "log": {
+    "level": "info"
+  },
+  "outbounds": [
+    {
+      "type": "selector",
+      "tag": "select",
+      "outbounds": [
+        "auto",
+        "🇦🇲 AM 01 - mqgg5630-cyber"
+      ]
+    },
+    {
+      "type": "urltest",
+      "tag": "auto",
+      "outbounds": [
+        "🇦🇲 AM 01 - mqgg5630-cyber"
+      ],
+      "url": "https://www.google.com/generate_204",
+      "interval": "5m"
+    },
+    {
+      "type": "vless",
+      "tag": "🇦🇲 AM 01 - mqgg5630-cyber",
+      "server": "31.97.58.104",
+      "server_port": 443,
+      "uuid": "f034d04f-b831-45b5-b12e-837b92545636",
+      "tls": {
+        "enabled": true,
+        "server_name": "build-relay-c38080.z0t0dt2rdg.workers.dev",
+        "insecure": true
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/?ed=2560&cc=NL&sb=1",
+        "headers": {
+          "Host": "build-relay-c38080.z0t0dt2rdg.workers.dev"
+        }
+      }
+    },
+    {
+      "type": "direct",
+      "tag": "direct"
+    },
+    {
+      "type": "block",
+      "tag": "block"
+    }
+  ]
+}

@@ -5,15 +5,21 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇰🇿 KZ 01 - mqgg5630-cyber
-  type: vless
-  server: 5.180.52.135
+  type: vmess
+  server: 89.44.193.52
   port: 443
-  uuid: b7ee2aa5-f439-4de9-8cda-17bf5c01155d
+  uuid: 34417210-fdd7-4168-f99f-9b68e8874a7d
+  alterId: 0
+  cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  flow: xtls-rprx-vision
-  servername: kz1.yndx-game.com
+  servername: ''
+  network: ws
+  ws-opts:
+    path: /7788/secret
+    headers:
+      Host: ''
 - name: 🇰🇿 KZ 02 - mqgg5630-cyber
   type: vless
   server: 5.180.52.135
@@ -25,6 +31,16 @@ proxies:
   flow: xtls-rprx-vision
   servername: kz1.yndx-game.com
 - name: 🇰🇿 KZ 03 - mqgg5630-cyber
+  type: vless
+  server: 5.180.52.135
+  port: 443
+  uuid: b7ee2aa5-f439-4de9-8cda-17bf5c01155d
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  flow: xtls-rprx-vision
+  servername: kz1.yndx-game.com
+- name: 🇰🇿 KZ 04 - mqgg5630-cyber
   type: vmess
   server: 136.176.125.6
   port: 11371
@@ -43,6 +59,7 @@ proxy-groups:
   - 🇰🇿 KZ 01 - mqgg5630-cyber
   - 🇰🇿 KZ 02 - mqgg5630-cyber
   - 🇰🇿 KZ 03 - mqgg5630-cyber
+  - 🇰🇿 KZ 04 - mqgg5630-cyber
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -51,5 +68,6 @@ proxy-groups:
   - 🇰🇿 KZ 01 - mqgg5630-cyber
   - 🇰🇿 KZ 02 - mqgg5630-cyber
   - 🇰🇿 KZ 03 - mqgg5630-cyber
+  - 🇰🇿 KZ 04 - mqgg5630-cyber
 rules:
 - MATCH,PROXIES

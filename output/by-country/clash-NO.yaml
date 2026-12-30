@@ -14,11 +14,11 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 82.40.51.15
+  servername: None
 - name: 🇳🇴 NO 02 - mqgg5630-cyber
   type: vmess
-  server: 84.75.165.24
-  port: 11371
+  server: 84.75.165.26
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -37,6 +37,61 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 84.75.165.6
+- name: 🇳🇴 NO 04 - mqgg5630-cyber
+  type: vmess
+  server: 84.75.165.26
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇳🇴 NO 05 - mqgg5630-cyber
+  type: vmess
+  server: 84.75.165.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇳🇴 NO 06 - mqgg5630-cyber
+  type: vmess
+  server: 84.75.165.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇳🇴 NO 07 - mqgg5630-cyber
+  type: vmess
+  server: 82.40.51.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 82.40.51.15
+- name: 🇳🇴 NO 08 - mqgg5630-cyber
+  type: vmess
+  server: 84.75.165.24
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 proxy-groups:
 - name: PROXIES
   type: select
@@ -45,6 +100,11 @@ proxy-groups:
   - 🇳🇴 NO 01 - mqgg5630-cyber
   - 🇳🇴 NO 02 - mqgg5630-cyber
   - 🇳🇴 NO 03 - mqgg5630-cyber
+  - 🇳🇴 NO 04 - mqgg5630-cyber
+  - 🇳🇴 NO 05 - mqgg5630-cyber
+  - 🇳🇴 NO 06 - mqgg5630-cyber
+  - 🇳🇴 NO 07 - mqgg5630-cyber
+  - 🇳🇴 NO 08 - mqgg5630-cyber
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -53,5 +113,10 @@ proxy-groups:
   - 🇳🇴 NO 01 - mqgg5630-cyber
   - 🇳🇴 NO 02 - mqgg5630-cyber
   - 🇳🇴 NO 03 - mqgg5630-cyber
+  - 🇳🇴 NO 04 - mqgg5630-cyber
+  - 🇳🇴 NO 05 - mqgg5630-cyber
+  - 🇳🇴 NO 06 - mqgg5630-cyber
+  - 🇳🇴 NO 07 - mqgg5630-cyber
+  - 🇳🇴 NO 08 - mqgg5630-cyber
 rules:
 - MATCH,PROXIES
