@@ -6,19 +6,19 @@ log-level: info
 proxies:
 - name: 🇬🇷 GR 01 - mqgg5630-cyber
   type: vmess
-  server: 82.47.179.17
-  port: 1270
+  server: 82.47.179.24
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
+  servername: ''
 - name: 🇬🇷 GR 02 - mqgg5630-cyber
   type: vmess
-  server: 82.47.179.24
-  port: 11371
+  server: 82.47.179.17
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -47,22 +47,8 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 82.47.179.17
+  servername: None
 - name: 🇬🇷 GR 05 - mqgg5630-cyber
-  type: vless
-  server: 85.90.197.220
-  port: 443
-  uuid: 8f704ed6-9a1a-4d04-94dd-1bff501716de
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: biNcdU5mywtNw-KyPpLHindBxdEyAolT1WJ26N0b7y4
-    short-id: 94acb54627612d43
-  servername: www.cloudflare.com
-  client-fingerprint: chrome
-- name: 🇬🇷 GR 06 - mqgg5630-cyber
   type: vmess
   server: 82.47.179.17
   port: 1270
@@ -72,7 +58,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: 82.47.179.17
 proxy-groups:
 - name: PROXIES
   type: select
@@ -83,7 +69,6 @@ proxy-groups:
   - 🇬🇷 GR 03 - mqgg5630-cyber
   - 🇬🇷 GR 04 - mqgg5630-cyber
   - 🇬🇷 GR 05 - mqgg5630-cyber
-  - 🇬🇷 GR 06 - mqgg5630-cyber
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -94,6 +79,5 @@ proxy-groups:
   - 🇬🇷 GR 03 - mqgg5630-cyber
   - 🇬🇷 GR 04 - mqgg5630-cyber
   - 🇬🇷 GR 05 - mqgg5630-cyber
-  - 🇬🇷 GR 06 - mqgg5630-cyber
 rules:
 - MATCH,PROXIES

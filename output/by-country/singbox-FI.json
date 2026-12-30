@@ -13,7 +13,12 @@
         "🇫🇮 FI 03 - mqgg5630-cyber",
         "🇫🇮 FI 04 - mqgg5630-cyber",
         "🇫🇮 FI 05 - mqgg5630-cyber",
-        "🇫🇮 FI 06 - mqgg5630-cyber"
+        "🇫🇮 FI 06 - mqgg5630-cyber",
+        "🇫🇮 FI 07 - mqgg5630-cyber",
+        "🇫🇮 FI 08 - mqgg5630-cyber",
+        "🇫🇮 FI 09 - mqgg5630-cyber",
+        "🇫🇮 FI 10 - mqgg5630-cyber",
+        "🇫🇮 FI 11 - mqgg5630-cyber"
       ]
     },
     {
@@ -25,7 +30,12 @@
         "🇫🇮 FI 03 - mqgg5630-cyber",
         "🇫🇮 FI 04 - mqgg5630-cyber",
         "🇫🇮 FI 05 - mqgg5630-cyber",
-        "🇫🇮 FI 06 - mqgg5630-cyber"
+        "🇫🇮 FI 06 - mqgg5630-cyber",
+        "🇫🇮 FI 07 - mqgg5630-cyber",
+        "🇫🇮 FI 08 - mqgg5630-cyber",
+        "🇫🇮 FI 09 - mqgg5630-cyber",
+        "🇫🇮 FI 10 - mqgg5630-cyber",
+        "🇫🇮 FI 11 - mqgg5630-cyber"
       ],
       "url": "https://www.google.com/generate_204",
       "interval": "5m"
@@ -43,18 +53,12 @@
       }
     },
     {
-      "type": "vmess",
+      "type": "shadowsocks",
       "tag": "🇫🇮 FI 02 - mqgg5630-cyber",
-      "server": "107.149.35.17",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "alter_id": 0,
-      "tls": {
-        "enabled": true,
-        "server_name": "None",
-        "insecure": true
-      }
+      "server": "213.176.92.148",
+      "server_port": 40647,
+      "method": "aes-256-gcm",
+      "password": "DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY="
     },
     {
       "type": "vmess",
@@ -71,20 +75,58 @@
       }
     },
     {
-      "type": "vless",
+      "type": "vmess",
       "tag": "🇫🇮 FI 04 - mqgg5630-cyber",
-      "server": "s.vnexjet.ir",
-      "server_port": 9443,
-      "uuid": "VnexVpn",
+      "server": "107.149.35.15",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "alter_id": 0,
       "tls": {
         "enabled": true,
-        "server_name": "s.vnexjet.ir",
+        "server_name": "107.149.35.15",
         "insecure": true
       }
     },
     {
       "type": "vless",
       "tag": "🇫🇮 FI 05 - mqgg5630-cyber",
+      "server": "144.31.150.13",
+      "server_port": 443,
+      "uuid": "06285b43-b428-4512-9e49-715154406d4a",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "fi-outgress.cdn.msemse.ru",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "9wwyOpRPvpdPCyzLiV_6HQNG8gJdpFkrw0oyS0FcCww",
+          "short_id": "56cf3d9448b626bf"
+        }
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇫🇮 FI 06 - mqgg5630-cyber",
+      "server": "107.149.35.17",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "alter_id": 0,
+      "tls": {
+        "enabled": true,
+        "server_name": "None",
+        "insecure": true
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇫🇮 FI 07 - mqgg5630-cyber",
       "server": "f-input-1.kryvento.ir",
       "server_port": 443,
       "uuid": "f45a9021-3ce4-419b-9c43-c1f1703ee168",
@@ -95,12 +137,82 @@
       }
     },
     {
-      "type": "shadowsocks",
-      "tag": "🇫🇮 FI 06 - mqgg5630-cyber",
-      "server": "213.176.92.148",
-      "server_port": 40647,
-      "method": "aes-256-gcm",
-      "password": "DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY="
+      "type": "vless",
+      "tag": "🇫🇮 FI 08 - mqgg5630-cyber",
+      "server": "77.83.247.149",
+      "server_port": 443,
+      "uuid": "22ddd10f-c3c9-5f31-a315-1b8928b4a38c",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.cloudflare.com",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "RBmcBDC4gj5zS6ow-9FruHxjNWY1oGDymnROUusT_AA",
+          "short_id": "1b430b2d"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇫🇮 FI 09 - mqgg5630-cyber",
+      "server": "fi-outgress.cdn.msemse.ru",
+      "server_port": 443,
+      "uuid": "06285b43-b428-4512-9e49-715154406d4a",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "fi-outgress.cdn.msemse.ru",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "9wwyOpRPvpdPCyzLiV_6HQNG8gJdpFkrw0oyS0FcCww",
+          "short_id": "56cf3d9448b626bf"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇫🇮 FI 10 - mqgg5630-cyber",
+      "server": "144.31.150.19",
+      "server_port": 443,
+      "uuid": "06285b43-b428-4512-9e49-715154406d4a",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "fi-outgress.cdn.msemse.ru",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "9wwyOpRPvpdPCyzLiV_6HQNG8gJdpFkrw0oyS0FcCww",
+          "short_id": "56cf3d9448b626bf"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇫🇮 FI 11 - mqgg5630-cyber",
+      "server": "s.vnexjet.ir",
+      "server_port": 9443,
+      "uuid": "VnexVpn",
+      "tls": {
+        "enabled": true,
+        "server_name": "s.vnexjet.ir",
+        "insecure": true
+      }
     },
     {
       "type": "direct",
