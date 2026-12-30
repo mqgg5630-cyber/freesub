@@ -6,35 +6,14 @@ log-level: info
 proxies:
 - name: 🇫🇮 FI 01 - mqgg5630-cyber
   type: vless
-  server: ona.cryo-networks.com
-  port: 443
-  uuid: 6e60223a-064c-405a-9ed9-f1f4402bcaf5
+  server: s.vnexjet.ir
+  port: 9443
+  uuid: VnexVpn
   udp: true
   tls: true
   skip-cert-verify: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: tIQQp41fRrliguh9hOjPdKHkR5P_tFHqfhpHU_SKazc
-    short-id: eb11f7630faaaf60
-  servername: tgju.org
-  client-fingerprint: edge
+  servername: s.vnexjet.ir
 - name: 🇫🇮 FI 02 - mqgg5630-cyber
-  type: vless
-  server: f-input-1.kryvento.ir
-  port: 443
-  uuid: f45a9021-3ce4-419b-9c43-c1f1703ee168
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: f-output-1.kryvento.ir
-- name: 🇫🇮 FI 03 - mqgg5630-cyber
-  type: ss
-  server: 213.176.92.148
-  port: 40647
-  cipher: aes-256-gcm
-  password: DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY=
-  udp: true
-- name: 🇫🇮 FI 04 - mqgg5630-cyber
   type: vmess
   server: 107.149.35.17
   port: 1270
@@ -45,49 +24,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
-- name: 🇫🇮 FI 05 - mqgg5630-cyber
-  type: vless
-  server: s.vnexjet.ir
-  port: 9443
-  uuid: VnexVpn
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: s.vnexjet.ir
-- name: 🇫🇮 FI 06 - mqgg5630-cyber
-  type: vless
-  server: 77.83.247.149
-  port: 443
-  uuid: 22ddd10f-c3c9-5f31-a315-1b8928b4a38c
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: RBmcBDC4gj5zS6ow-9FruHxjNWY1oGDymnROUusT_AA
-    short-id: 1b430b2d
-  servername: www.cloudflare.com
-  client-fingerprint: firefox
-- name: 🇫🇮 FI 07 - mqgg5630-cyber
-  type: vless
-  server: s.vnexjet.ir
-  port: 9443
-  uuid: VnexVpn
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: s.vnexjet.ir
-- name: 🇫🇮 FI 08 - mqgg5630-cyber
-  type: vless
-  server: 49.12.211.102
-  port: 443
-  uuid: 1e475b26-16d7-4436-85b2-de3c2da4f35e
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  flow: xtls-rprx-vision
-  servername: static.65.198.233.167.clients.your-server.de
-- name: 🇫🇮 FI 09 - mqgg5630-cyber
+- name: 🇫🇮 FI 03 - mqgg5630-cyber
   type: vmess
   server: 107.149.35.6
   port: 11371
@@ -98,6 +35,31 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
+- name: 🇫🇮 FI 04 - mqgg5630-cyber
+  type: vless
+  server: s.vnexjet.ir
+  port: 9443
+  uuid: VnexVpn
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: s.vnexjet.ir
+- name: 🇫🇮 FI 05 - mqgg5630-cyber
+  type: vless
+  server: f-input-1.kryvento.ir
+  port: 443
+  uuid: f45a9021-3ce4-419b-9c43-c1f1703ee168
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: f-output-1.kryvento.ir
+- name: 🇫🇮 FI 06 - mqgg5630-cyber
+  type: ss
+  server: 213.176.92.148
+  port: 40647
+  cipher: aes-256-gcm
+  password: DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY=
+  udp: true
 proxy-groups:
 - name: PROXIES
   type: select
@@ -109,9 +71,6 @@ proxy-groups:
   - 🇫🇮 FI 04 - mqgg5630-cyber
   - 🇫🇮 FI 05 - mqgg5630-cyber
   - 🇫🇮 FI 06 - mqgg5630-cyber
-  - 🇫🇮 FI 07 - mqgg5630-cyber
-  - 🇫🇮 FI 08 - mqgg5630-cyber
-  - 🇫🇮 FI 09 - mqgg5630-cyber
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -123,8 +82,5 @@ proxy-groups:
   - 🇫🇮 FI 04 - mqgg5630-cyber
   - 🇫🇮 FI 05 - mqgg5630-cyber
   - 🇫🇮 FI 06 - mqgg5630-cyber
-  - 🇫🇮 FI 07 - mqgg5630-cyber
-  - 🇫🇮 FI 08 - mqgg5630-cyber
-  - 🇫🇮 FI 09 - mqgg5630-cyber
 rules:
 - MATCH,PROXIES

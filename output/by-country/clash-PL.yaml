@@ -5,13 +5,6 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇵🇱 PL 01 - mqgg5630-cyber
-  type: ss
-  server: 84.20.4.84
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇵🇱 PL 02 - mqgg5630-cyber
   type: vmess
   server: 178.95.224.15
   port: 11371
@@ -22,7 +15,67 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
+- name: 🇵🇱 PL 02 - mqgg5630-cyber
+  type: ss
+  server: 84.20.4.84
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 - name: 🇵🇱 PL 03 - mqgg5630-cyber
+  type: vless
+  server: 177.202.71.170
+  port: 443
+  uuid: 06285b43-b428-4512-9e49-715154406d4a
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: 0pHfu_qLUW9ZwWoc-XD86zA3eunem5_xCptVmBs3lTA
+    short-id: 58b281371fb21d07
+  servername: plcdn-a1.msemse.ru
+  client-fingerprint: firefox
+- name: 🇵🇱 PL 04 - mqgg5630-cyber
+  type: vmess
+  server: 178.95.224.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 178.95.224.8
+- name: 🇵🇱 PL 05 - mqgg5630-cyber
+  type: vless
+  server: 151.115.90.20
+  port: 7362
+  uuid: 859b7d71-a9fc-4234-8e03-42eb876a170a
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: jGmjU0vrRXCnIwn0rVatYKf5ihWZhMvqidp2ceY1QAM
+    short-id: 8c01e365
+  servername: sitvh.info
+  client-fingerprint: chrome
+- name: 🇵🇱 PL 06 - mqgg5630-cyber
+  type: vless
+  server: plcdn-a1.msemse.ru
+  port: 443
+  uuid: 06285b43-b428-4512-9e49-715154406d4a
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: 0pHfu_qLUW9ZwWoc-XD86zA3eunem5_xCptVmBs3lTA
+    short-id: 58b281371fb21d07
+  servername: plcdn-a1.msemse.ru
+  client-fingerprint: firefox
+- name: 🇵🇱 PL 07 - mqgg5630-cyber
   type: vless
   server: 151.115.90.48
   port: 7298
@@ -36,21 +89,7 @@ proxies:
     short-id: 8c01e365
   servername: velitkm.com
   client-fingerprint: chrome
-- name: 🇵🇱 PL 04 - mqgg5630-cyber
-  type: vless
-  server: 80.47.13.5
-  port: 8443
-  uuid: bf52369e-108b-424a-b8fb-d6fd92bfd50f
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: pl01.importmsk.org
-  network: ws
-  ws-opts:
-    path: /api/v2/stream?ed#Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET
-    headers:
-      Host: pl01.importmsk.org
-- name: 🇵🇱 PL 05 - mqgg5630-cyber
+- name: 🇵🇱 PL 08 - mqgg5630-cyber
   type: vmess
   server: 178.95.224.6
   port: 11371
@@ -61,24 +100,27 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇵🇱 PL 06 - mqgg5630-cyber
+- name: 🇵🇱 PL 09 - mqgg5630-cyber
   type: ss
   server: 178.95.224.9
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇵🇱 PL 07 - mqgg5630-cyber
-  type: vmess
-  server: 178.95.224.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+- name: 🇵🇱 PL 10 - mqgg5630-cyber
+  type: vless
+  server: 151.115.96.109
+  port: 7890
+  uuid: 859b7d71-a9fc-4234-8e03-42eb876a170a
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 178.95.224.8
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: jGmjU0vrRXCnIwn0rVatYKf5ihWZhMvqidp2ceY1QAM
+    short-id: 8c01e365
+  servername: autha.com
+  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
@@ -91,6 +133,9 @@ proxy-groups:
   - 🇵🇱 PL 05 - mqgg5630-cyber
   - 🇵🇱 PL 06 - mqgg5630-cyber
   - 🇵🇱 PL 07 - mqgg5630-cyber
+  - 🇵🇱 PL 08 - mqgg5630-cyber
+  - 🇵🇱 PL 09 - mqgg5630-cyber
+  - 🇵🇱 PL 10 - mqgg5630-cyber
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -103,5 +148,8 @@ proxy-groups:
   - 🇵🇱 PL 05 - mqgg5630-cyber
   - 🇵🇱 PL 06 - mqgg5630-cyber
   - 🇵🇱 PL 07 - mqgg5630-cyber
+  - 🇵🇱 PL 08 - mqgg5630-cyber
+  - 🇵🇱 PL 09 - mqgg5630-cyber
+  - 🇵🇱 PL 10 - mqgg5630-cyber
 rules:
 - MATCH,PROXIES

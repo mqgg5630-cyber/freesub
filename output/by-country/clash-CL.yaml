@@ -14,7 +14,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: None
 - name: 🇨🇱 CL 02 - mqgg5630-cyber
   type: vmess
   server: 207.210.103.6
@@ -43,21 +43,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
-- name: 🇨🇱 CL 05 - mqgg5630-cyber
-  type: vless
-  server: 130.94.104.132
-  port: 443
-  uuid: 8380a294-f800-4fa1-aa02-fdaaf1e60316
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: H_NDltkkoiXHN7v6zYSlt3lCIUetCY_Bxx9V3Saf83s
-    short-id: fc3c7dcee5b06c3b
-  servername: www.ubuntu.com
-  client-fingerprint: chrome
+  servername: ''
 proxy-groups:
 - name: PROXIES
   type: select
@@ -67,7 +53,6 @@ proxy-groups:
   - 🇨🇱 CL 02 - mqgg5630-cyber
   - 🇨🇱 CL 03 - mqgg5630-cyber
   - 🇨🇱 CL 04 - mqgg5630-cyber
-  - 🇨🇱 CL 05 - mqgg5630-cyber
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -77,6 +62,5 @@ proxy-groups:
   - 🇨🇱 CL 02 - mqgg5630-cyber
   - 🇨🇱 CL 03 - mqgg5630-cyber
   - 🇨🇱 CL 04 - mqgg5630-cyber
-  - 🇨🇱 CL 05 - mqgg5630-cyber
 rules:
 - MATCH,PROXIES

@@ -14,26 +14,8 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 217.217.207.15
+  servername: None
 - name: 🇿🇦 ZA 02 - mqgg5630-cyber
-  type: vmess
-  server: 217.217.207.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 217.217.207.17
-- name: 🇿🇦 ZA 03 - mqgg5630-cyber
-  type: ss
-  server: 102.37.156.224
-  port: 443
-  cipher: chacha20-ietf-poly1305
-  password: aduB9HGxQHjA2SBMRjkHX6
-  udp: true
-- name: 🇿🇦 ZA 04 - mqgg5630-cyber
   type: vmess
   server: 217.217.207.8
   port: 1270
@@ -44,14 +26,25 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 217.217.207.8
-- name: 🇿🇦 ZA 05 - mqgg5630-cyber
+- name: 🇿🇦 ZA 03 - mqgg5630-cyber
   type: ss
-  server: 4.221.64.204
+  server: 102.37.156.224
   port: 443
   cipher: chacha20-ietf-poly1305
-  password: hUkuHKtNk4EGWFfU
+  password: aduB9HGxQHjA2SBMRjkHX6
   udp: true
-- name: 🇿🇦 ZA 06 - mqgg5630-cyber
+- name: 🇿🇦 ZA 04 - mqgg5630-cyber
+  type: vmess
+  server: 217.217.207.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇿🇦 ZA 05 - mqgg5630-cyber
   type: vmess
   server: 217.217.207.17
   port: 1270
@@ -62,7 +55,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇿🇦 ZA 07 - mqgg5630-cyber
+- name: 🇿🇦 ZA 06 - mqgg5630-cyber
   type: vmess
   server: 217.217.207.15
   port: 11371
@@ -72,8 +65,8 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
-- name: 🇿🇦 ZA 08 - mqgg5630-cyber
+  servername: 217.217.207.15
+- name: 🇿🇦 ZA 07 - mqgg5630-cyber
   type: vmess
   server: 217.217.207.17
   port: 1270
@@ -83,7 +76,14 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
+  servername: 217.217.207.17
+- name: 🇿🇦 ZA 08 - mqgg5630-cyber
+  type: ss
+  server: 4.221.64.204
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: hUkuHKtNk4EGWFfU
+  udp: true
 proxy-groups:
 - name: PROXIES
   type: select
