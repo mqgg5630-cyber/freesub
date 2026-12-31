@@ -5,34 +5,23 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇲🇩 MD 01 - mqgg5630-cyber
-  type: vless
-  server: 195.20.19.203
-  port: 443
-  uuid: 0bffd813-8ab5-490d-8a75-681661ca5481
+  type: ss
+  server: 158.173.196.82
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: NZyZcaGHgMSukCFHiZp2wFpAjqtZ-Ygpp0TPyVbpU1s
-    short-id: 5b98ad2859b5669b
-  servername: www.ubuntu.com
-  client-fingerprint: firefox
 - name: 🇲🇩 MD 02 - mqgg5630-cyber
-  type: vmess
-  server: 158.173.196.72
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: ss
+  server: 158.173.196.73
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 158.173.196.72
 - name: 🇲🇩 MD 03 - mqgg5630-cyber
   type: vmess
-  server: 158.173.196.81
-  port: 1270
+  server: 158.173.196.70
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -42,32 +31,18 @@ proxies:
   servername: ''
 - name: 🇲🇩 MD 04 - mqgg5630-cyber
   type: vmess
-  server: 158.173.196.79
-  port: 11371
+  server: 158.173.196.72
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 - name: 🇲🇩 MD 05 - mqgg5630-cyber
-  type: ss
-  server: 158.173.196.82
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇲🇩 MD 06 - mqgg5630-cyber
-  type: ss
-  server: 158.173.196.73
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇲🇩 MD 07 - mqgg5630-cyber
   type: vmess
-  server: 158.173.196.70
+  server: 158.173.196.79
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -86,8 +61,6 @@ proxy-groups:
   - 🇲🇩 MD 03 - mqgg5630-cyber
   - 🇲🇩 MD 04 - mqgg5630-cyber
   - 🇲🇩 MD 05 - mqgg5630-cyber
-  - 🇲🇩 MD 06 - mqgg5630-cyber
-  - 🇲🇩 MD 07 - mqgg5630-cyber
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -98,7 +71,5 @@ proxy-groups:
   - 🇲🇩 MD 03 - mqgg5630-cyber
   - 🇲🇩 MD 04 - mqgg5630-cyber
   - 🇲🇩 MD 05 - mqgg5630-cyber
-  - 🇲🇩 MD 06 - mqgg5630-cyber
-  - 🇲🇩 MD 07 - mqgg5630-cyber
 rules:
 - MATCH,PROXIES
