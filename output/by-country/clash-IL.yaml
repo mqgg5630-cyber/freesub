@@ -19,6 +19,28 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇮🇱 IL 03 - mqgg5630-cyber
+  type: vmess
+  server: 79.176.255.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇮🇱 IL 04 - mqgg5630-cyber
+  type: vmess
+  server: 79.176.255.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇮🇱 IL 05 - mqgg5630-cyber
   type: vless
   server: 185.95.231.156
   port: 443
@@ -32,18 +54,32 @@ proxies:
     short-id: a3a578ab
   servername: www.apple.com
   client-fingerprint: random
-- name: 🇮🇱 IL 04 - mqgg5630-cyber
+- name: 🇮🇱 IL 06 - mqgg5630-cyber
   type: vmess
-  server: 79.176.255.6
-  port: 11371
+  server: 169.150.248.97
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
-- name: 🇮🇱 IL 05 - mqgg5630-cyber
+  servername: ''
+- name: 🇮🇱 IL 07 - mqgg5630-cyber
+  type: vless
+  server: 185.95.231.156
+  port: 443
+  uuid: 1f8cf47a-b66a-4916-979f-26edfcf44eea
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: 8eXftARun6KH38UZhuqIfPR1VF2DLS9RMBZEnF5k6To
+    short-id: a3a578ab
+  servername: www.apple.com
+  client-fingerprint: chrome
+- name: 🇮🇱 IL 08 - mqgg5630-cyber
   type: vmess
   server: 79.176.255.15
   port: 11371
@@ -54,17 +90,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 79.176.255.15
-- name: 🇮🇱 IL 06 - mqgg5630-cyber
-  type: vmess
-  server: 79.176.255.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
 proxy-groups:
 - name: PROXIES
   type: select
@@ -76,6 +101,8 @@ proxy-groups:
   - 🇮🇱 IL 04 - mqgg5630-cyber
   - 🇮🇱 IL 05 - mqgg5630-cyber
   - 🇮🇱 IL 06 - mqgg5630-cyber
+  - 🇮🇱 IL 07 - mqgg5630-cyber
+  - 🇮🇱 IL 08 - mqgg5630-cyber
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -87,5 +114,7 @@ proxy-groups:
   - 🇮🇱 IL 04 - mqgg5630-cyber
   - 🇮🇱 IL 05 - mqgg5630-cyber
   - 🇮🇱 IL 06 - mqgg5630-cyber
+  - 🇮🇱 IL 07 - mqgg5630-cyber
+  - 🇮🇱 IL 08 - mqgg5630-cyber
 rules:
 - MATCH,PROXIES

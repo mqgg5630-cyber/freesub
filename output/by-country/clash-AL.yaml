@@ -18,17 +18,33 @@ proxies:
     short-id: 8a554f2a5bffb13f
   servername: 11a3aet.al1.safetunn.shop
   client-fingerprint: firefox
+- name: 🇦🇱 AL 02 - mqgg5630-cyber
+  type: vless
+  server: 82.41.188.162
+  port: 443
+  uuid: 3bdb9b1b-7d0f-4ec0-a9b5-e141ea66ce2d
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: 7hfcirs6-nnlG8lUlMjxMjAkDYYqcTQ68QtZXFy6SWI
+    short-id: 8a554f2a5bffb13f
+  servername: 11a3aet.al1.safetunn.shop
+  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇦🇱 AL 01 - mqgg5630-cyber
+  - 🇦🇱 AL 02 - mqgg5630-cyber
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
   - 🇦🇱 AL 01 - mqgg5630-cyber
+  - 🇦🇱 AL 02 - mqgg5630-cyber
 rules:
 - MATCH,PROXIES

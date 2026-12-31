@@ -16,13 +16,6 @@ proxies:
   skip-cert-verify: true
   servername: None
 - name: 🇨🇱 CL 02 - mqgg5630-cyber
-  type: ss
-  server: 207.210.103.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇨🇱 CL 03 - mqgg5630-cyber
   type: vmess
   server: 207.210.103.6
   port: 11371
@@ -33,17 +26,27 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 207.210.103.6
-- name: 🇨🇱 CL 04 - mqgg5630-cyber
-  type: vmess
-  server: 207.210.103.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+- name: 🇨🇱 CL 03 - mqgg5630-cyber
+  type: vless
+  server: 130.94.104.132
+  port: 443
+  uuid: 8380a294-f800-4fa1-aa02-fdaaf1e60316
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: H_NDltkkoiXHN7v6zYSlt3lCIUetCY_Bxx9V3Saf83s
+    short-id: fc3c7dcee5b06c3b
+  servername: www.ubuntu.com
+  client-fingerprint: chrome
+- name: 🇨🇱 CL 04 - mqgg5630-cyber
+  type: ss
+  server: 207.210.103.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 proxy-groups:
 - name: PROXIES
   type: select
