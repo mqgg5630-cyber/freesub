@@ -5,46 +5,13 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇵🇹 PT 01 - mqgg5630-cyber
-  type: vmess
-  server: 185.231.233.146
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇵🇹 PT 02 - mqgg5630-cyber
   type: ss
   server: 185.231.233.146
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇵🇹 PT 03 - mqgg5630-cyber
-  type: vmess
-  server: 185.222.203.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇵🇹 PT 04 - mqgg5630-cyber
-  type: vmess
-  server: 185.222.203.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 185.222.203.17
-- name: 🇵🇹 PT 05 - mqgg5630-cyber
+- name: 🇵🇹 PT 02 - mqgg5630-cyber
   type: vless
   server: 188.241.16.211
   port: 443
@@ -58,9 +25,42 @@ proxies:
     short-id: 737ab3e088bc33c4
   servername: www.ubuntu.com
   client-fingerprint: chrome
+- name: 🇵🇹 PT 03 - mqgg5630-cyber
+  type: vmess
+  server: 185.231.233.146
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇵🇹 PT 04 - mqgg5630-cyber
+  type: vmess
+  server: 185.222.203.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇵🇹 PT 05 - mqgg5630-cyber
+  type: vmess
+  server: 185.222.203.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 185.222.203.17
 - name: 🇵🇹 PT 06 - mqgg5630-cyber
   type: ss
-  server: 185.222.203.9
+  server: 185.222.203.18
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
