@@ -5,24 +5,6 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇨🇱 CL 01 - mqgg5630-cyber
-  type: ss
-  server: 207.210.103.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇨🇱 CL 02 - mqgg5630-cyber
-  type: vmess
-  server: 207.210.103.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇨🇱 CL 03 - mqgg5630-cyber
   type: vmess
   server: 207.210.103.6
   port: 11371
@@ -33,7 +15,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 207.210.103.6
-- name: 🇨🇱 CL 04 - mqgg5630-cyber
+- name: 🇨🇱 CL 02 - mqgg5630-cyber
   type: vless
   server: 130.94.104.132
   port: 443
@@ -47,6 +29,24 @@ proxies:
     short-id: fc3c7dcee5b06c3b
   servername: www.ubuntu.com
   client-fingerprint: chrome
+- name: 🇨🇱 CL 03 - mqgg5630-cyber
+  type: vmess
+  server: 207.210.103.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇱 CL 04 - mqgg5630-cyber
+  type: ss
+  server: 207.210.103.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 - name: 🇨🇱 CL 05 - mqgg5630-cyber
   type: vmess
   server: 207.210.103.6

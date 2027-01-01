@@ -30,16 +30,19 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇱🇻 LV 03 - mqgg5630-cyber
-  type: vmess
-  server: 87.82.206.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: vless
+  server: 195.123.208.230
+  port: 443
+  uuid: 703403ba-a2e8-48b4-9bb2-1afaa39694a6
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 87.82.206.6
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: AeXSoF7BJ5RmBfZ7VMvR1RbjFMDTR4cflSTTEiis5WM
+    short-id: 0487227ce0c90d69
+  servername: www.ubuntu.com
+  client-fingerprint: chrome
 - name: 🇱🇻 LV 04 - mqgg5630-cyber
   type: vmess
   server: 87.82.206.17
