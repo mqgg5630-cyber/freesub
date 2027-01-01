@@ -17,10 +17,7 @@
         "🇮🇪 IE 07 - mqgg5630-cyber",
         "🇮🇪 IE 08 - mqgg5630-cyber",
         "🇮🇪 IE 09 - mqgg5630-cyber",
-        "🇮🇪 IE 10 - mqgg5630-cyber",
-        "🇮🇪 IE 11 - mqgg5630-cyber",
-        "🇮🇪 IE 12 - mqgg5630-cyber",
-        "🇮🇪 IE 13 - mqgg5630-cyber"
+        "🇮🇪 IE 10 - mqgg5630-cyber"
       ]
     },
     {
@@ -36,18 +33,29 @@
         "🇮🇪 IE 07 - mqgg5630-cyber",
         "🇮🇪 IE 08 - mqgg5630-cyber",
         "🇮🇪 IE 09 - mqgg5630-cyber",
-        "🇮🇪 IE 10 - mqgg5630-cyber",
-        "🇮🇪 IE 11 - mqgg5630-cyber",
-        "🇮🇪 IE 12 - mqgg5630-cyber",
-        "🇮🇪 IE 13 - mqgg5630-cyber"
+        "🇮🇪 IE 10 - mqgg5630-cyber"
       ],
       "url": "https://www.google.com/generate_204",
       "interval": "5m"
     },
     {
-      "type": "vless",
+      "type": "vmess",
       "tag": "🇮🇪 IE 01 - mqgg5630-cyber",
-      "server": "34.255.236.200",
+      "server": "151.245.149.17",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "alter_id": 0,
+      "tls": {
+        "enabled": true,
+        "server_name": "None",
+        "insecure": true
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇮🇪 IE 02 - mqgg5630-cyber",
+      "server": "aws23-5f99.ir-learn.com",
       "server_port": 443,
       "uuid": "8ebb90ec-bc3e-4a67-b230-040cb9fd2229",
       "tls": {
@@ -65,42 +73,20 @@
     },
     {
       "type": "vless",
-      "tag": "🇮🇪 IE 02 - mqgg5630-cyber",
-      "server": "63.33.112.153",
+      "tag": "🇮🇪 IE 03 - mqgg5630-cyber",
+      "server": "34.255.236.200",
       "server_port": 443,
-      "uuid": "3ef6bee2-dfba-4f2f-8248-885178ac17e4",
+      "uuid": "8ebb90ec-bc3e-4a67-b230-040cb9fd2229",
       "tls": {
         "enabled": true,
-        "server_name": "aws95-03d6.ir-learn.com",
+        "server_name": "aws23-5f99.ir-learn.com",
         "insecure": true
       },
       "transport": {
         "type": "ws",
-        "path": "/Cpanel/Api/Logs/key=5kap2udvc1mknx3k3idr8b2qftfu9tt4yf34tfjwj1ywglwzftk3r3yotu1sstbv",
+        "path": "/Cpanel/Api/Logs/key=zeycbuposcufu3uki6vctw6uicg7idwpngkik274sbbbs2jbrfsxp5mg3kp4txzu",
         "headers": {
-          "Host": "63.33.112.153"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇮🇪 IE 03 - mqgg5630-cyber",
-      "server": "149.33.28.231",
-      "server_port": 443,
-      "uuid": "c2b8afb8-4421-4dd6-acc4-4000d6a9378d",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.ubuntu.com",
-        "insecure": true,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "eySQ9gQm-PivYVMlgvYkU46HSN4wBIGlbaEjh9RI9TU",
-          "short_id": "6a6680c01e3f601a"
+          "Host": "aws23-5f99.ir-learn.com"
         }
       }
     },
@@ -124,27 +110,35 @@
       }
     },
     {
-      "type": "vless",
+      "type": "shadowsocks",
       "tag": "🇮🇪 IE 05 - mqgg5630-cyber",
-      "server": "63.33.112.153",
-      "server_port": 443,
-      "uuid": "3ef6bee2-dfba-4f2f-8248-885178ac17e4",
-      "tls": {
-        "enabled": true,
-        "server_name": "aws95-03d6.ir-learn.com",
-        "insecure": true
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/Cpanel/Api/Logs/key=5kap2udvc1mknx3k3idr8b2qftfu9tt4yf34tfjwj1ywglwzftk3r3yotu1sstbv",
-        "headers": {
-          "Host": "63.33.112.153"
-        }
-      }
+      "server": "151.245.149.18",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
       "type": "vless",
       "tag": "🇮🇪 IE 06 - mqgg5630-cyber",
+      "server": "34.255.236.200",
+      "server_port": 443,
+      "uuid": "8ebb90ec-bc3e-4a67-b230-040cb9fd2229",
+      "tls": {
+        "enabled": true,
+        "server_name": "aws23-5f99.ir-learn.com",
+        "insecure": true
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/Cpanel/Api/Logs/key=zeycbuposcufu3uki6vctw6uicg7idwpngkik274sbbbs2jbrfsxp5mg3kp4txzu",
+        "headers": {
+          "Host": "aws23-5f99.ir-learn.com"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇮🇪 IE 07 - mqgg5630-cyber",
       "server": "63.33.112.153",
       "server_port": 443,
       "uuid": "3ef6bee2-dfba-4f2f-8248-885178ac17e4",
@@ -159,20 +153,6 @@
         "headers": {
           "Host": "63.33.112.153"
         }
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇮🇪 IE 07 - mqgg5630-cyber",
-      "server": "151.245.149.17",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "alter_id": 0,
-      "tls": {
-        "enabled": true,
-        "server_name": "None",
-        "insecure": true
       }
     },
     {
@@ -190,86 +170,43 @@
       }
     },
     {
-      "type": "shadowsocks",
+      "type": "vless",
       "tag": "🇮🇪 IE 09 - mqgg5630-cyber",
-      "server": "151.245.149.18",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+      "server": "149.33.28.231",
+      "server_port": 443,
+      "uuid": "c2b8afb8-4421-4dd6-acc4-4000d6a9378d",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.ubuntu.com",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "eySQ9gQm-PivYVMlgvYkU46HSN4wBIGlbaEjh9RI9TU",
+          "short_id": "6a6680c01e3f601a"
+        }
+      }
     },
     {
       "type": "vless",
       "tag": "🇮🇪 IE 10 - mqgg5630-cyber",
-      "server": "aws23-5f99.ir-learn.com",
+      "server": "63.33.112.153",
       "server_port": 443,
-      "uuid": "8ebb90ec-bc3e-4a67-b230-040cb9fd2229",
+      "uuid": "3ef6bee2-dfba-4f2f-8248-885178ac17e4",
       "tls": {
         "enabled": true,
-        "server_name": "aws23-5f99.ir-learn.com",
+        "server_name": "aws95-03d6.ir-learn.com",
         "insecure": true
       },
       "transport": {
         "type": "ws",
-        "path": "/Cpanel/Api/Logs/key=zeycbuposcufu3uki6vctw6uicg7idwpngkik274sbbbs2jbrfsxp5mg3kp4txzu",
+        "path": "/Cpanel/Api/Logs/key=5kap2udvc1mknx3k3idr8b2qftfu9tt4yf34tfjwj1ywglwzftk3r3yotu1sstbv",
         "headers": {
-          "Host": "aws23-5f99.ir-learn.com"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇮🇪 IE 11 - mqgg5630-cyber",
-      "server": "34.255.236.200",
-      "server_port": 443,
-      "uuid": "8ebb90ec-bc3e-4a67-b230-040cb9fd2229",
-      "tls": {
-        "enabled": true,
-        "server_name": "aws23-5f99.ir-learn.com",
-        "insecure": true
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/Cpanel/Api/Logs/key=zeycbuposcufu3uki6vctw6uicg7idwpngkik274sbbbs2jbrfsxp5mg3kp4txzu",
-        "headers": {
-          "Host": "aws23-5f99.ir-learn.com"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇮🇪 IE 12 - mqgg5630-cyber",
-      "server": "34.255.236.200",
-      "server_port": 443,
-      "uuid": "8ebb90ec-bc3e-4a67-b230-040cb9fd2229",
-      "tls": {
-        "enabled": true,
-        "server_name": "aws23-5f99.ir-learn.com",
-        "insecure": true
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/Cpanel/Api/Logs/key=zeycbuposcufu3uki6vctw6uicg7idwpngkik274sbbbs2jbrfsxp5mg3kp4txzu",
-        "headers": {
-          "Host": "aws23-5f99.ir-learn.com"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇮🇪 IE 13 - mqgg5630-cyber",
-      "server": "34.255.236.200",
-      "server_port": 443,
-      "uuid": "8ebb90ec-bc3e-4a67-b230-040cb9fd2229",
-      "tls": {
-        "enabled": true,
-        "server_name": "aws23-5f99.ir-learn.com",
-        "insecure": true
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/Cpanel/Api/Logs/key=zeycbuposcufu3uki6vctw6uicg7idwpngkik274sbbbs2jbrfsxp5mg3kp4txzu",
-        "headers": {
-          "Host": "34.255.236.200"
+          "Host": "63.33.112.153"
         }
       }
     },

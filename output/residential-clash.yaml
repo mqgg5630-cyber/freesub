@@ -4,9 +4,45 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇫🇮 FI 01 (家宽) - mqgg5630-cyber
+- name: 🇫🇷 法国 (France) 01 (家宽) - mqgg5630-cyber
   type: vless
-  server: 144.31.150.13
+  server: 185.126.66.96
+  port: 24450
+  uuid: cefdbe02-105f-4b6c-89ec-dffae73de9a6
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 84-38-184-32.sslip.io
+  network: ws
+  ws-opts:
+    path: /region-2
+    headers:
+      Host: 84-38-184-32.sslip.io
+- name: 🇱🇺 LU 02 (家宽) - mqgg5630-cyber
+  type: ss
+  server: 92.223.88.176
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇭🇰 中国香港 (Hong Kong) 03 (家宽) - mqgg5630-cyber
+  type: vmess
+  server: 103.225.22.54
+  port: 56780
+  uuid: 17e42a50-debe-461d-91ea-0fca3b99fb9f
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /17e42a50-debe-461d-91ea-0fca3b99fb9f-vm
+    headers:
+      Host: www.bing.com
+- name: 🇫🇮 FI 04 (家宽) - mqgg5630-cyber
+  type: vless
+  server: 144.31.150.14
   port: 443
   uuid: 06285b43-b428-4512-9e49-715154406d4a
   udp: true
@@ -18,7 +54,7 @@ proxies:
     short-id: 56cf3d9448b626bf
   servername: fi-outgress.cdn.msemse.ru
   client-fingerprint: firefox
-- name: 🇹🇼 中国台湾 (Taiwan) 02 (家宽) - mqgg5630-cyber
+- name: 🇹🇼 中国台湾 (Taiwan) 05 (家宽) - mqgg5630-cyber
   type: trojan
   server: iikk.j7qe.47mb.a.rros.cc
   port: 9444
@@ -26,55 +62,25 @@ proxies:
   udp: true
   sni: iikk.j7qe.47mb.a.rros.cc
   skip-cert-verify: true
-- name: 🇱🇺 LU 03 (家宽) - mqgg5630-cyber
-  type: ss
-  server: 92.223.88.176
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 美国 (United States) 04 (家宽) - mqgg5630-cyber
-  type: vless
-  server: 2.27.243.120
-  port: 443
-  uuid: 05b8bddf-ff28-4504-b12a-33df21f52319
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: germanyhetz.onlineblog.ir
-- name: 🇳🇱 荷兰 (Netherlands) 05 (家宽) - mqgg5630-cyber
-  type: vless
-  server: 45.141.119.66
-  port: 443
-  uuid: 06285b43-b428-4512-9e49-715154406d4a
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: nwdK4xjPOyzJol-WvLA1IxL9hdXmOJp7W6KOXWY2yyw
-    short-id: eb13cdb2a5bce514
-  servername: swi-mws.msemse.ru
-  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇫🇮 FI 01 (家宽) - mqgg5630-cyber
-  - 🇹🇼 中国台湾 (Taiwan) 02 (家宽) - mqgg5630-cyber
-  - 🇱🇺 LU 03 (家宽) - mqgg5630-cyber
-  - 🇺🇸 美国 (United States) 04 (家宽) - mqgg5630-cyber
-  - 🇳🇱 荷兰 (Netherlands) 05 (家宽) - mqgg5630-cyber
+  - 🇫🇷 法国 (France) 01 (家宽) - mqgg5630-cyber
+  - 🇱🇺 LU 02 (家宽) - mqgg5630-cyber
+  - 🇭🇰 中国香港 (Hong Kong) 03 (家宽) - mqgg5630-cyber
+  - 🇫🇮 FI 04 (家宽) - mqgg5630-cyber
+  - 🇹🇼 中国台湾 (Taiwan) 05 (家宽) - mqgg5630-cyber
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
-  - 🇫🇮 FI 01 (家宽) - mqgg5630-cyber
-  - 🇹🇼 中国台湾 (Taiwan) 02 (家宽) - mqgg5630-cyber
-  - 🇱🇺 LU 03 (家宽) - mqgg5630-cyber
-  - 🇺🇸 美国 (United States) 04 (家宽) - mqgg5630-cyber
-  - 🇳🇱 荷兰 (Netherlands) 05 (家宽) - mqgg5630-cyber
+  - 🇫🇷 法国 (France) 01 (家宽) - mqgg5630-cyber
+  - 🇱🇺 LU 02 (家宽) - mqgg5630-cyber
+  - 🇭🇰 中国香港 (Hong Kong) 03 (家宽) - mqgg5630-cyber
+  - 🇫🇮 FI 04 (家宽) - mqgg5630-cyber
+  - 🇹🇼 中国台湾 (Taiwan) 05 (家宽) - mqgg5630-cyber
 rules:
 - MATCH,PROXIES
