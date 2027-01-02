@@ -17,49 +17,17 @@ proxies:
     path: /
     headers:
       Host: uae.unixzone.us
-- name: 🇦🇪 阿联酋 (UAE) 02 - mqgg5630-cyber
-  type: vless
-  server: 140.225.209.136
-  port: 24443
-  uuid: 0d9f2665-9672-40a0-9bf8-3c7e551ffe6b
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: mdU4ieHxAbVj_4zHCvd6GmhC6hVC013GimCkODkY2DU
-    short-id: 630ef6ed156efe69
-  servername: cdn.onecloudstream.com
-  client-fingerprint: firefox
-- name: 🇦🇪 阿联酋 (UAE) 03 - mqgg5630-cyber
-  type: vless
-  server: 140.225.209.136
-  port: 24443
-  uuid: 17d461d2-2f7f-475c-95f0-668bc4ac4a9e
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: mdU4ieHxAbVj_4zHCvd6GmhC6hVC013GimCkODkY2DU
-    short-id: 630ef6ed156efe69
-  servername: cdn.onecloudstream.com
-  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇦🇪 阿联酋 (UAE) 01 - mqgg5630-cyber
-  - 🇦🇪 阿联酋 (UAE) 02 - mqgg5630-cyber
-  - 🇦🇪 阿联酋 (UAE) 03 - mqgg5630-cyber
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
   - 🇦🇪 阿联酋 (UAE) 01 - mqgg5630-cyber
-  - 🇦🇪 阿联酋 (UAE) 02 - mqgg5630-cyber
-  - 🇦🇪 阿联酋 (UAE) 03 - mqgg5630-cyber
 rules:
 - MATCH,PROXIES

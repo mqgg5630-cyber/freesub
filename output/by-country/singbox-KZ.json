@@ -9,7 +9,8 @@
       "outbounds": [
         "auto",
         "🇰🇿 KZ 01 - mqgg5630-cyber",
-        "🇰🇿 KZ 02 - mqgg5630-cyber"
+        "🇰🇿 KZ 02 - mqgg5630-cyber",
+        "🇰🇿 KZ 03 - mqgg5630-cyber"
       ]
     },
     {
@@ -17,23 +18,29 @@
       "tag": "auto",
       "outbounds": [
         "🇰🇿 KZ 01 - mqgg5630-cyber",
-        "🇰🇿 KZ 02 - mqgg5630-cyber"
+        "🇰🇿 KZ 02 - mqgg5630-cyber",
+        "🇰🇿 KZ 03 - mqgg5630-cyber"
       ],
       "url": "https://www.google.com/generate_204",
       "interval": "5m"
     },
     {
-      "type": "vmess",
+      "type": "vless",
       "tag": "🇰🇿 KZ 01 - mqgg5630-cyber",
-      "server": "136.176.125.6",
-      "server_port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "alter_id": 0,
+      "server": "38.107.234.57",
+      "server_port": 8443,
+      "uuid": "2424febb-43cb-488d-bdd1-401e923c8e48",
       "tls": {
         "enabled": true,
-        "server_name": "136.176.125.6",
+        "server_name": "3h-kazakhstan1.09vpn.com",
         "insecure": true
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/vless/",
+        "headers": {
+          "Host": "38.107.234.57"
+        }
       }
     },
     {
@@ -53,6 +60,20 @@
         "headers": {
           "Host": "38.107.234.57"
         }
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇰🇿 KZ 03 - mqgg5630-cyber",
+      "server": "136.176.125.6",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "alter_id": 0,
+      "tls": {
+        "enabled": true,
+        "server_name": "136.176.125.6",
+        "insecure": true
       }
     },
     {
