@@ -5,27 +5,9 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇧🇪 BE 01 - mqgg5630-cyber
-  type: ss
-  server: 188.191.111.29
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇧🇪 BE 02 - mqgg5630-cyber
   type: vmess
-  server: 82.152.192.201
+  server: 82.152.192.161
   port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 82.152.192.201
-- name: 🇧🇪 BE 03 - mqgg5630-cyber
-  type: vmess
-  server: 82.152.192.207
-  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -33,10 +15,28 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
+- name: 🇧🇪 BE 02 - mqgg5630-cyber
+  type: ss
+  server: 82.152.192.87
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇧🇪 BE 03 - mqgg5630-cyber
+  type: vmess
+  server: 82.152.192.94
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
 - name: 🇧🇪 BE 04 - mqgg5630-cyber
   type: vmess
-  server: 82.152.192.177
-  port: 1270
+  server: 82.152.192.43
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -45,61 +45,24 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇧🇪 BE 05 - mqgg5630-cyber
-  type: vmess
-  server: 82.152.192.249
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: ss
+  server: 188.191.111.49
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
 - name: 🇧🇪 BE 06 - mqgg5630-cyber
   type: vmess
-  server: 82.152.192.50
-  port: 11371
+  server: 82.152.192.79
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: None
 - name: 🇧🇪 BE 07 - mqgg5630-cyber
-  type: vmess
-  server: 188.191.111.48
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇧🇪 BE 08 - mqgg5630-cyber
-  type: vmess
-  server: 188.191.111.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇧🇪 BE 09 - mqgg5630-cyber
-  type: vmess
-  server: 188.191.111.26
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇧🇪 BE 10 - mqgg5630-cyber
   type: vmess
   server: 82.152.192.108
   port: 11371
@@ -110,9 +73,9 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇧🇪 BE 11 - mqgg5630-cyber
+- name: 🇧🇪 BE 08 - mqgg5630-cyber
   type: vmess
-  server: 82.152.192.167
+  server: 82.152.192.231
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -121,21 +84,10 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
-- name: 🇧🇪 BE 12 - mqgg5630-cyber
+- name: 🇧🇪 BE 09 - mqgg5630-cyber
   type: vmess
-  server: 188.191.111.6
+  server: 82.152.192.183
   port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇧🇪 BE 13 - mqgg5630-cyber
-  type: vmess
-  server: 82.152.192.38
-  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -143,36 +95,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇧🇪 BE 14 - mqgg5630-cyber
-  type: ss
-  server: 82.152.192.87
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇧🇪 BE 15 - mqgg5630-cyber
-  type: vmess
-  server: 82.152.192.153
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇧🇪 BE 16 - mqgg5630-cyber
-  type: vmess
-  server: 82.152.192.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇧🇪 BE 17 - mqgg5630-cyber
+- name: 🇧🇪 BE 10 - mqgg5630-cyber
   type: vless
   server: 94.126.225.119
   port: 443
@@ -186,9 +109,9 @@ proxies:
     short-id: 0158b5b2be800c56
   servername: www.ubuntu.com
   client-fingerprint: chrome
-- name: 🇧🇪 BE 18 - mqgg5630-cyber
+- name: 🇧🇪 BE 11 - mqgg5630-cyber
   type: vmess
-  server: 82.152.192.31
+  server: 82.152.192.38
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -196,19 +119,30 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
-- name: 🇧🇪 BE 19 - mqgg5630-cyber
+  servername: ''
+- name: 🇧🇪 BE 12 - mqgg5630-cyber
   type: vmess
-  server: 82.152.192.151
-  port: 11371
+  server: 82.152.192.177
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
-- name: 🇧🇪 BE 20 - mqgg5630-cyber
+  servername: ''
+- name: 🇧🇪 BE 13 - mqgg5630-cyber
+  type: vmess
+  server: 82.152.192.249
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇧🇪 BE 14 - mqgg5630-cyber
   type: vmess
   server: 82.152.192.191
   port: 11371
@@ -219,9 +153,9 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
-- name: 🇧🇪 BE 21 - mqgg5630-cyber
+- name: 🇧🇪 BE 15 - mqgg5630-cyber
   type: vmess
-  server: 82.152.192.207
+  server: 82.152.192.151
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -230,106 +164,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
-- name: 🇧🇪 BE 22 - mqgg5630-cyber
-  type: vmess
-  server: 82.152.192.231
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇧🇪 BE 23 - mqgg5630-cyber
-  type: vmess
-  server: 82.152.192.66
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇧🇪 BE 24 - mqgg5630-cyber
-  type: vmess
-  server: 82.152.192.79
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇧🇪 BE 25 - mqgg5630-cyber
-  type: vmess
-  server: 82.152.192.64
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇧🇪 BE 26 - mqgg5630-cyber
-  type: vmess
-  server: 82.152.192.92
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇧🇪 BE 27 - mqgg5630-cyber
-  type: vmess
-  server: 188.191.111.16
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇧🇪 BE 28 - mqgg5630-cyber
-  type: vmess
-  server: 82.152.192.118
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇧🇪 BE 29 - mqgg5630-cyber
-  type: vmess
-  server: 82.152.192.94
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇧🇪 BE 30 - mqgg5630-cyber
-  type: vmess
-  server: 82.152.192.161
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇧🇪 BE 31 - mqgg5630-cyber
+- name: 🇧🇪 BE 16 - mqgg5630-cyber
   type: vmess
   server: 188.191.111.38
   port: 1270
@@ -340,25 +175,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: /?Telegram---@pirozi_ArGaP---@pirozi_ArGaP---@pirozi_ArGaP---@pirozi_ArGaP
-- name: 🇧🇪 BE 32 - mqgg5630-cyber
-  type: ss
-  server: 188.191.111.49
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇧🇪 BE 33 - mqgg5630-cyber
-  type: vmess
-  server: 82.152.192.43
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇧🇪 BE 34 - mqgg5630-cyber
+- name: 🇧🇪 BE 17 - mqgg5630-cyber
   type: vmess
   server: 82.152.192.207
   port: 11371
@@ -368,10 +185,28 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 82.152.192.207
-- name: 🇧🇪 BE 35 - mqgg5630-cyber
+  servername: ''
+- name: 🇧🇪 BE 18 - mqgg5630-cyber
+  type: ss
+  server: 188.191.111.29
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇧🇪 BE 19 - mqgg5630-cyber
   type: vmess
-  server: 82.152.192.52
+  server: 188.191.111.16
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇧🇪 BE 20 - mqgg5630-cyber
+  type: vmess
+  server: 82.152.192.66
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -379,19 +214,8 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
-- name: 🇧🇪 BE 36 - mqgg5630-cyber
-  type: vmess
-  server: 82.152.192.177
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 82.152.192.177
-- name: 🇧🇪 BE 37 - mqgg5630-cyber
+  servername: ''
+- name: 🇧🇪 BE 21 - mqgg5630-cyber
   type: vmess
   server: 82.152.192.225
   port: 1270
@@ -402,10 +226,87 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇧🇪 BE 38 - mqgg5630-cyber
+- name: 🇧🇪 BE 22 - mqgg5630-cyber
   type: vmess
-  server: 82.152.192.183
+  server: 82.152.192.50
   port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇧🇪 BE 23 - mqgg5630-cyber
+  type: vmess
+  server: 82.152.192.92
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇧🇪 BE 24 - mqgg5630-cyber
+  type: vmess
+  server: 82.152.192.201
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 82.152.192.201
+- name: 🇧🇪 BE 25 - mqgg5630-cyber
+  type: vmess
+  server: 188.191.111.26
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇧🇪 BE 26 - mqgg5630-cyber
+  type: vmess
+  server: 82.152.192.177
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 82.152.192.177
+- name: 🇧🇪 BE 27 - mqgg5630-cyber
+  type: vmess
+  server: 82.152.192.207
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 82.152.192.207
+- name: 🇧🇪 BE 28 - mqgg5630-cyber
+  type: vmess
+  server: 82.152.192.64
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇧🇪 BE 29 - mqgg5630-cyber
+  type: vmess
+  server: 82.152.192.201
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -447,15 +348,6 @@ proxy-groups:
   - 🇧🇪 BE 27 - mqgg5630-cyber
   - 🇧🇪 BE 28 - mqgg5630-cyber
   - 🇧🇪 BE 29 - mqgg5630-cyber
-  - 🇧🇪 BE 30 - mqgg5630-cyber
-  - 🇧🇪 BE 31 - mqgg5630-cyber
-  - 🇧🇪 BE 32 - mqgg5630-cyber
-  - 🇧🇪 BE 33 - mqgg5630-cyber
-  - 🇧🇪 BE 34 - mqgg5630-cyber
-  - 🇧🇪 BE 35 - mqgg5630-cyber
-  - 🇧🇪 BE 36 - mqgg5630-cyber
-  - 🇧🇪 BE 37 - mqgg5630-cyber
-  - 🇧🇪 BE 38 - mqgg5630-cyber
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -490,14 +382,5 @@ proxy-groups:
   - 🇧🇪 BE 27 - mqgg5630-cyber
   - 🇧🇪 BE 28 - mqgg5630-cyber
   - 🇧🇪 BE 29 - mqgg5630-cyber
-  - 🇧🇪 BE 30 - mqgg5630-cyber
-  - 🇧🇪 BE 31 - mqgg5630-cyber
-  - 🇧🇪 BE 32 - mqgg5630-cyber
-  - 🇧🇪 BE 33 - mqgg5630-cyber
-  - 🇧🇪 BE 34 - mqgg5630-cyber
-  - 🇧🇪 BE 35 - mqgg5630-cyber
-  - 🇧🇪 BE 36 - mqgg5630-cyber
-  - 🇧🇪 BE 37 - mqgg5630-cyber
-  - 🇧🇪 BE 38 - mqgg5630-cyber
 rules:
 - MATCH,PROXIES

@@ -8,45 +8,98 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇹🇼 中国台湾 (Taiwan) 01 (家宽) - mqgg5630-cyber",
-        "🇭🇰 中国香港 (Hong Kong) 02 (家宽) - mqgg5630-cyber",
-        "🇫🇮 FI 03 (家宽) - mqgg5630-cyber",
+        "🇫🇷 法国 (France) 01 (家宽) - mqgg5630-cyber",
+        "🇮🇹 意大利 (Italy) 02 (家宽) - mqgg5630-cyber",
+        "🇱🇺 LU 03 (家宽) - mqgg5630-cyber",
         "🇭🇰 中国香港 (Hong Kong) 04 (家宽) - mqgg5630-cyber",
-        "🇱🇺 LU 05 (家宽) - mqgg5630-cyber",
-        "🇫🇷 法国 (France) 06 (家宽) - mqgg5630-cyber",
-        "🇮🇹 意大利 (Italy) 07 (家宽) - mqgg5630-cyber"
+        "🇭🇰 中国香港 (Hong Kong) 05 (家宽) - mqgg5630-cyber",
+        "🇫🇮 FI 06 (家宽) - mqgg5630-cyber",
+        "🇹🇼 中国台湾 (Taiwan) 07 (家宽) - mqgg5630-cyber"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇹🇼 中国台湾 (Taiwan) 01 (家宽) - mqgg5630-cyber",
-        "🇭🇰 中国香港 (Hong Kong) 02 (家宽) - mqgg5630-cyber",
-        "🇫🇮 FI 03 (家宽) - mqgg5630-cyber",
+        "🇫🇷 法国 (France) 01 (家宽) - mqgg5630-cyber",
+        "🇮🇹 意大利 (Italy) 02 (家宽) - mqgg5630-cyber",
+        "🇱🇺 LU 03 (家宽) - mqgg5630-cyber",
         "🇭🇰 中国香港 (Hong Kong) 04 (家宽) - mqgg5630-cyber",
-        "🇱🇺 LU 05 (家宽) - mqgg5630-cyber",
-        "🇫🇷 法国 (France) 06 (家宽) - mqgg5630-cyber",
-        "🇮🇹 意大利 (Italy) 07 (家宽) - mqgg5630-cyber"
+        "🇭🇰 中国香港 (Hong Kong) 05 (家宽) - mqgg5630-cyber",
+        "🇫🇮 FI 06 (家宽) - mqgg5630-cyber",
+        "🇹🇼 中国台湾 (Taiwan) 07 (家宽) - mqgg5630-cyber"
       ],
       "url": "https://www.google.com/generate_204",
       "interval": "5m"
     },
     {
-      "type": "trojan",
-      "tag": "🇹🇼 中国台湾 (Taiwan) 01 (家宽) - mqgg5630-cyber",
-      "server": "iikk.j7qe.47mb.a.rros.cc",
-      "server_port": 9444,
-      "password": "V9uirQlKS-ZRd4jw9MbQI9HsMQbyeMo4VHWtfXIj6sk",
+      "type": "vless",
+      "tag": "🇫🇷 法国 (France) 01 (家宽) - mqgg5630-cyber",
+      "server": "185.126.66.96",
+      "server_port": 24450,
+      "uuid": "cefdbe02-105f-4b6c-89ec-dffae73de9a6",
       "tls": {
         "enabled": true,
-        "server_name": "iikk.j7qe.47mb.a.rros.cc",
+        "server_name": "84-38-184-32.sslip.io",
         "insecure": true
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/region-2",
+        "headers": {
+          "Host": "84-38-184-32.sslip.io"
+        }
       }
     },
     {
       "type": "vless",
-      "tag": "🇭🇰 中国香港 (Hong Kong) 02 (家宽) - mqgg5630-cyber",
+      "tag": "🇮🇹 意大利 (Italy) 02 (家宽) - mqgg5630-cyber",
+      "server": "bl3-mwscloud.msemse.ru",
+      "server_port": 443,
+      "uuid": "06285b43-b428-4512-9e49-715154406d4a",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "bl3-mwscloud.msemse.ru",
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "yZuRk-wlaVq72CKdr_z9L33HUE2zNYJxjX0GfvwlJwM",
+          "short_id": "bf1e9d96359b4450"
+        }
+      }
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇱🇺 LU 03 (家宽) - mqgg5630-cyber",
+      "server": "92.223.88.176",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "vmess",
+      "tag": "🇭🇰 中国香港 (Hong Kong) 04 (家宽) - mqgg5630-cyber",
+      "server": "103.225.22.54",
+      "server_port": 56780,
+      "uuid": "17e42a50-debe-461d-91ea-0fca3b99fb9f",
+      "security": "auto",
+      "alter_id": 0,
+      "transport": {
+        "type": "ws",
+        "path": "/17e42a50-debe-461d-91ea-0fca3b99fb9f-vm",
+        "headers": {
+          "Host": "www.bing.com"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇭🇰 中国香港 (Hong Kong) 05 (家宽) - mqgg5630-cyber",
       "server": "209.9.201.184",
       "server_port": 443,
       "uuid": "6fd67056-b936-4e7c-bf43-fc4b69c965d8",
@@ -68,8 +121,8 @@
     },
     {
       "type": "vless",
-      "tag": "🇫🇮 FI 03 (家宽) - mqgg5630-cyber",
-      "server": "144.31.150.26",
+      "tag": "🇫🇮 FI 06 (家宽) - mqgg5630-cyber",
+      "server": "fi-outgress.cdn.msemse.ru",
       "server_port": 443,
       "uuid": "06285b43-b428-4512-9e49-715154406d4a",
       "flow": "xtls-rprx-vision",
@@ -89,68 +142,15 @@
       }
     },
     {
-      "type": "vmess",
-      "tag": "🇭🇰 中国香港 (Hong Kong) 04 (家宽) - mqgg5630-cyber",
-      "server": "103.225.22.54",
-      "server_port": 56780,
-      "uuid": "17e42a50-debe-461d-91ea-0fca3b99fb9f",
-      "security": "auto",
-      "alter_id": 0,
-      "transport": {
-        "type": "ws",
-        "path": "/17e42a50-debe-461d-91ea-0fca3b99fb9f-vm",
-        "headers": {
-          "Host": "www.bing.com"
-        }
-      }
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇱🇺 LU 05 (家宽) - mqgg5630-cyber",
-      "server": "92.223.88.176",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "type": "vless",
-      "tag": "🇫🇷 法国 (France) 06 (家宽) - mqgg5630-cyber",
-      "server": "185.126.66.96",
-      "server_port": 24450,
-      "uuid": "cefdbe02-105f-4b6c-89ec-dffae73de9a6",
+      "type": "trojan",
+      "tag": "🇹🇼 中国台湾 (Taiwan) 07 (家宽) - mqgg5630-cyber",
+      "server": "iikk.j7qe.47mb.a.rros.cc",
+      "server_port": 9444,
+      "password": "V9uirQlKS-ZRd4jw9MbQI9HsMQbyeMo4VHWtfXIj6sk",
       "tls": {
         "enabled": true,
-        "server_name": "84-38-184-32.sslip.io",
+        "server_name": "iikk.j7qe.47mb.a.rros.cc",
         "insecure": true
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/region-2",
-        "headers": {
-          "Host": "84-38-184-32.sslip.io"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇮🇹 意大利 (Italy) 07 (家宽) - mqgg5630-cyber",
-      "server": "bl3-mwscloud.msemse.ru",
-      "server_port": 443,
-      "uuid": "06285b43-b428-4512-9e49-715154406d4a",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "bl3-mwscloud.msemse.ru",
-        "insecure": true,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "yZuRk-wlaVq72CKdr_z9L33HUE2zNYJxjX0GfvwlJwM",
-          "short_id": "bf1e9d96359b4450"
-        }
       }
     },
     {
